@@ -72,20 +72,7 @@
     "opt_out_guide_url": "https://www.optery.com/411-com-how-to-opt-out-of-411-com-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=scIwia0-y0k",
     "email": "support@whitepages.com",
-    "description": "411.com is a people search directory. Anyone can search using a name, phone number or address to reveal a person’s current and past home addresses, age, names of relatives, and other public records. Sites like 411.com often sell personal information to third-party advertisers and companies for marketing purposes – without the consent or knowledge of the individuals.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 18611,
-    "title": "411.info",
-    "website": "https://411.info",
-    "opt_out_url": "https://411.info/manage/",
-    "opt_out_guide_url": "https://www.optery.com/411-info-how-to-opt-out-of-411-info-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@411.info",
-    "description": "411.info is the first online 411 service in US and Canada. Offering a free online information service, this data broker aims to help individuals locate people, businesses, services, and addresses. Moreover, the online services they offer are free of charge, in contrast to telephone-based 411 services. The online directory services offered on their website make it easy to connect with people and services, but this also means it leaves us exposed online. Our valuable personal and business information is bought and shared online in just a few clicks without our knowledge. This often results in phishing attempts, and unwanted spam calls and emails. If you are concerned about your personal or company online security, we have created Step-by-Step instructions on How to Opt Out of 411.info-Business below.",
+    "description": "411.com is a people search directory. Anyone can search using a name, phone number or address to reveal a person’s current and past home addresses, age, names of relatives, and other public records. Sites like 411.com often sell personal information to third-party advertisers and companies for marketing purposes – without the consent or knowledge of the individuals. ",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
@@ -120,7 +107,7 @@
     "id": 21382,
     "title": "ACE Agents",
     "website": "https://www.aceagents.ai/",
-    "opt_out_url": "https://www.aceagents.ai/privacy",
+    "opt_out_url": "https://www.aceagents.ai/privacy-policy",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "admin@aceagents.ai",
@@ -195,14 +182,27 @@
     "is_expanded_reach": true
   },
   {
+    "id": 28529,
+    "title": "Accurate Append",
+    "website": "https://accurateappend.com/",
+    "opt_out_url": "https://clients.accurateappend.com/Public/OptOut/Capture",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@accurateappend.com",
+    "description": "",
+    "type": "Marketing",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
     "id": 21402,
     "title": "Acxiom",
     "website": "https://www.acxiom.com/",
-    "opt_out_url": "https://isapps.acxiom.com/optout/optout.aspx",
+    "opt_out_url": "https://www.acxiom.com/optout/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "consumeradvo@acxiom.com",
-    "description": "Acxiom is one of the biggest data brokers in the world. It holds an astronomical amount of data from multiple countries and shares this data with millions of businesses and consumers worldwide. Acxiom gathers information about people like home addresses, purchase histories, and online registrations, and uses that data to market to people.",
+    "description": "Acxiom is one of the biggest data brokers in the world. It holds an astronomical amount of data from multiple countries and shares this data with millions of businesses and consumers worldwide. Acxiom gathers information about people like home addresses, purchase histories, and online registrations, and uses that data to market to people. ",
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -260,6 +260,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 21422,
+    "title": "AddressSearch.com",
+    "website": "https://www.addresssearch.com/",
+    "opt_out_url": "https://www.addresssearch.com/remove-info.php",
+    "opt_out_guide_url": "https://www.optery.com/addresssearch-how-to-opt-out-of-addresssearch-step-by-step-instructions/",
+    "opt_out_guide_video_url": "",
+    "email": "",
+    "description": "AddressSearch is a public records search engine that allows you to find someone’s address, phone number, email, social media profiles, and more. According to their website, AddressSearch provides access to over 1 billion public records from thousands of sources, including government agencies, businesses, and individuals. You can use AddressSearch to find people by name, address, phone number, email, social media profile, or any other piece of information.",
+    "type": "People Search Site",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
     "id": 21239,
     "title": "Addresses.com",
     "website": "https://www.addresses.com/",
@@ -302,7 +315,7 @@
     "id": 21237,
     "title": "AdvancedBackgroundChecks",
     "website": "https://www.advancedbackgroundchecks.com/",
-    "opt_out_url": "https://www.advancedbackgroundchecks.com/removal",
+    "opt_out_url": "https://www.advancedbackgroundchecks.com/opt-out",
     "opt_out_guide_url": "https://www.optery.com/advancedbackgroundchecks-com-how-to-opt-out-of-advancedbackgroundchecks-com-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "",
@@ -410,7 +423,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacy@infotracer.com",
-    "description": "Alabama Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Alabama using a first and last name, and the Alabama county where they live. The site accesses Alabama public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee.",
+    "description": "Alabama Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Alabama using a first and last name, and the Alabama county where they live. The site accesses Alabama public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee. ",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
@@ -478,7 +491,7 @@
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
-    "is_expanded_reach": true
+    "is_expanded_reach": false
   },
   {
     "id": 26710,
@@ -501,8 +514,8 @@
     "opt_out_guide_url": "https://www.optery.com/all-biz-how-to-opt-out-of-all-biz-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "webmaster@allbiz.com",
-    "description": "AllBiz.com provides access to 40 million business listings using their simple search. The listings can contain personal details like names, job titles, addresses, contact information, social media profiles, location map and photos. Detailed business descriptions may include number of employees, year founded, and revenue.",
-    "type": "Business Search",
+    "description": "AllBiz.com provides access to 40 million business listings using their simple search. The listings can contain personal details like names, job titles, addresses, contact information, social media profiles, location map and photos. Detailed business descriptions may include number of employees, year founded, and revenue. ",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
@@ -757,7 +770,7 @@
     "id": 21232,
     "title": "AnyWho",
     "website": "https://www.anywho.com/",
-    "opt_out_url": "https://www.intelius.com/suppression-center/",
+    "opt_out_url": "https://www.spokeo.com/optout",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "",
@@ -789,7 +802,7 @@
     "email": "privacy@apollo.io",
     "description": "Apollo.io is a B2B data broker that sources new leads and verified emails from their database containing over 275 million contacts. Apollo.io uses a sales AI to provide high value leads and connect users with accurate buyer data. If you are concerned about your personal or company online security, we have created step-by-step instructions on How to Opt Out of Apollo.io below.",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -804,19 +817,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 18572,
-    "title": "Areacode-Lookup",
-    "website": "https://www.areacode-lookup.com/",
-    "opt_out_url": "https://www.areacode-lookup.com/optout",
-    "opt_out_guide_url": "https://www.optery.com/areacode-lookup-how-to-opt-out-and-remove-yourself-from-areacode-lookup-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "",
-    "description": "Areacode-Lookup is a data broker that allows a user to search for any phone number in the United States and find out the name and location of the owner of the number, personal details about the owner, name of the phone carrier and a geolocation map. Users can also search popular US cities and view lists of phone numbers from those cities. Those searching for a phone number can leave a comment about that number or the owner that becomes available for public viewing.",
-    "type": "Phone Directory",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": false
   },
   {
     "id": 20756,
@@ -913,7 +913,7 @@
     "id": 16852,
     "title": "ArrestWarrant.org",
     "website": "https://arrestwarrant.org/",
-    "opt_out_url": "https://ms.arrestwarrant.org/InfoPayOpt-OutNew.pdf",
+    "opt_out_url": "https://ms.arrestwarrant.org/InfoPay%20Opt-Out%20New.pdf",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@verifyrecords.com",
@@ -1062,7 +1062,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -1101,6 +1101,19 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30673,
+    "title": "BatchData",
+    "website": "https://batchdata.io/",
+    "opt_out_url": "https://batchdata.io/your-privacy-choices",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@batchdata.io",
+    "description": "",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
@@ -1111,9 +1124,9 @@
     "opt_out_url": "",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "info@baycollective.com",
+    "email": "",
     "description": "Bayparcels.com, operated by Bay Collective IP, LLC, provides detailed property and parcel information to the public. The platform allows users to search for data related to specific properties, which often includes ownership details, property lines, and other associated public records. This service exposes personal information by linking individuals' names to their property addresses and other related data, creating significant privacy risks. Such information could be exploited by malicious actors for activities like doxxing, stalking, or targeted harassment. To safeguard their privacy, individuals should be cautious about the amount of personal information they share online and can request to have their information removed from the site's database by contacting the company.",
-    "type": "People Search Site",
+    "type": "Profile Data Broker",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
   },
@@ -1230,7 +1243,7 @@
     "opt_out_guide_video_url": "",
     "email": "webmaster@bizarchive.com",
     "description": "Bizarchive is a US based business directory containing historical business records. It contains millions of listings for businesses, including those that have closed or have incomplete data. The records may include details like names, addresses, phone numbers, email addresses and website links.",
-    "type": "Business Search",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
@@ -1259,6 +1272,19 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
+  },
+  {
+    "id": 20989,
+    "title": "Book Your Data",
+    "website": "https://www.bookyourdata.com/",
+    "opt_out_url": "https://optout.bookyourdata.com/",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "data@bookyourdata.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
   },
   {
     "id": 26436,
@@ -1363,19 +1389,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 26530,
-    "title": "BuyersRoad, Inc.",
-    "website": "https://www.experience.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@experience.com",
-    "description": "Experience.com, operated by BuyersRoad, Inc., is a platform designed for professionals and businesses to manage their online reputation and customer experiences. The service primarily caters to industries such as mortgage, real estate, finance, and legal services by aggregating customer reviews and feedback to create detailed professional profiles. These profiles are then used to enhance online visibility and search rankings for their clients. While not a traditional people search site, the platform collects and publicly displays professional information and customer testimonials, which can include personal details and opinions. This aggregation of professional data and client feedback could be misused for targeted marketing, harassment, or professional disparagement. Individuals should be cautious about the personal information they share when leaving reviews, and professionals can manage their profiles and exercise their data rights by contacting the company directly or using their \"Do Not Sell or Share My Personal Information\" form.",
-    "type": "Profile Data Broker",
-    "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
   },
   {
     "id": 26749,
@@ -1751,7 +1764,7 @@
     "email": "support@checkpeople.com",
     "description": "CheckPeople provides access to the personal information of just about anyone. With a name or phone number, CheckPeople’s search technology will retrieve information like online dating accounts, social media accounts, relatives, current and past addresses, traffic records, and contact information.",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -1816,7 +1829,7 @@
     "email": "others@city-data.com",
     "description": "According to its website, City-Data.com is a unique data broker that uses graphs and statistics in its search results. Their focus is more on real estate, thus they collect data from government and private sources to provide the latest property value trends as well as analytical city-based information for crime rates, environmental, and other concerns to consider in purchasing a property. City-Data.com includes information on home addresses and property owner names. Some of this information can be sensitive and put the person exposed at a higher of identity theft or abuse. Follow the steps below to remove yourself from City-data.com",
     "type": "People Search Site",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -1866,22 +1879,22 @@
     "opt_out_guide_url": "https://www.optery.com/classmates-com-how-to-opt-out-of-classmates-com/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=eyHG2gyWxFM",
     "email": "privacy@classmates.com",
-    "description": "Classmates.com is a social networking website allowing members to find high school classmates, view personal profiles, school yearbooks, as well as post messages and photos. There is always a risk that your personal data could be exposed when you use any online service. This is especially true for services that collect sensitive information like Classmates.com.",
+    "description": "Classmates.com is a social networking website allowing members to find high school classmates, view personal profiles, school yearbooks, as well as post messages and photos. There is always a risk that your personal data could be exposed when you use any online service. This is especially true for services that collect sensitive information like Classmates.com. ",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
-    "id": 26333,
+    "id": 30642,
     "title": "Clay",
     "website": "https://www.clay.com/",
-    "opt_out_url": "",
+    "opt_out_url": "https://app.clay.com/privacy/request",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "support@clay.com",
-    "description": "Clay.com is a data enrichment and automation platform designed for go-to-market, sales, and revenue operations teams. The service aggregates information from over 75 data providers, enabling businesses to build detailed profiles of potential leads and personalize their outreach efforts. Primarily serving B2B companies of various sizes, from startups to large enterprises, Clay helps users find, enrich, and utilize data on both companies and individuals for professional purposes. The platform's key features include data enrichment from sources like LinkedIn, AI-driven research, and workflow automation to streamline sales and marketing campaigns. While Clay provides access to extensive professional data, including contact information, this raises privacy concerns as it centralizes business and personal information, which could be misused if accessed by unauthorized individuals for spam, phishing, or other fraudulent activities. To mitigate these risks, individuals should be cautious about the information they share publicly on professional networking sites. Users of the platform can manage their data, and individuals can inquire about their data by contacting the company.",
+    "email": "privacy@clay.com",
+    "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -1894,7 +1907,7 @@
     "email": "privacy@clearbit.com",
     "description": "Clearbit.com is a B2B lead company. Clearbit extracts public consumer data from the internet, LLMs and from their own proprietary data sources. Clearbit’s website stores and holds information such as cookie data, IP addresses, and other website signifiers. When customers utilize Clearbit’s software, consumer data that can be obtained can include names, transaction information, job titles, financial information, and customer service interactions.",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -1907,7 +1920,7 @@
     "email": "us@clearout.io",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -1937,6 +1950,19 @@
     "is_expanded_reach": true
   },
   {
+    "id": 31579,
+    "title": "Clodo",
+    "website": "https://clodo.ai/",
+    "opt_out_url": "https://clodo.ai/opt-out",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "hello@clodo.ai",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26439,
     "title": "Clodura.AI",
     "website": "https://www.clodura.ai/",
@@ -1963,32 +1989,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 25277,
-    "title": "Clustermaps.NET",
-    "website": "https://clustermaps.net/",
-    "opt_out_url": "https://clustermaps.net/opt-out/",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@clustermaps.net",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21233,
-    "title": "ClustrMaps",
-    "website": "https://clustrmaps.com/",
-    "opt_out_url": "https://clustrmaps.com/bl/opt-out",
-    "opt_out_guide_url": "https://www.optery.com/clustrmaps-how-to-opt-out-of-clustrmaps-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@clustrmaps.com",
-    "description": "Clustrmaps is a data broker that uses an embedded script to track visitors to a site in order to generate a heatmap. It allows users to see how many people have visited their site, where they came from, and what pages they viewed. Clustrmaps also collects public records to analyze different US cities, their social demography, and their business environment. Their records include engineering and business records, building ownership, and neighborhood profiles. Clustrmaps has also been known to sell user data to third-party companies, which raises privacy concerns. Many users are not aware of Clustrmaps and the potential privacy implications of its activities. Firstly, their website is not particularly user-friendly and can be difficult to navigate. Secondly, they track your IP address, which can be used to personally identify you. Finally, they sell access to their database of website visitors, which includes information on where you live and what pages you visit. By opting out of Clustrmaps, you can take back control of your data and protect your privacy.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 20965,
     "title": "Coalition Greenwich",
     "website": "https://www.greenwich.com/",
@@ -2000,19 +2000,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 22234,
-    "title": "CocoFinder",
-    "website": "https://cocofinder.net/",
-    "opt_out_url": "https://cocofinder.net/remove-my-info",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "https://www.youtube.com/watch?v=beFYmQswsN0",
-    "email": "support@cocofinder.net",
-    "description": "Cocofinder is a people search data broker. Using Cocofinder’s simple search options, anyone can access personal information of an individual like their address, phone number, photos, criminal records, names of their relatives and property they own. Cocofinder obtains accurate personal information about people from publicly sourced data they store in a database that contains billions of records.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
   },
   {
     "id": 20976,
@@ -2165,7 +2152,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "confidentialphonelookup@gmail.com",
-    "description": "ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbers in the United States and Canada. Entering a phone number and searching on the website will reveal the city and state where the phone number is located, name of the phone carrier, and the type of phone - land line or wireless. A detailed report that includes the full name and current address of the phone owner, the names of their relatives and previous known addresses is available for purchase on the ConfidentialPhoneLookup website.",
+    "description": "ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbers in the United States and Canada. Entering a phone number and searching on the website will reveal the city and state where the phone number is located, name of the phone carrier, and the type of phone - land line or wireless. A detailed report that includes the full name and current address of the phone owner, the names of their relatives and previous known addresses is available for purchase on the ConfidentialPhoneLookup website. ",
     "type": "Phone Directory",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -2191,19 +2178,6 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacy@infotracer.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21367,
-    "title": "Connecticut Resident Directory",
-    "website": "https://www.connecticutresidentdirectory.com/",
-    "opt_out_url": "https://www.connecticutresidentdirectory.com/opt-out",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "",
     "description": "",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
@@ -2269,7 +2243,7 @@
     "opt_out_guide_url": "https://www.optery.com/contactout-how-to-opt-out-of-contactout/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=HfEiZj6j6Pw",
     "email": "support@contactout.com",
-    "description": "ContactOut is a platform that allows recruiters and salespeople to obtain the phone numbers and email addresses from 300 million professionals from 30 million companies. Users can search for prospects by business location, business revenue, job titles, business technologies used, business size, business departments and employee skill sets.",
+    "description": "ContactOut is a platform that allows recruiters and salespeople to obtain the phone numbers and email addresses from 300 million professionals from 30 million companies. Users can search for prospects by business location, business revenue, job titles, business technologies used, business size, business departments and employee skill sets. ",
     "type": "B2B Lead Generation",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -2307,22 +2281,22 @@
     "opt_out_url": "",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "support@convexlabs.io",
+    "email": "dsar@convexlabs.io",
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
   },
   {
-    "id": 21443,
-    "title": "CorporationWiki",
-    "website": "https://www.corporationwiki.com/",
-    "opt_out_url": "https://www.corporationwiki.com/profiles/public",
-    "opt_out_guide_url": "https://www.optery.com/corporationwiki-how-to-opt-out-of-corporationwiki-step-by-step-instructions/",
+    "id": 20733,
+    "title": "Coresignal",
+    "website": "https://coresignal.com/",
+    "opt_out_url": "https://coresignal.com/privacy-rights/",
+    "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "",
-    "description": "CorporationWiki is a data broker that offers historical data on businesses like the names of business owners, services the company provided, and the employees. Anyone can look up information about you and your prior employment history, as well as your positions within a company. It is very easy to conduct a name search on over 40 million people and a company search on over 50 million businesses on the CorporationWiki site. Your personal information can be sold to websites like CorporationWiki, putting you at risk for identity theft. To help you identify these websites, Optery offers you scan and removal services for your exposed private information. We cover more than 200 data broker sites where you can find your information exposed. You can sign up for a free Exposure Scan and receive tools you can use to remove your information, or you can upgrade to our paid subscription and let our Opt-out Agents help you with the removals.",
-    "type": "People Search Site",
+    "email": "privacy@coresignal.com",
+    "description": "",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
@@ -2414,7 +2388,7 @@
     "email": "feedback@criminal.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -2427,7 +2401,7 @@
     "email": "support@criminaldatacheck.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -2453,7 +2427,7 @@
     "email": "support@mailer.intelius.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -2626,19 +2600,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 18579,
-    "title": "Data Axle",
-    "website": "https://www.data-axle.com/",
-    "opt_out_url": "https://www.data-axle.com/do-not-sell-my-data/",
-    "opt_out_guide_url": "https://www.optery.com/data-axle-how-to-opt-out-of-data-axle-step-by-step-instructions-2/",
-    "opt_out_guide_video_url": "",
-    "email": "privacyteam@data-axle.com",
-    "description": "Data-Axle.com helps companies with marketing strategies to reach and retain the best customers. Their data is gathered from over 100 sources that have tax assessments, real estate data, voter registration information, utility connection information, billing information, online habits, vehicle registration and purchase information, and the buying and transaction information of individuals. Data Axle has the email addresses of 200 million people, the homeowner information of over 110 million people, and the household data of over 165 million people.",
-    "type": "B2B Lead Generation",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": false
-  },
-  {
     "id": 20732,
     "title": "Data Delivers",
     "website": "https://datadelivers.com/",
@@ -2668,7 +2629,7 @@
     "id": 18626,
     "title": "Data Trust",
     "website": "https://thedatatrust.com/",
-    "opt_out_url": "https://thedatatrust.com/do-not-sell-my-personal-information/",
+    "opt_out_url": "https://thedatatrust.com/your-privacy-choices/",
     "opt_out_guide_url": "https://www.optery.com/data-trust-how-to-opt-out-of-data-trust-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "info@thedatatrust.com",
@@ -2704,6 +2665,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 30674,
+    "title": "DataMoon",
+    "website": "https://datamoon.com/",
+    "opt_out_url": "https://datamoon.com/opt-out",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@datamoon.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 22184,
     "title": "Datagma",
     "website": "https://datagma.com/",
@@ -2713,7 +2687,7 @@
     "email": "gdpr@datagma.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -2824,7 +2798,7 @@
     "id": 20949,
     "title": "DecisionLinks",
     "website": "http://www.decisionlinks.com",
-    "opt_out_url": "",
+    "opt_out_url": "https://www.decisionlinks.com/legal-pages/your-privacy-choices",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@decisionlinks.com",
@@ -2912,19 +2886,6 @@
     "is_expanded_reach": true
   },
   {
-    "id": 20945,
-    "title": "Demandbase",
-    "website": "https://www.demandbase.com/",
-    "opt_out_url": "https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@demandbase.com",
-    "description": "",
-    "type": "B2B Lead Generation",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
     "id": 21419,
     "title": "DentistsCalifornia.org",
     "website": "http://www.dentistscalifornia.org/",
@@ -2958,19 +2919,6 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacy@diablomedia.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
-    "id": 20730,
-    "title": "Dice",
-    "website": "https://www.dice.com/",
-    "opt_out_url": "https://www.dice.com/about/ccpa#ccpa-form-anchor",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "DPO@dice.com",
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
@@ -3069,7 +3017,7 @@
   },
   {
     "id": 26712,
-    "title": "Downing &#038; Lahey Mortuaries &#038; Crematory",
+    "title": "Downing & Lahey Mortuaries & Crematory",
     "website": "https://downingandlahey.com/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
@@ -3104,6 +3052,19 @@
     "description": "Drunkdrivers.org is a website that publishes arrest and booking information related to drunk driving offenses. The site aggregates publicly available records from law enforcement agencies, making them searchable for the general public. While the stated purpose includes raising awareness about the dangers of drunk driving, the primary function is presenting mugshots and arrest details of individuals. This public exposure of arrest records, which may not reflect convictions, poses significant privacy risks. Individuals listed on the site can face harassment, reputational damage, and difficulties with employment or housing, as the information is easily accessible. The data could be misused by individuals for doxxing or personal attacks, regardless of the legal outcome of the charges. To protect their privacy, individuals should be cautious about the information they share online and can request to have their information removed from the site.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 22151,
+    "title": "Dun & Bradstreet",
+    "website": "https://www.dnb.com/",
+    "opt_out_url": "https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "custservprivacy@dnb.com",
+    "description": "",
+    "type": "Business Search",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -3181,7 +3142,7 @@
     "email": "priorityoptout@intelius.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -3341,6 +3302,19 @@
     "is_expanded_reach": true
   },
   {
+    "id": 28534,
+    "title": "Experience",
+    "website": "https://www.experience.com/",
+    "opt_out_url": "https://app.sixfifty.com/request-easy/6385-4387/questions/5303735",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@experience.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26345,
     "title": "Explorium Inc.",
     "website": "https://www.explorium.ai/",
@@ -3383,7 +3357,7 @@
     "id": 21373,
     "title": "FMAData",
     "website": "https://www.fmadata.com/",
-    "opt_out_url": "",
+    "opt_out_url": "https://www.fmadata.com/opt-out-requests/new",
     "opt_out_guide_url": "https://www.optery.com/fmadata-how-to-opt-out-of-fmadata-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "privacy@fmadata.com",
@@ -3439,7 +3413,7 @@
     "opt_out_guide_url": "https://www.optery.com/familytreenow-how-to-opt-out-and-remove-yourself-from-familytreenow-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=mjRcq4v-G-s",
     "email": "support@familytreenow.com",
-    "description": "FamilyTreeNow.com is a genealogy and family tree website. The site has access to billions of historical and current public records. Records include census and population information during specific periods of time, some dating back to the 1700’s. Birth and death, military, and marriage and divorce records can be searched for and accessed for free on the FamilyTreeNow website. The public records can include personal identifying information like full names, addresses, and phone numbers in addition to genealogical information.",
+    "description": "FamilyTreeNow.com is a genealogy and family tree website. The site has access to billions of historical and current public records. Records include census and population information during specific periods of time, some dating back to the 1700’s. Birth and death, military, and marriage and divorce records can be searched for and accessed for free on the FamilyTreeNow website. The public records can include personal identifying information like full names, addresses, and phone numbers in addition to genealogical information. ",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
@@ -3484,19 +3458,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 22189,
-    "title": "FastPeopleSearch.io",
-    "website": "https://fastpeoplesearch.io/",
-    "opt_out_url": "https://fastpeoplesearch.io/remove-my-info",
-    "opt_out_guide_url": "https://www.optery.com/fastpeoplesearch-io-how-to-opt-out-of-fastpeoplesearch-io-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@fastpeoplesearch.io",
-    "description": "FastPeopleSearch.io is a people search data broker. A quick search with just a first and last name will produce all sorts of personal information about almost anyone. Users are offered access to public records containing information like phone numbers, home addresses with location maps, type of dwelling, value of dwelling, median household incomes, length of time at current address, ownership status, liens and bankruptcies, names of neighbors and relatives, criminal records, vital statistics, email addresses, social media profiles and more. The searches take a matter of seconds.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26459,
     "title": "Fastbase Inc.",
     "website": "https://www.fastbase.com",
@@ -3536,16 +3497,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26348,
+    "id": 28330,
     "title": "FinalScout",
     "website": "https://finalscout.com/",
-    "opt_out_url": "https://finalscout.com/privacy",
+    "opt_out_url": "https://finalscout.com/page-removal",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "privacy@finalscout.com",
-    "description": "FinalScout is an AI-powered tool designed for email finding and outreach, primarily targeting professionals in sales, recruiting, and marketing. It specializes in extracting verified professional email addresses from LinkedIn profiles, searches, groups, and events. The service claims to have a database of over 500 million business profiles and 200 million email addresses, offering a high email deliverability rate. By scraping LinkedIn and other public sources, FinalScout provides its users with business contact information, which can be used for lead generation and scaling outreach efforts. This practice poses privacy risks as it centralizes professional contact information, making individuals more susceptible to unsolicited marketing, phishing attempts, and spam. To mitigate these risks, individuals should be cautious about the information they share publicly on professional networking sites and can request to have their information removed from FinalScout's database.",
+    "email": "support@finalscout.com",
+    "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -3575,6 +3536,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 31578,
+    "title": "FindANeighborhood",
+    "website": "https://www.findaneighborhood.com/",
+    "opt_out_url": "https://www.findaneighborhood.com/opt-out",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@findaneighborhood.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26628,
     "title": "FindLaw",
     "website": "https://www.findlaw.com/",
@@ -3588,19 +3562,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 22231,
-    "title": "FindPeopleFast.net",
-    "website": "https://findpeoplefast.net/",
-    "opt_out_url": "https://findpeoplefast.net/company/remove-my-info",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@findpeoplefast.net",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26632,
     "title": "FindWhoCallsYou",
     "website": "https://findwhocallsyou.com/",
@@ -3608,7 +3569,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "findwhocallsyou@gmail.com",
-    "description": "FindWhoCallsYou operates as a reverse phone lookup directory, primarily relying on a user-contributed database to identify unknown callers. The service is designed to help individuals identify and report telemarketers, non-profit organizations, and potential scam artists. Users can search for a phone number and view comments and reports left by others who have received calls from that same number. This crowdsourced approach to caller identification exposes phone numbers and any associated user-submitted information, which could potentially be used for harassment or doxxing if personal details are shared in the comments. To protect their privacy, individuals should be cautious about the information they share online and can report numbers to contribute to the community-based database.",
+    "description": "FindWhoCallsYou operates as a community-driven reverse phone lookup directory focused on identifying and reporting scam, telemarketing, and other unwanted calls. It relies on a user-contributed database in which individuals search a phone number and view comments and reports left by others who received calls from that number, and it aggregates those reports into risk indicators for each number.   Because the database is built from user-submitted comments and reports, entries may include personal information that commenters choose to share about a phone number or the person associated with it. Individuals should be cautious about the details they post publicly and can report numbers to contribute to the community-based database.",
     "type": "Phone Directory",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
@@ -3703,6 +3664,19 @@
     "type": "B2B Lead Generation",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
+  },
+  {
+    "id": 28535,
+    "title": "FlashRewards",
+    "website": "https://uplevelrewards.com/",
+    "opt_out_url": "https://preferences.myprivacyrequest.com/",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "help@myprivacyrequest.com",
+    "description": "",
+    "type": "Marketing",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
   },
   {
     "id": 27249,
@@ -3900,19 +3874,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21112,
-    "title": "FreeBackgroundChecks.com",
-    "website": "https://freebackgroundchecks.com/",
-    "opt_out_url": "https://freebackgroundchecks.com/optout/",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@freebackgroundchecks.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 21061,
     "title": "FreePeopleSearch",
     "website": "https://freepeoplesearch.com/",
@@ -3922,7 +3883,7 @@
     "email": "support@freepeoplesearch.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -4028,6 +3989,19 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
+  },
+  {
+    "id": 28536,
+    "title": "G2",
+    "website": "https://www.g2.com/",
+    "opt_out_url": "https://legal.g2.com/privacy-request",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@g2.com",
+    "description": "",
+    "type": "Marketing",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
   },
   {
     "id": 21391,
@@ -4163,7 +4137,7 @@
     "id": 20717,
     "title": "Giant Partners",
     "website": "http://giantpartners.com/",
-    "opt_out_url": "",
+    "opt_out_url": "https://giantpartners.com/do-not-sell-my-personal-info-all-other-states/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "compliance@giantpartners.com",
@@ -4238,19 +4212,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21437,
-    "title": "GovernmentRegistry.org",
-    "website": "https://www.governmentregistry.org/",
-    "opt_out_url": "https://www.governmentregistry.org/opt-out",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@governmentregistry.org",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 27251,
     "title": "Granicus, LLC",
     "website": "https://govdelivery.com",
@@ -4267,7 +4228,7 @@
     "id": 20909,
     "title": "Grassroots Analytics",
     "website": "https://www.grassrootsanalytics.com",
-    "opt_out_url": "",
+    "opt_out_url": "https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "compliance@grassrootsanalytics.com",
@@ -4301,6 +4262,19 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
+  },
+  {
+    "id": 28332,
+    "title": "GrowJo",
+    "website": "https://growjo.com/",
+    "opt_out_url": "https://growjo.com/do_not",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "tom@growjo.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
   },
   {
     "id": 20691,
@@ -4342,6 +4316,32 @@
     "is_expanded_reach": false
   },
   {
+    "id": 21365,
+    "title": "HawaiiCourtRecords.us",
+    "website": "https://hawaiicourtrecords.us/",
+    "opt_out_url": "https://hawaiicourtrecords.us/optout/",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@courtrecords.us",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 28537,
+    "title": "Healthgrades",
+    "website": "https://www.healthgrades.com/",
+    "opt_out_url": "https://privacyportal.onetrust.com/webform/b45407c6-ee79-4a08-912e-02ce898f9a14/4a6e3feb-6c38-43c7-83bb-72190fadd991",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "legal@rvohealth.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26640,
     "title": "Healthline Media",
     "website": "https://www.healthline.com/",
@@ -4377,7 +4377,7 @@
     "email": "contact@heartbeat.ai",
     "description": "",
     "type": "Business Search",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -4469,19 +4469,6 @@
     "description": "Operated by the Houston Association of REALTORS®, HAR.com is a comprehensive real estate platform that provides extensive information on properties for sale and rent, primarily in Texas. The site connects consumers with real estate professionals and features a vast database that includes property tax records, assessed values, neighborhood details, and school information. Users can search for homes, view detailed property histories, and access information about real estate agents and brokers. The detailed property information, including ownership history and tax records, could potentially be misused by individuals for purposes such as assessing personal wealth for targeted fraud or harassment. To mitigate these risks, individuals should be cautious about the information they share publicly and can request the deletion of their account and associated data by contacting the company.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21411,
-    "title": "HudwayGlass",
-    "website": "https://hudwayglass.com/",
-    "opt_out_url": "https://hudwayglass.com/page/privacy",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "removals-hudwayglass@hudwayglass.com",
-    "description": "Homemetry gives users access to information about past and present data like business address, residential address, property owner, and company tenant data throughout the US. The website displays your personal information such as name, age, employment, and phone numbers which can lead cybercrime or identity theft. Digital privacy is crucial. That’s why Optery offers you free continuous scanning and the option to sign up for a paid plan for removal for your exposed private information. We cover more than 200 sites and other websites where you find your data exposed. You can sign up for a free Exposure Scan and tools you can use to remove your information, or you can upgrade to our paid subscription and let our Opt-out Agents help you with the removal.",
-    "type": "People Search Site",
-    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -4680,6 +4667,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 28335,
+    "title": "ImportKey",
+    "website": "https://importkey.com/",
+    "opt_out_url": "",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "help@importkey.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 20680,
     "title": "InMobi",
     "website": "https://www.inmobi.com/",
@@ -4728,7 +4728,7 @@
     "email": "privacy@infofree.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -4741,7 +4741,7 @@
     "email": "privacy@infopay.com",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -4761,10 +4761,10 @@
     "id": 26568,
     "title": "Infobel S.A.",
     "website": "https://www.infobel.com/fr/world",
-    "opt_out_url": "",
+    "opt_out_url": "https://dpo.infobel.com/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "mwahba@infobel.com",
+    "email": "",
     "description": "Infobel S.A. is a Brussels-based data intelligence company that has operated since 1995, initially launching as one of the first online international telephone directories. Today, it functions as a global directory providing both business and residential contact information to a wide range of users, including major corporations for marketing, sales, and data enrichment purposes. The platform aggregates vast amounts of data, offering details such as phone numbers, addresses, and business specifics, making it a comprehensive tool for connecting with people and companies across the globe. The public availability of personal contact information on Infobel creates significant privacy concerns, as it can be exploited for stalking, doxxing, identity theft, or harassment. Bad actors can easily access sensitive details that put individuals at risk. To mitigate these dangers, it is wise to limit the amount of personal information shared publicly and to actively seek removal from data broker databases like Infobel.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
@@ -4780,7 +4780,7 @@
     "email": "contact@information.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -4806,7 +4806,7 @@
     "email": "privacy@truthfinder.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -4817,7 +4817,7 @@
     "opt_out_guide_url": "https://www.optery.com/instantcheckmate-how-to-opt-out-and-remove-yourself-from-instant-checkmate-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=-NXBxzps1uE",
     "email": "privacy@InstantCheckmate.com",
-    "description": "InstantCheckmate.com is a data broker offering anonymous people searches. Anyone wanting to obtain the personal information of someone needs only their first and last name, and the city or state where that person lives. A simple search on the InstantCheckmate website will reveal a person’s social media profiles, contact information, phone number, location data, names of relatives, criminal records, traffic infractions, death records and much more.",
+    "description": "InstantCheckmate.com is a data broker offering anonymous people searches. Anyone wanting to obtain the personal information of someone needs only their first and last name, and the city or state where that person lives. A simple search on the InstantCheckmate website will reveal a person’s social media profiles, contact information, phone number, location data, names of relatives, criminal records, traffic infractions, death records and much more. ",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
@@ -4910,7 +4910,7 @@
     "email": "jdpowerprivacy@jdpa.com",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -4950,6 +4950,19 @@
     "description": "JobLookup is an online job board that operates in Australia, allowing job seekers to search for employment opportunities and create detailed personal and professional profiles. Users can upload their CVs, which may contain sensitive information such as their name, contact details, address, work history, and educational background. While the primary purpose is to connect candidates with employers, the platform aggregates a significant amount of personal data voluntarily provided by its users. This concentration of personal and career information can create privacy risks; if a user's account is compromised or the platform suffers a data breach, this sensitive data could be exposed and misused for identity theft or targeted phishing scams. Individuals should be cautious about the amount of personal information they share publicly on their profiles and can manage or delete their data and account directly through the website's settings to protect their privacy.",
     "type": "Profile Data Broker",
     "optery_support_tier": "Custom Removals",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30641,
+    "title": "Juicebox",
+    "website": "https://juicebox.ai/",
+    "opt_out_url": "https://juicebox.ai/privacy-center",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@juicebox.ai",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -5014,7 +5027,7 @@
     "email": "privacy@kaspr.io",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -5105,7 +5118,7 @@
     "email": "support@kidslivesafe.com",
     "description": "KidsLiveSafe.com is a data broker that provides anyone access to a searchable database containing over 500 million phone records, 350 million background check records and 750,000 registered offender records. Anyone can search their neighborhoods for threats using the KidsLiveSafe.com website, and, anyone can use the Kids Live Safe website to search for any individual’s personal information on the website. Learn about the different types of internet risks associated with data brokers like KidsLiveSafe.com, and protect your own personal information by opting out.",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -5249,6 +5262,19 @@
     "description": "LeadAR is an all-in-one marketing and sales automation platform designed specifically for aesthetic medical practices. The service provides tools for lead capture and nurturing, including email and SMS marketing campaigns, AI-powered chatbots, and reputation management. Their primary customers are aesthetic clinics, and the platform is built to integrate seamlessly with the Aesthetic Record EMR (Electronic Medical Record) system to manage the entire patient journey from initial inquiry to post-treatment follow-up. This deep integration within the aesthetics industry makes it a specialized tool for patient acquisition and retention. The platform handles personal information provided by potential and existing patients of the clinics it serves, which can include names, contact details, and communication history. The primary privacy risk stems from the aggregation of this sensitive patient lead data within a single platform; a data breach could expose individuals' interest in specific aesthetic treatments, leading to potential embarrassment, discrimination, or targeted scams. To protect their information, individuals should be mindful of the data they share when inquiring about services with clinics using such platforms and can exercise their data rights by contacting the clinic directly. It is also crucial to limit the sharing of personal information online and to be aware that opting out would likely need to be handled through the specific aesthetic practice that uses the LeadAR software.",
     "type": "B2B Lead Generation",
     "optery_support_tier": "Custom Removals",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30646,
+    "title": "LeadGenius",
+    "website": "https://www.leadgenius.com/",
+    "opt_out_url": "https://www.leadgenius.com/legal/ccpa#out",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "optout@leadgenius.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -5473,6 +5499,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 21146,
+    "title": "Local Crime News",
+    "website": "https://www.localcrimenews.com/",
+    "opt_out_url": "",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26742,
     "title": "Local Pages",
     "website": "https://localpages.com/",
@@ -5483,19 +5522,6 @@
     "description": "Localpages.com is an online business directory where companies can list their information for free to enhance their online visibility and local search engine rankings. The platform primarily serves as a resource for users to find local businesses and services, while also offering articles and insights on marketing, business, and lifestyle topics. Businesses can create listings that include their name, address, phone number, website, and a description of their services. While not a people search site, the public availability of business contact information can expose owners and employees to unsolicited marketing calls, spam emails, and other unwanted communications. Individuals who run home-based businesses should be particularly cautious about the personal information they share in such directories. To mitigate these risks, business owners should carefully consider the details they provide and regularly review their listings.",
     "type": "Business Search",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21095,
-    "title": "Locate-Friend",
-    "website": "https://locate-friend.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "panchamithracreators@gmail.com",
-    "description": "Locate-Friend is a people search data broker. Locate-Friend provides phone numbers and addresses of people with a simple search. Locate-Friend shares personal information with third-party companies, which means your personal information could be sold or used without your consent. Locate-Friend has also been known to sell personal data to marketers and other businesses, which could lead to unwanted solicitations or even identity theft. If you are concerned about your online privacy, Optery helps you scan and remove your exposed private information. We cover more than 200 sites and other websites where you can find your personal information exposed. You can sign up for a free Exposure Scan and tools you can use to remove your information, or you can upgrade to one of our paid subscriptions and let our Opt Out Agents help you with the removals.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -5538,16 +5564,29 @@
     "is_expanded_reach": true
   },
   {
-    "id": 26554,
-    "title": "Lookify",
+    "id": 16873,
+    "title": "Lookify.io",
     "website": "https://lookify.io/",
-    "opt_out_url": "",
+    "opt_out_url": "https://lookify.io/opt-out",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "privacy@lookify.io",
-    "description": "Lookify.io is a reverse phone number lookup service that allows users to identify the owner and gather details associated with a phone number in the United States and Canada. The platform provides information such as the owner's full name, address, carrier, and location. Lookify serves both individuals wanting to identify unknown callers and businesses seeking to verify contacts or generate leads. A notable feature is its \"Threat Score,\" which assesses the likelihood of a number being connected to spam or fraudulent activities based on user reports and other data. By making it easy to connect a phone number to a person's name and physical address, the service poses significant privacy risks, including potential stalking, doxxing, and harassment. Malicious actors could use this readily available information to target individuals for scams or identity theft. To mitigate these risks, individuals should be cautious about sharing their phone number publicly and can request the removal of their information from Lookify's database via their opt-out process.",
+    "email": "support@lookify.io",
+    "description": "Lookify.io is a reverse phone number lookup Data Broker. Comprehensive reports on individuals and businesses are created to reveal details about a phone number. Enter any US phone number and Lookify.io gathers information like the city and state of the caller, phone carrier data, the callers full name, demographics and associated addresses.",
     "type": "Phone Directory",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 28554,
+    "title": "Lookups.io",
+    "website": "https://lookups.io/",
+    "opt_out_url": "https://lookups.io/data-claim",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@lookups.io",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -5573,6 +5612,19 @@
     "email": "privacy@courtrecords.us",
     "description": "",
     "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 21135,
+    "title": "Lusha",
+    "website": "https://www.lusha.com",
+    "opt_out_url": "https://www.lusha.com/privacy-center/request-removal/",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "Privacy@Lusha.com",
+    "description": "",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
@@ -5694,16 +5746,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26745,
-    "title": "MapQuest, Inc.",
-    "website": "https://www.mapquest.com/",
-    "opt_out_url": "",
+    "id": 30282,
+    "title": "MapQuest",
+    "website": "https://mapquest.com",
+    "opt_out_url": "https://system1.com/terms/privacy-policy/privacy-inquiries",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "legal@system1group.com",
-    "description": "MapQuest is a long-standing web mapping service that provides users with driving directions, maps, and the ability to find business locations. As one of the pioneering online mapping services, it allows individuals to search for addresses, points of interest, and plan routes with features like real-time traffic updates. While the service is free and ad-supported, the exposure of location data, search histories, and saved favorite places can present privacy risks. This information, if not properly managed, could potentially be used to infer personal routines and frequent locations, posing risks of stalking or doxxing. To address these concerns, MapQuest has introduced a privacy-focused app, \"Private Maps,\" which aims to provide navigation without tracking or sharing user data. Individuals can protect their privacy by being mindful of the information they save in their accounts, clearing their search history, and using privacy-centric options when available.",
-    "type": "Business Search",
-    "optery_support_tier": "Custom Removals",
+    "email": "help@mapquest.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -5837,6 +5889,19 @@
     "is_expanded_reach": true
   },
   {
+    "id": 29484,
+    "title": "MaxPreps",
+    "website": "https://www.maxpreps.com/",
+    "opt_out_url": "",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "mp-datarequests@playonsports.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26696,
     "title": "MediFind",
     "website": "https://www.medifind.com/",
@@ -5902,23 +5967,10 @@
     "is_expanded_reach": true
   },
   {
-    "id": 21020,
-    "title": "Mediaocean",
-    "website": "https://www.mediaocean.com/",
-    "opt_out_url": "https://www.mediaocean.com/your-privacy-rights",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "datasecurity@mediaocean.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
     "id": 19492,
     "title": "Melissa",
     "website": "https://www.melissa.com/",
-    "opt_out_url": "https://apps.melissa.com/user/consumerprivacy.aspx?_ga=2.240392267.973149.1717423421-1564266701.1717423421",
+    "opt_out_url": "https://apps.melissa.com/user/consumerprivacy.aspx",
     "opt_out_guide_url": "https://www.optery.com/melissa-how-to-opt-out-of-melissa-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "consumerrequest@melissa.com",
@@ -5928,16 +5980,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26281,
+    "id": 28555,
     "title": "Men Stopping Violence",
     "website": "https://www.menstoppingviolence.org/",
-    "opt_out_url": "https://www.menstoppingviolence.org/privacy/",
+    "opt_out_url": "https://www.menstoppingviolence.org/opt-out/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "",
-    "description": "Menstoppingviolence.org is a people search website that allows users to access detailed personal information by searching for an individual's name. The site aggregates public records to provide data such as criminal records, judgments, addresses, phone numbers, social media accounts, and relatives. This service operates deceptively under the name of a former non-profit organization, Men Stopping Violence, which focused on preventing violence against women but ceased operations in mid-2024. The current website exploits the defunct organization's name and mission, creating a misleading impression that could lure in users under false pretenses. Exposing sensitive personal information on a platform with this name poses severe risks, ironically creating a tool that could be used by abusers, stalkers, and other malicious actors to locate and harass individuals, including survivors of violence. To protect one's privacy, it is advisable to limit the amount of personal information shared publicly and to actively seek removal from such databases, though some users have reported that the site's opt-out function is ineffective.",
+    "email": "info@menstoppingviolence.org",
+    "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -5989,7 +6041,7 @@
     "email": "",
     "description": "Michigan Residents is a website where people can search for free public information about Michigan residents from the voter registration database. Searching on the name of a Michigan resident provides a detailed voting profile that can contain voter registration date, voter ID number, current voting status, and voting district information. In addition, full name, date of birth and current residential address are displayed in search results. Further searches can provide social profiles, court records and driving records.",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -6338,7 +6390,7 @@
     "opt_out_guide_url": "https://www.optery.com/mylife-how-to-opt-out-and-remove-yourself-from-mylife-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=Yq5qxTaGp0I",
     "email": "membersupport@mylife.com",
-    "description": "MyLife.com is a website that offers online reputation profile management. Individuals are given a reputation score based upon the millions of public records they access. However, anyone can search for themselves or others on the MyLife website and find out detailed personal information like criminal records, liens, bankruptcies, educational background, lawsuits, employment history, photos, contact information, full names and aliases, names of relatives, age, addresses, email addresses, phone numbers, and work information.",
+    "description": "MyLife.com is a website that offers online reputation profile management. Individuals are given a reputation score based upon the millions of public records they access. However, anyone can search for themselves or others on the MyLife website and find out detailed personal information like criminal records, liens, bankruptcies, educational background, lawsuits, employment history, photos, contact information, full names and aliases, names of relatives, age, addresses, email addresses, phone numbers, and work information. ",
     "type": "People Search Site",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -6390,6 +6442,19 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "Support@NJPropertyRecords.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 28276,
+    "title": "NPI Profile",
+    "website": "https://npiprofile.com/",
+    "opt_out_url": "https://npiprofile.com/opt-out",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "contact@nprofile.com",
     "description": "",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
@@ -6469,19 +6534,6 @@
     "opt_out_guide_video_url": "",
     "email": "privacy@courtrecords.us",
     "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21423,
-    "title": "Neighbor.Report",
-    "website": "https://neighbor.report/",
-    "opt_out_url": "https://neighbor.report/remove",
-    "opt_out_guide_url": "https://www.optery.com/neighbor-report-how-to-opt-out-of-neighbor-report-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "help@neighbor.report",
-    "description": "Neighbor.Report is a website for researching future neighborhoods for those who are moving or relocating, connecting with current neighbors, and a way to communicate positive and negative behaviors among neighbors and surrounding communities. Searching with an address allow access to the individual who lives at that address, their age, phone number and other contact information, map with address location, demographics of the area as well as the names of other individuals living within the vicinity.",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
@@ -6678,7 +6730,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -6715,19 +6767,6 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "dpo@nextroll.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
-    "id": 20536,
-    "title": "Nexxen",
-    "website": "https://www.nexxen.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacyrights@nexxen.com",
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
@@ -6795,7 +6834,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -6860,7 +6899,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -6888,19 +6927,6 @@
     "type": "People Search Site",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
-  },
-  {
-    "id": 20534,
-    "title": "Novalist",
-    "website": "https://www.novalist.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "info@novalist.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
   },
   {
     "id": 26594,
@@ -6932,7 +6958,7 @@
     "id": 21445,
     "title": "NumberGuru",
     "website": "https://www.numberguru.com/",
-    "opt_out_url": "https://www.numberguru.com/svc/optout/search/optouts/search_person_result",
+    "opt_out_url": "https://www.numberguru.com/svc/optout/search/optouts",
     "opt_out_guide_url": "https://www.optery.com/numberguru-how-to-opt-out-of-numberguru-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
     "email": "support@numberguru.com",
@@ -6944,27 +6970,27 @@
   {
     "id": 27263,
     "title": "Numbercom",
-    "website": "https://number.com",
+    "website": "https://www.numbercom.com/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "privacy@TheNumber.com",
+    "email": "",
     "description": "Numbercom operates as an online platform that virtualizes your mobile phone number, allowing you to use it for various communication services directly from a web browser. The service provides free messaging, chat, and file sharing, with plans to introduce voice and video capabilities, essentially moving mobile communication to an internet-based system while retaining the phone number as the user's identity. By linking your real phone number to this online service, you are entrusting it with your contact point and a key part of your personal identity. This creates potential privacy risks; if the platform is breached or the data is misused, your personal phone number could be exposed and linked to your online activities, increasing the danger of phishing, spam, and social engineering attacks. To mitigate these risks, individuals should be cautious about the personal information they share through the platform. It is also wise to limit the personal data shared publicly online and to remove your information from any services you no longer use.",
     "type": "Phone Directory",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
   },
   {
-    "id": 17295,
-    "title": "Nuwber",
-    "website": "https://nuwber.com/",
-    "opt_out_url": "https://nuwber.com/removal/link",
-    "opt_out_guide_url": "https://www.optery.com/nuwber-how-to-opt-out-and-remove-yourself-from-nuwber-step-by-step-instructions/",
-    "opt_out_guide_video_url": "https://www.youtube.com/watch?v=q3pKr9EOTEQ",
-    "email": "support@nuwber.com",
-    "description": "Nuwber is a people search site that provides easy access to your personal information through publicly available records. A simple search using a name, address or phone number on Nuwber will provide email addresses, phone numbers, bankruptcy information, liens, professional licenses, full names and aliases, date of birth, address and property history, financial information, as well as judgements and criminal records.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "id": 31628,
+    "title": "Nymeria",
+    "website": "https://www.nymeria.io/",
+    "opt_out_url": "https://www.nymeria.io/do-not-sell",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@nymeria.io",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -6982,7 +7008,7 @@
   },
   {
     "id": 26471,
-    "title": "OM's Small &#038; Medium Businesses Directory",
+    "title": "OM’s Small & Medium Businesses Directory",
     "website": "https://www.omsmb.com/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
@@ -6991,19 +7017,6 @@
     "description": "OM's Small & Medium Businesses Directory is an online platform that provides detailed listings of small and medium-sized businesses across various sectors. The directory allows users to find companies by industry, providing access to information such as business addresses, contact person names, phone numbers, and websites. Its primary function is to connect businesses with potential suppliers, service providers, and customers, covering a wide range of industries from manufacturing and construction to professional services and healthcare. While the focus is on business information, the inclusion of contact names and details for individuals within these companies presents privacy considerations. This data could be exploited by marketers for unsolicited outreach or by malicious actors for targeted phishing schemes and social engineering attacks. Individuals can protect themselves by being cautious about the business information they share publicly and by monitoring their online presence.",
     "type": "Business Search",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21103,
-    "title": "OfficialUSA",
-    "website": "http://www.officialusa.com",
-    "opt_out_url": "https://www.officialusa.com/opt-out/",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@officialusa.com",
-    "description": "The OfficialUSA is a data broker that collects and sells information about consumers. This information can include personal details like name, addresses, email, phone number, purchase history, credit score, and other financial information. This company has been the subject of several complaints from consumers who say that they did not give OfficialUSA permission to collect and sell their information. If you are concerned about online privacy, Optery can help you scan and remove your exposed private information from over 200 data broker sites like OfficialUSA. You can sign up for a free Exposure Scan or upgrade to one of our paid subscriptions and let our expert Privacy Agents help you with your removals.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -7042,7 +7055,7 @@
     "email": "",
     "description": "OhioResidents is a website that provides access to the public records of individuals who live in the State of Ohio. These records include home addresses, phone numbers, political party affiliation, voting records, criminal records, net worth, and more. The site is intended to help people find the information they need about Ohio residents, but, the detailed personal information provided on the site can also be used by identity thieves. The information on the site is not verified and can be inaccurate. Concerned about online privacy? Optery offers scan and removal services for your exposed private information. We cover more than 200 data broker sites where you can find your information exposed. You can sign up for a free Exposure Scan and receive tools you can use to remove your information, or you can upgrade to one of our paid subscription and let our Opt Out Agents help you with the removals. If you are an Ohio resident and do not want your personal information exposed on the OhioResidents site, follow the Step-by-Step instructions on How to Opt Out of OhioResidents below.",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -7105,7 +7118,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "",
-    "description": "OldPhoneBook.com functions as a digital people search directory and reverse phone lookup service, allowing users to find individuals across the United States. The site provides access to historical and current personal information which may include full names, phone numbers, and addresses. This service makes it easy to reconnect with people from the past or identify unknown callers. However, the public availability of such personal data raises significant privacy concerns.\nThe exposure of this information can lead to various risks, including unwanted contact, doxxing, stalking, and harassment. Furthermore, malicious actors could potentially use this data for identity theft or fraudulent activities. The ease with which personal details can be accessed on platforms like this highlights the importance of digital privacy. To safeguard their information, individuals should be cautious about the personal data they share online and can request to have their listings removed from such databases through an opt-out process.",
+    "description": "OldPhoneBook.com functions as a digital people search directory and reverse phone lookup service, allowing users to find individuals across the United States. The site provides access to historical and current personal information which may include full names, phone numbers, and addresses. This service makes it easy to reconnect with people from the past or identify unknown callers. However, the public availability of such personal data raises significant privacy concerns.\n\nThe exposure of this information can lead to various risks, including unwanted contact, doxxing, stalking, and harassment. Furthermore, malicious actors could potentially use this data for identity theft or fraudulent activities. The ease with which personal details can be accessed on platforms like this highlights the importance of digital privacy. To safeguard their information, individuals should be cautious about the personal data they share online and can request to have their listings removed from such databases through an opt-out process.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
@@ -7215,16 +7228,29 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26706,
-    "title": "OpenGov",
+    "id": 29480,
+    "title": "OpenGovWA",
     "website": "https://opengovwa.com/",
-    "opt_out_url": "",
+    "opt_out_url": "https://opengovwa.com/contact",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "reporting@opengov.com",
-    "description": "OpenGov provides a cloud-based software platform for state and local governments to enhance their operational efficiency and transparency. Through portals like opengovwa.com, the company makes a wide range of public records and government data for Washington state accessible to the public. This includes information on government budgets, spending, contracts, and the salaries of public employees. While the goal is to promote accountability, the detailed financial and personal information exposed can create privacy risks. For instance, public employee data, including names and salaries, could be exploited by malicious actors for identity theft, targeted phishing scams, or harassment. Individuals whose information is available on such platforms should be vigilant about their online presence and limit the amount of personal data they share elsewhere to minimize their exposure.",
-    "type": "Business Search",
-    "optery_support_tier": "Custom Removals",
+    "email": "opengovca.com@gmail.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30682,
+    "title": "OpenNPI",
+    "website": "https://opennpi.com/",
+    "opt_out_url": "https://opennpi.com/contact",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -7248,7 +7274,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "",
-    "description": "Open-Public-Records.com is a search engine that displays people’s social media accounts, photos, phone numbers, addresses, email addresses and court records just by initiating a simple search on their first and last name.",
+    "description": "Open-Public-Records.com is a search engine that displays people’s social media accounts, photos, phone numbers, addresses, email addresses and court records just by initiating a simple search on their first and last name. ",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
@@ -7263,7 +7289,7 @@
     "email": "dataprotectionofficer@optimalfusion.com",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -7315,7 +7341,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -7449,6 +7475,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 28502,
+    "title": "PROPERTYCHECKER",
+    "website": "https://propertychecker.com/",
+    "opt_out_url": "https://propertychecker.com/optout",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@propertychecker.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 21379,
     "title": "PacificEast",
     "website": "https://www.pacificeast.com/",
@@ -7540,6 +7579,19 @@
     "is_expanded_reach": true
   },
   {
+    "id": 29485,
+    "title": "PatronView",
+    "website": "https://patronview.com/",
+    "opt_out_url": "https://patronview.com/removal",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "nick@patronview.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 27267,
     "title": "PeepLookup",
     "website": "https://peeplookup.com",
@@ -7560,7 +7612,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@peepslocator.com",
-    "description": "PeepsLocator is a people search website that allows users to find individuals across the United States by searching their name, phone number, or address. The site aggregates public records and other data sources to provide reports containing personal information. These reports may include details such as full names, current and past addresses, phone numbers, relatives, and other personal data.\nThe availability of sensitive personal information on PeepsLocator exposes individuals to significant privacy and security risks, including identity theft, stalking, and financial fraud. Malicious actors can exploit this data for doxxing, harassment, or creating synthetic identities. To protect yourself from such data brokers and potential identity theft, it is crucial to be mindful of the information you share online and to actively seek the removal of your data from these databases by utilizing their opt-out procedures.",
+    "description": "PeepsLocator is a people search website that allows users to find individuals across the United States by searching their name, phone number, or address. The site aggregates public records and other data sources to provide reports containing personal information. These reports may include details such as full names, current and past addresses, phone numbers, relatives, and other personal data.\n\nThe availability of sensitive personal information on PeepsLocator exposes individuals to significant privacy and security risks, including identity theft, stalking, and financial fraud. Malicious actors can exploit this data for doxxing, harassment, or creating synthetic identities. To protect yourself from such data brokers and potential identity theft, it is crucial to be mindful of the information you share online and to actively seek the removal of your data from these databases by utilizing their opt-out procedures.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
@@ -7611,7 +7663,7 @@
     "opt_out_url": "",
     "opt_out_guide_url": "https://www.optery.com/people-search-org-how-to-opt-out-of-people-search-org-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
-    "email": "support@peoplesearch.org",
+    "email": "",
     "description": "People-Search.org is a website that collects personal information by scanning billions of public records that include voting records, arrest records, criminal records, and marriage and divorce information. Performing a search will reveal phone numbers, previous addresses, aliases, age and date of birth, and family members. If you are concerned about online privacy and security, Optery helps you scan and remove your exposed private information from sites like People-Search.org. You can sign up for a free Exposure Scan and tools you can use to remove your information, or you can upgrade to one of our paid subscriptions and let our Opt Out Agents help you with the removals.",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
@@ -7640,7 +7692,7 @@
     "email": "support@peoplebyname.com",
     "description": "PeopleByName is a provider of reverse phone number lookup services in the US and Canada. With over a billion records in its database, it can provide you with a full report on almost any phone number. The information that’s associated with the phone number includes its full name, address, and history. With the amount of sensitive information they share online, it is obvious that this information is exposed to possibilities of fraud and cybercrimes. For this reason, it is crucial that we limit the amount of data that is publicly available online in order to reduce the risk of privacy abuses.",
     "type": "People Search Site",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -7666,7 +7718,7 @@
     "email": "optout-request-optery@privacy-auto.pdlnotices.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -7692,7 +7744,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -7705,7 +7757,7 @@
     "email": "support@mailer.intelius.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -7742,7 +7794,7 @@
     "opt_out_guide_url": "https://www.optery.com/peoplelooker-how-to-opt-out-and-remove-yourself-from-peoplelooker-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=lka_YaSaAaw",
     "email": "support@peoplelooker.com",
-    "description": "PeopleLooker is a data broker site that has access to millions of public records. Searches using names, email addresses, physical addresses, and phone numbers can be done to obtain names of relatives, photos, education, death records, traffic tickets, job information, contact information, social media profiles and usernames, criminal records and other personal information.",
+    "description": "PeopleLooker is a data broker site that has access to millions of public records. Searches using names, email addresses, physical addresses, and phone numbers can be done to obtain names of relatives, photos, education, death records, traffic tickets, job information, contact information, social media profiles and usernames, criminal records and other personal information. ",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
@@ -7768,7 +7820,7 @@
     "opt_out_guide_url": "https://www.optery.com/peoplesearch123-how-to-opt-out-of-peoplesearch123-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=NoOUk9nWizo",
     "email": "support@peoplesearch123.com",
-    "description": "PeopleSearch123 is a data broker that provides detailed personal information about individuals. PeopleSearch123 collects personal data from sources like public records, social media accounts and online directories. Over 20 million searches were performed on their site in one year. Entering the first and last name and the state someone lives in will initiate a search on the PeopleSearch123 site. Search results will display a report containing the following: phone number with carrier information, past phone numbers, email address, current address with location on a map, criminal record report. A life events chart indicating date of birth, schools attended, dates of home purchases, date of marriage, date of divorce, date of death. Financial records, career records, information about household members, income information, social media accounts, social media photos, names of relatives and their contact information, names of neighbors and their addresses, and more.",
+    "description": "PeopleSearch123 is a data broker that provides detailed personal information about individuals. PeopleSearch123 collects personal data from sources like public records, social media accounts and online directories. Over 20 million searches were performed on their site in one year. Entering the first and last name and the state someone lives in will initiate a search on the PeopleSearch123 site. Search results will display a report containing the following: phone number with carrier information, past phone numbers, email address, current address with location on a map, criminal record report. A life events chart indicating date of birth, schools attended, dates of home purchases, date of marriage, date of divorce, date of death. Financial records, career records, information about household members, income information, social media accounts, social media photos, names of relatives and their contact information, names of neighbors and their addresses, and more. ",
     "type": "People Search Site",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -7900,20 +7952,7 @@
     "email": "privacy@persopo.com",
     "description": "Persopo is a people search engine that aggregates public data to provide information on people. You will find peoples’ names, addresses, phone numbers, email addresses, and social media profiles. According to the Persopo website, you can find old friends, classmates, family members, and business associates. Unfortunately, people look up sites can also be used for abuse, identity theft, and spam. If you’d like to remove your personal information from Persopo, read on.",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21438,
-    "title": "PhoneBooks.com",
-    "website": "https://www.phonebooks.com/",
-    "opt_out_url": "https://www.phonebooks.com/opt-out",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@phonebooks.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8010,7 +8049,7 @@
   {
     "id": 26741,
     "title": "Point Digital Finance, Inc.",
-    "website": "https://pointcom.com/",
+    "website": "https://point.com/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
@@ -8028,7 +8067,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "info@poletopole.nl",
-    "description": "Pole to Pole B.V. is a Dutch company that operates in the wholesale trade of home furniture. They collect personal information directly from customers when they make a purchase, sign up for a newsletter, or register at trade fairs to fulfill orders and for their own marketing communications. The company sells furniture and home decor across Europe through its website and also engages in B2B sales.\nHaving personal data held by any company poses privacy risks, as a data breach could expose sensitive information that might be used for identity theft or fraud. To protect yourself from data brokers and identity theft, it is important to be aware of what information is being collected about you and limit the amount of personal information you share online. Additionally, you should consider opting out of this company's marketing database if you do not wish to receive communications.",
+    "description": "Pole to Pole B.V. is a Dutch company that operates in the wholesale trade of home furniture. They collect personal information directly from customers when they make a purchase, sign up for a newsletter, or register at trade fairs to fulfill orders and for their own marketing communications. The company sells furniture and home decor across Europe through its website and also engages in B2B sales.\n\nHaving personal data held by any company poses privacy risks, as a data breach could expose sensitive information that might be used for identity theft or fraud. To protect yourself from data brokers and identity theft, it is important to be aware of what information is being collected about you and limit the amount of personal information you share online. Additionally, you should consider opting out of this company's marketing database if you do not wish to receive communications.",
     "type": "Marketing",
     "optery_support_tier": "Custom Removals",
     "is_expanded_reach": false
@@ -8093,7 +8132,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "info@postie.com",
-    "description": "Postie.com is a direct mail marketing website. The service it offers uses data gathered from third-party companies to make direct-mail marketing easier. Data used from third parties includes mailing addresses, sex/gender, marital status, military history, household attributes, spending habits and interests, and other demographic-based information.",
+    "description": "Postie.com is a direct mail marketing website. The service it offers uses data gathered from\nthird-party companies to make direct-mail marketing easier. Data used from third parties\nincludes mailing addresses, sex/gender, marital status, military history, household attributes, spending habits and interests, and other demographic-based information.",
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -8164,19 +8203,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21154,
-    "title": "PrivateNumberChecker.com",
-    "website": "https://www.privatenumberchecker.com/",
-    "opt_out_url": "https://www.privatenumberchecker.com/removal-request/",
-    "opt_out_guide_url": "https://www.optery.com/privatenumberchecker-how-to-opt-out-of-privatenumberchecker-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@privatenumberchecker.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 21420,
     "title": "PrivateRecords",
     "website": "http://privaterecords.net",
@@ -8203,29 +8229,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26360,
+    "id": 28542,
     "title": "ProcessingBordeaux",
     "website": "https://www.processingbordeaux.org/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "",
-    "description": "ProcessingBordeaux.org is a reverse phone number lookup service that allows users to identify the source of unsolicited calls from the United States and Canada. The website provides a search function where individuals can enter a phone number to discover who is behind the call. This service covers a vast number of phone prefixes across North America. While this can be a useful tool for identifying unknown callers, it also poses significant privacy risks. The availability of such a service could potentially be misused for activities like doxxing or harassment by revealing personal information associated with a phone number. To protect personal information, it is advisable to limit the sharing of your phone number online and to utilize services that allow you to opt-out of such databases.",
-    "type": "Phone Directory",
-    "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 26454,
-    "title": "PropertyChecker.com",
-    "website": "https://propertychecker.com/",
-    "opt_out_url": "https://propertychecker.com/optout",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@propertychecker.com",
-    "description": "PropertyChecker.com provides detailed property information by aggregating public records from across the United States. Their extensive database covers over 155 million properties, offering insights into owner details, purchase history, loan records, deeds, property values, and tax records. The primary customers for this service include homeowners, potential buyers, investors, and real estate professionals who require comprehensive data for their decision-making processes. The platform consolidates information from thousands of counties, making a wide range of property and personal data easily accessible in one place. The availability of such detailed property and owner information, including names, addresses, and financial details like mortgages and tax assessments, poses significant privacy risks. This information could be exploited for purposes of identity theft, targeted fraud, stalking, and doxxing. Malicious actors could use this data to craft convincing phishing scams, harass property owners, or even plan physical intrusions. To mitigate these risks, individuals should be cautious about the information they share publicly and can request to have their data removed from the site's database.",
+    "email": "Info@processingbordeaux.org",
+    "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8264,7 +8277,7 @@
     "email": "compliance@propertyreach.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -8314,9 +8327,9 @@
     "opt_out_guide_url": "https://www.optery.com/public-data-check-how-to-opt-out-of-public-data-check-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=x9Eu_qsk1_k",
     "email": "support@publicdatacheck.com",
-    "description": "Public Data Check is a people search site that provides up to date personal information about individuals like you. Using 500 million phone records, 160 million property records, and 350 million public records, very detailed profiles containing information like weapons permits, social media status, voter registration, vehicle licenses, foreclosures and evictions, financial history, criminal records, relationship status, names of associates, relatives and neighbors, phone number, address, and email address. Public Data Check makes it very simple for users to locate your personal information -personal information that could be used for identity theft.",
+    "description": "Public Data Check is a people search site that provides up to date personal information about individuals like you. Using 500 million phone records, 160 million property records, and 350 million public records, very detailed profiles containing information like weapons permits, social media status, voter registration, vehicle licenses, foreclosures and evictions, financial history, criminal records, relationship status, names of associates, relatives and neighbors, phone number, address, and email address. Public Data Check makes it very simple for users to locate your personal information -personal information that could be used for identity theft. ",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8327,9 +8340,9 @@
     "opt_out_guide_url": "https://www.optery.com/public-information-services-how-to-opt-out-of-public-information-services-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=mqghFpN2gF8",
     "email": "support@publicinfoservices.com",
-    "description": "Public Information Services is a website that accesses millions of public records databases and consumer records with a simple search using a person’s first and last name. The site provides detailed reports containing up to date information that can include an individual’s personal address and residential history, mobile phone numbers, email addresses, criminal records, financial history, licenses and permits, career information, and more.",
+    "description": "Public Information Services is a website that accesses millions of public records databases and consumer records with a simple search using a person’s first and last name. The site provides detailed reports containing up to date information that can include an individual’s personal address and residential history, mobile phone numbers, email addresses, criminal records, financial history, licenses and permits, career information, and more. ",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8342,7 +8355,7 @@
     "email": "netadmin@publiclibraries.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8355,20 +8368,7 @@
     "email": "support@publicrecordreports.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21218,
-    "title": "PublicDataUSA",
-    "website": "https://publicdatausa.com/",
-    "opt_out_url": "https://publicdatausa.com/optout",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@usa-official.com",
-    "description": "PublicDataUSA is a data broker that exposes your personal data by accessing millions of public data records like the small business administration, the federal elections commission, online government data received through the Freedom of Information Act, and even third party data brokers. You can search for people and find out their campaign contributions, personal information like home address and relatives, religion, ethnicity, vehicle sales records, school classmates, property records, and much more. To help you keep your identity secure, Optery created Step-by-Step instructions on How to Opt Out of PublicDataUSA. You can sign up for a free Exposure Scan and receive tools you can use to remove your information, or you can upgrade to one of Optery’s paid subscriptions and let our Opt out Agents help you with the removals.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8381,7 +8381,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8394,7 +8394,7 @@
     "email": "support@mailer.intelius.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8433,7 +8433,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8459,7 +8459,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8498,7 +8498,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8541,19 +8541,6 @@
     "is_expanded_reach": true
   },
   {
-    "id": 20500,
-    "title": "Qualcomm",
-    "website": "https://www.qualcomm.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@qualcomm.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
     "id": 20830,
     "title": "Qualfon",
     "website": "https://qualfon.com/",
@@ -8563,20 +8550,7 @@
     "email": "consumerprivacy@qualfon.com",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21214,
-    "title": "Quick People Trace",
-    "website": "https://www.quickpeopletrace.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "clients@quickpeopletrace.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8589,7 +8563,20 @@
     "email": "support@quickpublicrecords.com",
     "description": "QuickPublicRecords.com provides fast access to billions of public records. They can access property records, court documents, names and aliases, phone numbers, address history, email addresses, social media information, misdemeanors and felony records, and financial disputes of individuals from local, state, and national resources. QuickPublicRecords.com provides personal details of individual by searching their 500 million phone records, 160 million property records, and 350 million people records..",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30676,
+    "title": "RB2B",
+    "website": "https://www.rb2b.com/",
+    "opt_out_url": "https://www.rb2b.com/your-privacy-choices",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@rb2b.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -8606,19 +8593,6 @@
     "is_expanded_reach": true
   },
   {
-    "id": 21240,
-    "title": "Radaris",
-    "website": "https://radaris.com/",
-    "opt_out_url": "https://radaris.com/control-privacy",
-    "opt_out_guide_url": "https://www.optery.com/radaris-how-to-opt-out-and-remove-yourself-from-radaris-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "customer-service@radaris.com",
-    "description": "Radaris is a data broker site that provides detailed profiles of almost everyone in the United States by accessing public records and social media profiles. Anyone can search the Radaris site for free by entering a name, email address, phone number, or company name into search fields and access information; accounts on social media, names of relatives, work experience and resumes, age, full names, current addresses, photos and videos, criminal records, and even death certificates. If you are concerned about your personal information being on display on websites like Radaris, take action and Opt Out. Follow the steps in Optery’s Opt Out guide provided below and remove your private data from Radaris.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26271,
     "title": "Radaris Germany",
     "website": "https://radaris.de/",
@@ -8629,19 +8603,6 @@
     "description": "Radaris operates as a comprehensive people search engine, gathering vast amounts of publicly available information to create detailed profiles on individuals. The platform aggregates data from a multitude of sources, including public records, social media profiles, and other online directories, to provide information such as addresses, phone numbers, relative connections, and property records. While it can be used to find old friends or family members, the easy accessibility of such sensitive personal data presents significant privacy concerns. The availability of this information increases an individual's exposure to risks like identity theft, stalking, fraud, and other forms of harassment. Malicious actors can exploit this data to target people for various scams or unwanted contact. To mitigate these risks, it is advisable to be cautious about the personal information shared on public online platforms and to actively seek the removal of your profile from data broker sites like Radaris through their opt-out process.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 21209,
-    "title": "Rain Street",
-    "website": "https://rain-street.org/",
-    "opt_out_url": "https://rain-street.org/page/contact",
-    "opt_out_guide_url": "https://www.optery.com/rain-street-org-how-to-opt-out-of-rain-street-org-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@arrestfacts.com",
-    "description": "Rain-Street.org collects criminal records, court records, police records, and civil records. The search engine on the Rain-Street.org website allows access to information about court proceedings and criminal histories with simple name searches. Records can contain detailed descriptions of criminal charges, arrests and convictions.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -8669,19 +8630,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 22222,
-    "title": "RealPeopleSearch",
-    "website": "https://realpeoplesearch.com/",
-    "opt_out_url": "https://realpeoplesearch.com/about/remove-my-info",
-    "opt_out_guide_url": "https://www.optery.com/realpeoplesearch-how-to-opt-out-of-realpeoplesearch-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@realpeoplesearch.com",
-    "description": "RealPeopleSearch is a people search website that allows anyone to search for an individual by name, address, phone number, and email address. Additional detailed information like names of relatives, traffic tickets, age and date of birth, criminal records, marriage records, divorce records, and arrest records can also be accessed. You might want to consider opting out of RealPeopleSearch. The RealPeopleSearch site collects and stores personal information about you without your consent. This information can be obtained without your knowledge or permission by just about anyone.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
   },
   {
     "id": 26287,
@@ -8743,7 +8691,7 @@
     "opt_out_guide_url": "https://www.optery.com/realtyhop-how-to-opt-out-of-realtyhop-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=rW0zlb0chxE",
     "email": "privacy-realtyhop@renthop.com",
-    "description": "RealtyHop is a data broker that allows you to search for homes, condos, apartments for sale, foreclosed homes, and homes for rent. It aggregates listings from multiple listing services and then filters them based on user preferences. The service is free to users, who can set up an account and search for properties by city, price, and other criteria. However, there are some downsides to using RealtyHop. The company makes money by selling data about its users to real estate agents. Whenever a user saves a property on RealtyHop, the site notifies agents who have access to that property so they can contact the user directly.",
+    "description": "RealtyHop is a data broker that allows you to search for homes, condos, apartments for sale, foreclosed homes, and homes for rent. It aggregates listings from multiple listing services and then filters them based on user preferences. The service is free to users, who can set up an account and search for properties by city, price, and other criteria. However, there are some downsides to using RealtyHop. The company makes money by selling data about its users to real estate agents. Whenever a user saves a property on RealtyHop, the site notifies agents who have access to that property so they can contact the user directly. ",
     "type": "People Search Site",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -8771,7 +8719,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8784,7 +8732,7 @@
     "email": "help@truthfinder.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -8840,19 +8788,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21410,
-    "title": "Rehold",
-    "website": "https://rehold.com/",
-    "opt_out_url": "https://rehold.com/control/privacy",
-    "opt_out_guide_url": "https://www.optery.com/rehold-how-to-opt-out-of-rehold-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "removals-rehold@rehold.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": false
-  },
-  {
     "id": 20824,
     "title": "Remodeling.com",
     "website": "https://remodeling.com/",
@@ -8902,7 +8837,7 @@
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
-    "is_expanded_reach": true
+    "is_expanded_reach": false
   },
   {
     "id": 27272,
@@ -9042,7 +8977,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@revonect.com",
-    "description": "Revonect.com is a business and professional search website. Users may search for people via country, by name, or by the type of industry. Data displayed on each person’s profile includes full names, email addresses, job titles, current employer(s), coworkers, peers, and location of businesses.",
+    "description": "Revonect.com is a business and professional search website. Users may search for people via\ncountry, by name, or by the type of industry. Data displayed on each person’s profile includes full\nnames, email addresses, job titles, current employer(s), coworkers, peers, and location of businesses.",
     "type": "B2B Lead Generation",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
@@ -9230,6 +9165,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 28329,
+    "title": "SalesGear",
+    "website": "https://www.salesgear.io/",
+    "opt_out_url": "",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@salesgear.io",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
     "id": 20505,
     "title": "SalesIntel",
     "website": "https://salesintel.io/",
@@ -9239,33 +9187,20 @@
     "email": "data@salesIntel.io",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
     "id": 21120,
     "title": "Salesforce",
     "website": "https://www.salesforce.com/",
-    "opt_out_url": "https://datasubjectrequest.salesforce.com/privacy?_ga=2.96101916.1229624149.1740510100-1624370485.1739201108",
+    "opt_out_url": "https://www.salesforce.com/company/legal/privacy/data-subject-request/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacy@salesforce.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 26498,
-    "title": "Salesgear.io",
-    "website": "https://www.salesgear.io/",
-    "opt_out_url": "https://support.salesgear.io/en/articles/5646120-how-do-you-opt-out-a-contact",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@salesgear.io",
-    "description": "Salesgear.io is a sales engagement platform that provides B2B companies with tools for outbound lead generation. The service offers a searchable database of over 200 million business contacts, allowing sales teams to find verified email addresses and phone numbers for their prospects. Its primary customers are sales and marketing professionals who use the platform to automate multi-channel outreach campaigns across email, phone, SMS, and LinkedIn. The platform's exposure of direct contact information, such as work emails and phone numbers, creates privacy risks for the individuals in its database. This data could be misused for targeted phishing scams, excessive spam, and unwanted communications outside of a professional context. To mitigate these risks, professionals should be mindful of the information they share on business networking sites and can request to have their data removed from the Salesgear.io database.",
-    "type": "B2B Lead Generation",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -9343,7 +9278,7 @@
     "email": "privacy@seamlessleads.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -9386,19 +9321,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 22214,
-    "title": "SearchPeopleFree.net",
-    "website": "https://searchpeoplefree.net/",
-    "opt_out_url": "https://searchpeoplefree.net/resource/remove-my-info",
-    "opt_out_guide_url": "https://www.optery.com/searchpeoplefree-net-how-to-opt-out-of-searchpeoplefree-net-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@searchpeoplefree.net",
-    "description": "Anyone can easily locate lost friends, family members, find phone numbers, home address, social media profiles or run a background check on just about anyone on the SearchPeopleFree.net website. The site is a people finder data broker and allows you to find just about anyone with simple information like a name or phone number. Having your personal information displayed for anyone to see can be very unnerving. If you are concerned about your personal information being exposed on SearchPeopleFree.net, consider opting out, and get your personal information removed. Step-by-step opt out instructions are provided below.",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 21164,
     "title": "SearchPublicRecords.com",
     "website": "https://www.searchpublicrecords.com/",
@@ -9406,9 +9328,9 @@
     "opt_out_guide_url": "https://www.optery.com/search-public-records-how-to-opt-out-of-search-public-records-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=WyTrpQvLQdE",
     "email": "support@searchpublicrecords.com",
-    "description": "Search Public Records is a people search site that displays personal information from 160 million property records, 500 million phone records and 350 million public records. Anonymous name, property address and phone number searches can expose arrest records, warrants, financial liens, bankruptcies, social media profiles and posts, current and previous residential and business addresses, names of relatives, names of neighbors, and the registered location of phone numbers.",
+    "description": "Search Public Records is a people search site that displays personal information from 160 million property records, 500 million phone records and 350 million public records. Anonymous name, property address and phone number searches can expose arrest records, warrants, financial liens, bankruptcies, social media profiles and posts, current and previous residential and business addresses, names of relatives, names of neighbors, and the registered location of phone numbers. ",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -9490,6 +9412,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 28551,
+    "title": "Seedtable",
+    "website": "https://seedtable.com/",
+    "opt_out_url": "",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "hello@seedtable.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 26705,
     "title": "SeekHD",
     "website": "https://www.seekhd.com/",
@@ -9523,19 +9458,6 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacychoice@semcasting.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
-    "id": 20816,
-    "title": "SentiLink",
-    "website": "https://www.sentilink.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@sentilink.com",
     "description": "",
     "type": "Marketing",
     "optery_support_tier": "Core",
@@ -9590,7 +9512,7 @@
     "email": "rivacy@truthfinder.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -9603,7 +9525,7 @@
     "email": "support@shopify.com",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -9620,16 +9542,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 26748,
+    "id": 21057,
     "title": "SignalHire",
     "website": "https://www.signalhire.com/",
-    "opt_out_url": "https://www.signalhire.com/do-not-sell/",
+    "opt_out_url": "https://www.signalhire.com/opt-out",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@signalhire.com",
-    "description": "SignalHire operates as a global platform for contact discovery and outreach, primarily serving recruiters, sales teams, and marketers. Their database contains real-time verified business and personal emails, phone numbers, and social media profiles for over 850 million people and 30 million companies. The service is often used to enrich lead or candidate profiles by instantly revealing contact details through a browser extension while browsing sites like LinkedIn, Twitter, and Facebook. This extensive collection and exposure of personal contact information, including phone numbers and private emails, create significant privacy risks. Malicious actors could leverage this data for sophisticated phishing scams, identity theft, or targeted harassment and doxxing. To mitigate these risks, individuals should be cautious about the information they share on professional networking sites and can request to opt out of data broker databases like SignalHire.",
+    "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Custom Removals",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -9644,19 +9566,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 22707,
-    "title": "SimpleContacts",
-    "website": "https://www.simplecontacts.com/",
-    "opt_out_url": "https://www.simplecontacts.com/opt-out",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@simplecontacts.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
   },
   {
     "id": 26362,
@@ -9733,7 +9642,7 @@
     "email": "support@mailer.intelius.com",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -9777,7 +9686,7 @@
   },
   {
     "id": 26616,
-    "title": "SoundCloud Global Limited &#038; Co. KG",
+    "title": "SoundCloud Global Limited & Co. KG",
     "website": "https://soundcloud.com/",
     "opt_out_url": "",
     "opt_out_guide_url": "",
@@ -9841,19 +9750,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21029,
-    "title": "SouthCarolinaPublicRecords.com",
-    "website": "http://southcarolinapublicrecords.com",
-    "opt_out_url": "https://www.truthfinder.com/opt-out/v2/submit/",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
     "id": 21327,
     "title": "SouthDakotaCourtRecords.us",
     "website": "https://southdakotacourtrecords.us/",
@@ -9865,19 +9761,6 @@
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
-  },
-  {
-    "id": 20808,
-    "title": "Specialists Marketing Services",
-    "website": "https://sms-inc.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "dataprivacyteam@sms-inc.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
   },
   {
     "id": 20807,
@@ -9932,29 +9815,16 @@
     "is_expanded_reach": false
   },
   {
-    "id": 20806,
-    "title": "SpyCloud",
-    "website": "https://www.spycloud.com",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "legal@spycloud.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": true
-  },
-  {
     "id": 18604,
     "title": "SpyDialer",
     "website": "https://spydialer.com/",
-    "opt_out_url": "https://spydialer.com/Consumers/",
+    "opt_out_url": "https://www.spydialer.com/optout",
     "opt_out_guide_url": "https://www.optery.com/spydialer-how-to-opt-out-of-spydialer-step-by-step-instructions/",
     "opt_out_guide_video_url": "",
-    "email": "",
+    "email": "support@spydialer.com",
     "description": "SpyDialer is a free lookup service. Anyone can find out information about a phone number, address, person, or email address. SpyDialer has collected the information associated with billions of phone numbers and provides that information with a free search on their website. Users of the website can find out who is texting them or who a phone number is registered to, as well as find out the name and photos of the phone owners. SpyDialer even provides information for unpublished phone numbers and uses a voicemail search to identify cell phone number owners.",
     "type": "People Search Site",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -9967,7 +9837,7 @@
     "email": "deletemyinfo@spyfly.com",
     "description": "Spyfly is a data broker that offers public record background checks for people in the United States. The site provides users with access to data from thousands of different sources, including government records and private databases. Spyfly is often used by employers to screen potential employees, landlords to screen potential tenants, and people looking for information on someone they are dating or considering doing business with. While Spyfly may be a useful tool for some people, others may not want their personal information to be easily accessible by anyone who wants to search for it. If you choose not to opt-out of Spyfly, your personal information will remain public and accessible to anyone. This could put you at risk for identity theft, fraud, or other malicious activities. Additionally, your information may be sold to third-party marketers without your consent. This could lead to unwanted marketing messages and spam as a result.",
     "type": "People Search Site",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -10042,7 +9912,7 @@
     "opt_out_url": "https://staterecords.org/optout",
     "opt_out_guide_url": "https://www.optery.com/staterecords-org-how-to-opt-out-of-staterecords-org/",
     "opt_out_guide_video_url": "",
-    "email": "support@staterecords.org",
+    "email": "privacy@staterecords.org",
     "description": "StateRecords.org is a website that allows people to view public records of individuals containing details like age, current and past cities of residence, birth and death records, marriage and divorce records, criminal records and court documents, property records, and tax records.",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
@@ -10309,19 +10179,6 @@
     "is_expanded_reach": true
   },
   {
-    "id": 21406,
-    "title": "Telephone Directories",
-    "website": "https://www.telephonedirectories.us/",
-    "opt_out_url": "https://www.telephonedirectories.us/Edit_Records",
-    "opt_out_guide_url": "https://www.optery.com/telephone-directories-how-to-opt-out-of-telephone-directories-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "support@telephonedirectories.us",
-    "description": "Telephone Directories is a people search engine. Users can anonymously search over 500 million public records for the phone numbers, location history, birthday, names of family members, email addresses and home addresses of individuals on the Telephone Directories website.",
-    "type": "People Search Site",
-    "optery_support_tier": "Core",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26396,
     "title": "Telguarder AS",
     "website": "https://www.telguarder.com/",
@@ -10342,7 +10199,7 @@
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "privacy@infotracer.com",
-    "description": "Tennessee Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Tennessee using a first and last name, and the Tennessee county where they live. The site accesses Tennessee public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee.",
+    "description": "Tennessee Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Tennessee using a first and last name, and the Tennessee county where they live. The site accesses Tennessee public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee. ",
     "type": "People Search Site",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
@@ -10416,7 +10273,7 @@
     "id": 21387,
     "title": "TexasWarrantRoundup.org",
     "website": "https://texaswarrantroundup.org/",
-    "opt_out_url": "https://texaswarrantroundup.org/InfoPayOpt-OutNew.pdf",
+    "opt_out_url": "https://texaswarrantroundup.org/InfoPay%20Opt-Out%20New.pdf",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
     "email": "support@VerifyRecords.com",
@@ -10531,7 +10388,7 @@
   },
   {
     "id": 26547,
-    "title": "The National Directory of Registered Tax Return Preparers &#038; Professionals, Ltd.",
+    "title": "The National Directory of Registered Tax Return Preparers & Professionals, Ltd.",
     "website": "https://ptindirectory.com/",
     "opt_out_url": "https://www.ptindirectory.com/ccpa.cfm",
     "opt_out_guide_url": "",
@@ -10566,19 +10423,6 @@
     "description": "The Verge is a prominent technology news website operated by Vox Media, and it is not a data broker. The platform publishes news, in-depth feature stories, product reviews, guidebooks, and podcasts focused on technology, science, and entertainment. Its primary service is journalism and editorial content, not the collection and sale of personal data for marketing or identification purposes. As a news and media company, The Verge's business model is based on advertising and, more recently, a partial subscription service for premium content. Because The Verge is not a data broker, it does not offer a searchable database of personal information, and therefore does not pose the specific privacy risks associated with people-search sites, such as doxxing, identity theft, or stalking. The personal information it collects from users is for operational purposes like managing subscriptions and communications, similar to other online publications. While its privacy policy mentions that some data disclosure could be considered \"sales\" or \"sharing\" under certain laws, this is related to advertising and marketing practices, not selling comprehensive personal profiles. Individuals can protect their privacy by limiting the information they share when subscribing or interacting with the site and by managing their cookie preferences.",
     "type": "",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 24061,
-    "title": "The Yankee Group",
-    "website": "https://www.yankeegroup.com/",
-    "opt_out_url": "https://www.yankeegroup.com/optout",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@yankeegroup.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -10682,7 +10526,7 @@
     "email": "",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -10803,19 +10647,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 22223,
-    "title": "TruePeopleSearch.net",
-    "website": "https://truepeoplesearch.net/",
-    "opt_out_url": "https://truepeoplesearch.net/remove-my-info",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@truepeoplesearch.net",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26716,
     "title": "Trulia, LLC",
     "website": "https://www.trulia.com/",
@@ -10829,19 +10660,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 19490,
-    "title": "Trustoria",
-    "website": "https://trustoria.com/",
-    "opt_out_url": "https://trustoria.com/control/privacy",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "removals@trustoria.com",
-    "description": "Trustoria.com is a background check website focusing on industry professionals. The site uses a search system which filters by name, location, and job title. People’s names, education, job titles, work history, industry specializations, general locations, and even current jobs and positions are displayed.",
-    "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
     "id": 17298,
     "title": "TruthFinder",
     "website": "https://www.truthfinder.com/",
@@ -10849,7 +10667,7 @@
     "opt_out_guide_url": "https://www.optery.com/truthfinder-how-to-opt-out-and-remove-yourself-from-truthfinder-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=jkeH5yEnC-w",
     "email": "privacy@truthfinder.com",
-    "description": "TruthFinder.com is a people search site. Social media profiles, personal photos, police records, background checks, civil judgments, education and employment records, financial assets and liabilities, names of neighbors and relatives, property records, birth and death records and more can be accessed from millions of public records. A simple name or phone number search on the TruthFinder website displays personal information.",
+    "description": "TruthFinder.com is a people search site. Social media profiles, personal photos, police records, background checks, civil judgments, education and employment records, financial assets and liabilities, names of neighbors and relatives, property records, birth and death records and more can be accessed from millions of public records. A simple name or phone number search on the TruthFinder website displays personal information. ",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
@@ -10998,19 +10816,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 21056,
-    "title": "USA Public Data Search",
-    "website": "https://usa-official.com/",
-    "opt_out_url": "https://usa-official.com/optout",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@usa-official.com",
-    "description": "",
-    "type": "People Search Site",
-    "optery_support_tier": "Extended",
-    "is_expanded_reach": false
-  },
-  {
     "id": 20491,
     "title": "USADATA",
     "website": "https://www.usadata.com/",
@@ -11034,19 +10839,6 @@
     "description": "No description available.",
     "type": "People Search Site",
     "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 18261,
-    "title": "USATrace",
-    "website": "https://usatrace.com/",
-    "opt_out_url": "https://www.usatrace.com/contact-us/",
-    "opt_out_guide_url": "https://www.optery.com/usatrace-how-to-opt-out-of-usatrace-step-by-step-instructions/",
-    "opt_out_guide_video_url": "",
-    "email": "research@usatrace.com",
-    "description": "USA Trace is a people search data broker. Access to billions of verified public records allows anyone to initiate background check searches, marriage and divorce searches and searches by social security number on the USATrace website. Full names, age, current and past addresses and phone numbers. email address and names of spouses and relatives are some of the types of personal information provided.",
-    "type": "People Search Site",
-    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   },
   {
@@ -11082,23 +10874,10 @@
     "opt_out_url": "https://www.usphonebook.com/removal",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "",
+    "email": "support@usphonebook.com",
     "description": "",
     "type": "People Search Site",
     "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 25327,
-    "title": "USPhoneLookup",
-    "website": "https://usphonelookup.com/",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "support@usphonelookup.com",
-    "description": "",
-    "type": "Phone Directory",
-    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -11141,6 +10920,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 29482,
+    "title": "Uloop",
+    "website": "https://www.uloop.com/",
+    "opt_out_url": "https://www.uloop.com/contact.php",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "contactemail@uloop.com",
+    "description": "",
+    "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
     "id": 20786,
     "title": "Unearth Campaigns",
     "website": "https://www.unearthcampaigns.com",
@@ -11152,6 +10944,19 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
+  },
+  {
+    "id": 30644,
+    "title": "Unify GTM",
+    "website": "https://www.unifygtm.com/",
+    "opt_out_url": "https://www.unifygtm.com/do-not-sell-my-info",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@unifygtm.com",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
   },
   {
     "id": 21413,
@@ -11187,8 +10992,21 @@
     "opt_out_guide_url": "https://www.optery.com/unmask-how-to-opt-out-of-unmask-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=6nzj1B8a1k0",
     "email": "contact@unmask.com",
-    "description": "UnMask is a people search website that offers its users a wide range of information about individuals. Not only do they provide basic information like contact records and educational history, but their data also includes criminal and court records, property ownership records, and professional license records. They source this information from public government records and other open sources. This information can be useful in a background search, but if you’re the one whose data is exposed online, it can lead to serious safety risks. For millions of people, this personal and even confidential information is accessible online without much effort on the part of strangers.",
+    "description": "UnMask is a people search website that offers its users a wide range of information about individuals. Not only do they provide basic information like contact records and educational history, but their data also includes criminal and court records, property ownership records, and professional license records. They source this information from public government records and other open sources. This information can be useful in a background search, but if you’re the one whose data is exposed online, it can lead to serious safety risks. For millions of people, this personal and even confidential information is accessible online without much effort on the part of strangers. ",
     "type": "People Search Site",
+    "optery_support_tier": "Ultimate",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 31623,
+    "title": "Untitled",
+    "website": "https://getuntitled.ai/",
+    "opt_out_url": "https://getuntitled.ai/do-not-sell-or-share-my-info/",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "support@getuntitled.ai",
+    "description": "",
+    "type": "B2B Lead Generation",
     "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
@@ -11199,10 +11017,23 @@
     "opt_out_url": "https://www.uplead.com/opt-out-request/",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "privacy@uplead.com",
+    "email": "support@uplead.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30684,
+    "title": "Upcell",
+    "website": "https://www.upcell.io/",
+    "opt_out_url": "https://www.upcell.io/data-claim",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@upcell.io",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -11293,7 +11124,7 @@
     "email": "privacy@veeva.com",
     "description": "",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -11622,45 +11453,6 @@
     "is_expanded_reach": false
   },
   {
-    "id": 27245,
-    "title": "WebMD",
-    "website": "https://doctor.webmd.com",
-    "opt_out_url": "",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "userprivacy@webmd.net",
-    "description": "WebMD's doctor directory is a comprehensive online database of healthcare providers, primarily serving patients in the United States who are searching for physicians, dentists, and other medical professionals. The platform allows users to search for doctors by specialty, condition, location, and accepted insurance plans, providing detailed profiles that include professional statements, educational background, board certifications, and patient reviews. While intended as a helpful resource for patients, the public availability of this professional information, including practice locations and contact details, can pose privacy risks for healthcare providers. This information could potentially be misused by individuals for harassment, unsolicited marketing, or other unwanted contact. To mitigate these risks, medical professionals should be mindful of the information they choose to display publicly and can claim and manage their profiles on the platform. Individuals also have the option to request the removal of their information from the directory.",
-    "type": "Business Search",
-    "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 26695,
-    "title": "WebMD Health Corp.",
-    "website": "https://www.webmd.com/",
-    "opt_out_url": "https://www.webmd.com/about-webmd-policies/about-ccpa-do-not-sell",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@webmd.com",
-    "description": "WebMD is a leading online source for health and medical news and information, offering a wide range of services for both consumers and healthcare professionals. Users can research symptoms, learn about medical conditions, and find information on drugs and treatments. While providing valuable health resources, WebMD collects personal and sensitive information about its users' health interests and online activities. This data, which can include conditions you search for and content you view, is used for targeted advertising and may be combined with information from external sources and shared with third-party advertising partners and data brokers. The collection and sharing of such sensitive health-related data create significant privacy risks, as it can be used to build detailed profiles about individuals' health concerns, potentially leading to discrimination or unwanted marketing. To protect their privacy, individuals should be cautious about the information they share and can request access, correction, or deletion of their personal information by contacting WebMD.",
-    "type": "Profile Data Broker",
-    "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
-  },
-  {
-    "id": 20777,
-    "title": "Webbula",
-    "website": "https://www.webbula.com",
-    "opt_out_url": "https://webbula.com/opt-out-request-d/#OptOut",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "privacy@webbula.com",
-    "description": "",
-    "type": "Marketing",
-    "optery_support_tier": "Ultimate",
-    "is_expanded_reach": false
-  },
-  {
     "id": 26269,
     "title": "WebsiteOutlook",
     "website": "https://websiteoutlook.com/",
@@ -11671,6 +11463,19 @@
     "description": "WebsiteOutlook is a free online tool used to evaluate websites by providing a range of analytics and estimated values. It offers users insights into a site's estimated worth, daily income, traffic details, Alexa rank, backlinks, and other web-based data. The primary audience includes individuals and businesses looking to buy or sell websites, as well as those conducting competitive research or assessing a website's performance. A notable privacy concern is the platform's publication of WHOIS records, which can publicly expose the personal contact information of domain owners, such as their name, address, and email, if domain privacy is not enabled. This exposure creates a risk of unsolicited contact, spam, and could potentially be exploited for doxxing or harassment. To mitigate these risks, website owners should utilize WHOIS privacy services when registering domains to keep their personal information private. It is also a good practice to periodically check such online tools to understand what information about your own web properties is publicly accessible.",
     "type": "Business Search",
     "optery_support_tier": "Custom Removals",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 30653,
+    "title": "Weekday",
+    "website": "https://www.weekday.works/",
+    "opt_out_url": "https://www.weekday.works/delete-data",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@weekday.works",
+    "description": "",
+    "type": "B2B Lead Generation",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -11752,6 +11557,19 @@
     "is_expanded_reach": false
   },
   {
+    "id": 30683,
+    "title": "WinR Data",
+    "website": "https://www.winrdata.com/",
+    "opt_out_url": "https://privacyportal-au.onetrust.com/webform/ad3cafad-4bf2-4d22-951f-57cc1fd05690/d1a19402-f516-4c1f-8ce0-9f58e9cecbd9",
+    "opt_out_guide_url": "",
+    "opt_out_guide_video_url": "",
+    "email": "privacy@winrdata.com",
+    "description": "",
+    "type": "Marketing",
+    "optery_support_tier": "Core",
+    "is_expanded_reach": false
+  },
+  {
     "id": 20773,
     "title": "Windfall",
     "website": "https://www.windfall.com",
@@ -11811,9 +11629,9 @@
     "opt_out_guide_url": "https://www.optery.com/wiza-how-to-opt-out-of-wiza-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=PbOaeKRap1s",
     "email": "hello@wiza.co",
-    "description": "Wiza is a business-to-business lead generation platform that works in conjunction with LinkedIn. It builds lists of work and personal email addresses and phone numbers to increase outbound sales and generate higher profits.",
+    "description": "Wiza is a business-to-business lead generation platform that works in conjunction with LinkedIn. It builds lists of work and personal email addresses and phone numbers to increase outbound sales and generate higher profits. ",
     "type": "B2B Lead Generation",
-    "optery_support_tier": "Ultimate",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -11876,7 +11694,7 @@
     "opt_out_guide_url": "https://www.optery.com/wyty-how-to-opt-out-of-wyty-step-by-step-instructions/",
     "opt_out_guide_video_url": "https://www.youtube.com/watch?v=F_urAW5XTac",
     "email": "support@wyty.com",
-    "description": "Wyty is a data broker with search features such as Name Lookup, Address Lookup, and Phone Lookup. According to their website, it was developed with the intention of bringing people together. While that may sound noble, in reality people search sites like Wyty create the opportunity for abuse and fraud. Founded in 2004, Wyty branded itself as a leading people search solution and promotes finding and reconnecting individuals. Though its website emphasizes providing accurate results, it is possible to find outdated and false information. Through Wyty you can discover a person’s name, address history, landline or mobile phone number, email, social media accounts, and more. Wyty compiles reports from billions of public records.",
+    "description": "Wyty is a data broker with search features such as Name Lookup, Address Lookup, and Phone Lookup. According to their website, it was developed with the intention of bringing people together. While that may sound noble, in reality people search sites like Wyty create the opportunity for abuse and fraud. Founded in 2004, Wyty branded itself as a leading people search solution and promotes finding and reconnecting individuals. Though its website emphasizes providing accurate results, it is possible to find outdated and false information. Through Wyty you can discover a person’s name, address history, landline or mobile phone number, email, social media accounts, and more. Wyty compiles reports from billions of public records. ",
     "type": "People Search Site",
     "optery_support_tier": "Core",
     "is_expanded_reach": false
@@ -11934,16 +11752,29 @@
     "is_expanded_reach": false
   },
   {
-    "id": 27286,
-    "title": "Yellowbook",
-    "website": "https://yellowbook.com",
-    "opt_out_url": "",
+    "id": 22219,
+    "title": "YellowBook",
+    "website": "https://www.yellowbook.com/",
+    "opt_out_url": "https://www.beenverified.com/app/optout/search",
+    "opt_out_guide_url": "https://www.optery.com/yellowbook-how-to-opt-out-of-yellowbook-step-by-step-instructions/",
+    "opt_out_guide_video_url": "https://www.youtube.com/watch?v=pL4guNDhGjU",
+    "email": "privacy.officer@hibu.com",
+    "description": "YellowBook is a search directory for people and businesses. More and more people value their privacy in today’s technology-advanced world where personal information can be used for both good and bad. In order to prevent their private information from being bought and sold to anyone online, individuals are exercising their right opt out of data brokers like YellowBook.",
+    "type": "People Search Site",
+    "optery_support_tier": "Extended",
+    "is_expanded_reach": false
+  },
+  {
+    "id": 20488,
+    "title": "Yobi.AI",
+    "website": "https://www.yobi.ai/",
+    "opt_out_url": "https://www.yobi.ai/opt-out",
     "opt_out_guide_url": "",
     "opt_out_guide_video_url": "",
-    "email": "privacy.officerUS@hibu.com",
-    "description": "Yellowbook.com operates as a multifaceted data broker, providing both business directory services and comprehensive individual profiles. Owned by the digital marketing company Hibu, its people search functionality is powered by the major data aggregator BeenVerified, offering details on an individual's background, professional history, and property information. The platform is primarily utilized by businesses for marketing and lead generation, allowing them to analyze consumer demographics and target specific individuals. The exposure of such detailed personal information presents significant privacy risks, including potential misuse by malicious actors for identity theft, stalking, or fraud. Because Yellowbook's consumer data is sourced from other data brokers, individuals seeking to protect themselves must not only limit the personal information they share online but also send opt-out requests to both Hibu and BeenVerified to have their information removed.",
-    "type": "People Search Site",
-    "optery_support_tier": "Custom Removals",
+    "email": "info@yobi.ai",
+    "description": "",
+    "type": "Marketing",
+    "optery_support_tier": "Extended",
     "is_expanded_reach": false
   },
   {
@@ -11997,19 +11828,6 @@
     "type": "Marketing",
     "optery_support_tier": "Core",
     "is_expanded_reach": true
-  },
-  {
-    "id": 26576,
-    "title": "ZipRecruiter, Inc.",
-    "website": "https://www.ziprecruiter.com/",
-    "opt_out_url": "https://www.ziprecruiter.com/ccpa-opt-out",
-    "opt_out_guide_url": "",
-    "opt_out_guide_video_url": "",
-    "email": "dsars@ziprecruiter.com",
-    "description": "ZipRecruiter is an online employment marketplace that connects job seekers with employers. The platform utilizes AI-driven technology to match candidates with relevant job openings, distributing job postings to over 100 other job boards. For job seekers, the service is free and allows them to create a profile, upload their resume, and apply for positions, often with a \"1-click apply\" feature. Employers pay subscription fees to post jobs, access a database of resumes, and utilize tools for managing applicants. The personal information exposed on the platform includes names, contact details, employment history, and any other data individuals choose to include in their resumes. This can create privacy risks, as personal data is shared with prospective employers and recruiters, and in the past, has been exposed in a data breach. To protect their information, individuals should be cautious about the amount of sensitive data they include in their resumes and can manage their profile's visibility or delete their account.",
-    "type": "Profile Data Broker",
-    "optery_support_tier": "Custom Removals",
-    "is_expanded_reach": false
   },
   {
     "id": 18602,
@@ -12138,7 +11956,7 @@
     "email": "privacy@fifty.io",
     "description": "",
     "type": "Marketing",
-    "optery_support_tier": "Extended",
+    "optery_support_tier": "Core",
     "is_expanded_reach": false
   },
   {
@@ -12424,7 +12242,7 @@
     "email": "support@ufind.name",
     "description": "",
     "type": "People Search Site",
-    "optery_support_tier": "Core",
+    "optery_support_tier": "Ultimate",
     "is_expanded_reach": false
   }
 ]

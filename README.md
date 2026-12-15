@@ -1,6 +1,6 @@
 Welcome to Optery's Open-Source Data Broker Directory, the largest and most comprehensive resource of structured data on data brokers and opting out.
 
-This directory features detailed profiles for more than 956 data brokers, including direct opt-out links and step-by-step opt-out guides.
+This directory features detailed profiles for more than 942 data brokers, including direct opt-out links and step-by-step opt-out guides.
 
 It is continuously updated and provided free to the public to increase transparency and help individuals take control of their personal data.
 
@@ -67,8 +67,8 @@ Optery helps individuals and organizations reduce the risks of physical and cybe
 * [Optery Global Privacy Control (GPC) Extension](https://chromewebstore.google.com/detail/optery-global-privacy-con/nkiidnpgmddigajgebjhcdiklebfoomm?pli=1)
 
 # Data Broker Directory
-Generated on: 2026-04-21 09:30:14
-Total Data Brokers: 956
+Generated on: 2026-12-15 19:16:13
+Total Data Brokers: 942
 
 ## Table of Contents
 - [1called.com](#26729)
@@ -77,7 +77,6 @@ Total Data Brokers: 956
 - [33Across](#21021)
 - [360 Media Direct](#20802)
 - [411.com](#17289)
-- [411.info](#18611)
 - [411reverselookup.ca](#26335)
 - [6sense Insights, Inc.](#26426)
 - [ACE Agents](#21382)
@@ -86,11 +85,13 @@ Total Data Brokers: 956
 - [AMF Internet Services Limited](#26670)
 - [ANCHOR](#21006)
 - [AWL](#21009)
+- [Accurate Append](#28529)
 - [Acxiom](#21402)
 - [Ad Direct](#20761)
 - [Adapt.io](#24227)
 - [AddrHistory](#26463)
 - [Address Scoop](#26717)
+- [AddressSearch.com](#21422)
 - [Addresses.com](#21239)
 - [Adstra (American List Counsel)](#18631)
 - [Adttribution](#21013)
@@ -133,7 +134,6 @@ Total Data Brokers: 956
 - [Apartments.com](#26690)
 - [Apollo](#21147)
 - [Appily](#20742)
-- [Areacode-Lookup](#18572)
 - [Arity](#20756)
 - [Arizona Arrests](#16843)
 - [Arizona Corporation Commission](#26522)
@@ -156,6 +156,7 @@ Total Data Brokers: 956
 - [BackgroundCheckers](#18624)
 - [BackgroundChecks.me](#21397)
 - [Backgroundcheckme.org](#21108)
+- [BatchData](#30673)
 - [Bay Collective IP, LLC](#26574)
 - [BeenVerified](#21447)
 - [Belardi Wong](#20996)
@@ -168,6 +169,7 @@ Total Data Brokers: 956
 - [Bizarchive](#19498)
 - [Bluaziende](#26569)
 - [Blue Action](#20992)
+- [Book Your Data](#20989)
 - [Brady List](#26436)
 - [Brandwatch](#20737)
 - [BrightSwipe](#20749)
@@ -176,7 +178,6 @@ Total Data Brokers: 956
 - [Bumper](#23879)
 - [Business Cheshire](#26544)
 - [Business Watch Network](#20734)
-- [BuyersRoad, Inc.](#26530)
 - [Buzzfile Media, LLC](#26749)
 - [CB Insights, Inc.](#26684)
 - [CIENCE Technologies, Inc.](#26687)
@@ -215,17 +216,15 @@ Total Data Brokers: 956
 - [Civis](#20981)
 - [Claritas](#20978)
 - [Classmates.com](#17290)
-- [Clay](#26333)
+- [Clay](#30642)
 - [Clearbit](#21150)
 - [Clearout.io](#20479)
 - [Click Search LLC](#26737)
 - [Client Command](#20803)
+- [Clodo](#31579)
 - [Clodura.AI](#26439)
 - [Closely](#26700)
-- [Clustermaps.NET](#25277)
-- [ClustrMaps](#21233)
 - [Coalition Greenwich](#20965)
-- [CocoFinder](#22234)
 - [Cognism](#20976)
 - [Colorado Arrests](#16820)
 - [ColoradoCourtRecords.us](#21361)
@@ -241,7 +240,6 @@ Total Data Brokers: 956
 - [Connected Investors](#20971)
 - [Connecticut Arrests](#16823)
 - [Connecticut Resident Directory](#21367)
-- [Connecticut Resident Directory](#21367)
 - [ConnecticutCourtRecords.us](#21363)
 - [Connext Digital](#20969)
 - [Consider](#20970)
@@ -249,7 +247,7 @@ Total Data Brokers: 956
 - [ContractorsCalifornia.org](#21201)
 - [Converge](#20928)
 - [Convex](#20967)
-- [CorporationWiki](#21443)
+- [Coresignal](#20733)
 - [Cortera, Inc.](#27241)
 - [CourtCaseFinder](#21398)
 - [CourtRec.com](#26283)
@@ -273,12 +271,12 @@ Total Data Brokers: 956
 - [DTM Deutsche Tele Medien GmbH](#26346)
 - [DTN](#20938)
 - [Dark Reading](#26334)
-- [Data Axle](#18579)
 - [Data Delivers](#20732)
 - [Data Direct Marketing](#20957)
 - [Data Trust](#18626)
 - [DataLead](#21119)
 - [DataMasters](#20735)
+- [DataMoon](#30674)
 - [Datagma](#22184)
 - [Dataline](#20956)
 - [Datanyze](#21145)
@@ -295,11 +293,9 @@ Total Data Brokers: 956
 - [Delaware Arrests](#16842)
 - [DelawareCourtRecords.us](#21359)
 - [Deluxe](#20731)
-- [Demandbase](#20945)
 - [DentistsCalifornia.org](#21419)
 - [DexKnows.com](#21158)
 - [DiabloMedia](#20943)
-- [Dice](#20730)
 - [Digdev](#20558)
 - [Digital Media Solutions](#20940)
 - [Disco Network](#20728)
@@ -307,9 +303,10 @@ Total Data Brokers: 956
 - [DocPlayer Inc.](#27244)
 - [DoctorsAtlas](#27246)
 - [DomainTools LLC](#26699)
-- [Downing &#038; Lahey Mortuaries &#038; Crematory](#26712)
+- [Downing & Lahey Mortuaries & Crematory](#26712)
 - [DrivenIQ](#20724)
 - [Drunk Drivers](#26704)
+- [Dun & Bradstreet](#22151)
 - [Dynata](#20721)
 - [EAB](#20723)
 - [ENP Network](#26659)
@@ -328,6 +325,7 @@ Total Data Brokers: 956
 - [Evorra](#20929)
 - [Exact Customer](#20722)
 - [Exact Data](#20968)
+- [Experience](#28534)
 - [Explorium Inc.](#26345)
 - [FHA Mortgage Finder](#20799)
 - [FINDGLOCAL LIMITED](#26738)
@@ -339,15 +337,14 @@ Total Data Brokers: 956
 - [Fandom, Inc.](#26484)
 - [FastBackgroundCheck](#17291)
 - [FastPeopleSearch](#21243)
-- [FastPeopleSearch.io](#22189)
 - [Fastbase Inc.](#26459)
 - [Fetcher](#20792)
 - [FinFind Ltd T/A Pomanda](#26266)
-- [FinalScout](#26348)
+- [FinalScout](#28330)
 - [Finalsite](#27248)
 - [Find Us Local](#26730)
+- [FindANeighborhood](#31578)
 - [FindLaw](#26628)
-- [FindPeopleFast.net](#22231)
 - [FindWhoCallsYou](#26632)
 - [Findem](#20924)
 - [FireArmsCalifornia.org](#21205)
@@ -356,6 +353,7 @@ Total Data Brokers: 956
 - [First Beat Media](#26456)
 - [Five by Five](#21019)
 - [FlashIntel](#20920)
+- [FlashRewards](#28535)
 - [Flexera](#27249)
 - [Florida Arrests](#16819)
 - [Florida Residents](#21199)
@@ -371,7 +369,6 @@ Total Data Brokers: 956
 - [Fraiser](#20918)
 - [Free People Directory](#21415)
 - [FreeBackgroundCheck.org](#21407)
-- [FreeBackgroundChecks.com](#21112)
 - [FreePeopleSearch](#21061)
 - [FreePeopleSearch.com](#26538)
 - [FreePeopleSearch.io](#27250)
@@ -381,6 +378,7 @@ Total Data Brokers: 956
 - [FullEnrich](#26288)
 - [FuryForums.com](#26513)
 - [Fushia Media](#20913)
+- [G2](#28536)
 - [GOVWARRANTSEARCH.ORG](#21391)
 - [Gale](#20716)
 - [Geekadelphia](#26392)
@@ -397,14 +395,16 @@ Total Data Brokers: 956
 - [Golden Recursion Inc.](#26583)
 - [GovQA](#27252)
 - [GovTribe, Inc.](#26315)
-- [GovernmentRegistry.org](#21437)
 - [Granicus, LLC](#27251)
 - [Grassroots Analytics](#20909)
 - [GrayHair](#20910)
 - [GroundTruth](#20768)
+- [GrowJo](#28332)
 - [Growbots](#20691)
 - [H1](#20686)
 - [Hawaii Arrests](#16844)
+- [HawaiiCourtRecords.us](#21365)
+- [Healthgrades](#28537)
 - [Healthline Media](#26640)
 - [Hearst Communications, Inc.](#26316)
 - [Heartbeat.AI](#23282)
@@ -415,7 +415,6 @@ Total Data Brokers: 956
 - [Homes.com](#26545)
 - [Homeyou, Inc.](#26528)
 - [Houston Association of REALTORS®](#26658)
-- [HudwayGlass](#21411)
 - [Hunter](#27243)
 - [Hunter Web Services, Inc.](#26671)
 - [Huntmails](#26453)
@@ -431,6 +430,7 @@ Total Data Brokers: 956
 - [Illinois Arrests](#16817)
 - [Illinois Prison Talk](#26565)
 - [IllinoisCourtRecords.us](#21352)
+- [ImportKey](#28335)
 - [InMobi](#20680)
 - [Indiana Arrests](#16840)
 - [IndianaCourtRecords.us](#21353)
@@ -452,6 +452,7 @@ Total Data Brokers: 956
 - [JailBase](#27256)
 - [Jhonata Menezes dos Santos Desenvolvimento](#26573)
 - [JobLookup Ltd](#26314)
+- [Juicebox](#30641)
 - [KB Synergy](#20889)
 - [KYC Data](#20532)
 - [Kansas Arrests](#16833)
@@ -475,6 +476,7 @@ Total Data Brokers: 956
 - [Lead Me Media](#20588)
 - [Lead411](#20883)
 - [LeadAR](#27257)
+- [LeadGenius](#30646)
 - [LeadIQ](#21121)
 - [LeadPost](#19493)
 - [LeadZod](#20860)
@@ -492,14 +494,16 @@ Total Data Brokers: 956
 - [LiveIntent](#20874)
 - [LiveRamp](#21149)
 - [LizDev](#20574)
+- [Local Crime News](#21146)
 - [Local Pages](#26742)
-- [Locate-Friend](#21095)
 - [LocateFamily.com](#26747)
 - [LocatePeople.org](#27258)
 - [LocateSmarter](#20572)
-- [Lookify](#26554)
+- [Lookify.io](#16873)
+- [Lookups.io](#28554)
 - [Louisiana Arrests](#16832)
 - [LouisianaCourtRecords.us](#21349)
+- [Lusha](#21135)
 - [M+R](#20872)
 - [M1 Data](#20864)
 - [MATCHBOOK](#20867)
@@ -509,7 +513,7 @@ Total Data Brokers: 956
 - [Maine Arrests](#16835)
 - [MaineCourtRecords.us](#21348)
 - [MansionQuest.com](#26688)
-- [MapQuest, Inc.](#26745)
+- [MapQuest](#30282)
 - [Marinus Analytics](#20564)
 - [MarketForce](#20869)
 - [MarketOps](#20868)
@@ -520,14 +524,14 @@ Total Data Brokers: 956
 - [Massachusetts Arrests](#16824)
 - [Massachusetts People Records](#26293)
 - [Match and Append](#20562)
+- [MaxPreps](#29484)
 - [MediFind](#26696)
 - [Media Source Solutions](#20866)
 - [MediaMath](#20556)
 - [MediaSoft](#20859)
 - [MediaWallah](#20861)
-- [Mediaocean](#21020)
 - [Melissa](#19492)
-- [Men Stopping Violence](#26281)
+- [Men Stopping Violence](#28555)
 - [MerchantCircle](#26743)
 - [Merkle](#20552)
 - [Michigan Arrests](#16814)
@@ -563,13 +567,13 @@ Total Data Brokers: 956
 - [NEXXA](#20851)
 - [NFocus](#20852)
 - [NJPropertyRecords](#21093)
+- [NPI Profile](#28276)
 - [NPIR.org](#26412)
 - [Names and Facts](#26636)
 - [National Public Data](#20486)
 - [Native American Netroots](#27260)
 - [Nebraska Arrests](#16836)
 - [NebraskaCourtRecords.us](#21342)
-- [Neighbor.Report](#21423)
 - [NeighborWho](#21418)
 - [Nestfully, LLC](#26425)
 - [NetWise](#20855)
@@ -588,7 +592,6 @@ Total Data Brokers: 956
 - [Newcon](#27262)
 - [Nexsales](#20538)
 - [NextRoll](#20849)
-- [Nexxen](#20536)
 - [Nielsen](#20795)
 - [NoCallerName](#26604)
 - [Noon AI](#26570)
@@ -601,15 +604,13 @@ Total Data Brokers: 956
 - [NorthCarolinaPublicRecords.org](#21031)
 - [NorthDakotaCourtRecords.us](#21346)
 - [NotariesCalifornia.com](#21434)
-- [Novalist](#20534)
 - [NumLooker](#26594)
 - [NumLookup](#18581)
 - [NumberGuru](#21445)
 - [Numbercom](#27263)
-- [Nuwber](#17295)
+- [Nymeria](#31628)
 - [OAN](#20526)
-- [OM's Small &#038; Medium Businesses Directory](#26471)
-- [OfficialUSA](#21103)
+- [OM’s Small & Medium Businesses Directory](#26471)
 - [Ohio Arrests](#16841)
 - [Ohio Resident Directory](#26614)
 - [Ohio Residents](#21104)
@@ -626,7 +627,8 @@ Total Data Brokers: 956
 - [OpenCorpData](#26588)
 - [OpenCorporates Ltd](#26648)
 - [OpenDataUSA](#26268)
-- [OpenGov](#26706)
+- [OpenGovWA](#29480)
+- [OpenNPI](#30682)
 - [OpenPeopleSearch](#18608)
 - [OpenPublicRecords](#21442)
 - [Optimal Fusion](#20525)
@@ -644,6 +646,7 @@ Total Data Brokers: 956
 - [PLCom.net](#26493)
 - [PLEXUSS](#20517)
 - [PROFILE.SYSTEMS](#18580)
+- [PROPERTYCHECKER](#28502)
 - [PacificEast](#21379)
 - [Pages Jaunes Solutions numériques et médias Limitée](#26559)
 - [Panjiva, Inc.](#26557)
@@ -651,6 +654,7 @@ Total Data Brokers: 956
 - [Paramount Direct Marketing](#20522)
 - [ParcelLookup.com](#26721)
 - [Path2Response](#20846)
+- [PatronView](#29485)
 - [PeepLookup](#27267)
 - [PeepsLocator](#26275)
 - [Pennsylvania Arrests](#16839)
@@ -679,7 +683,6 @@ Total Data Brokers: 956
 - [Persistent.id](#20741)
 - [PersonSearchers](#18618)
 - [Persopo.com](#21184)
-- [PhoneBooks.com](#21438)
 - [PhoneCheck Pro](#26644)
 - [PhoneHistory.com](#26462)
 - [PhoneNumberInfo.us](#21338)
@@ -699,11 +702,9 @@ Total Data Brokers: 956
 - [Prezi Inc.](#26678)
 - [PrivCo](#20842)
 - [PrivateEye](#21228)
-- [PrivateNumberChecker.com](#21154)
 - [PrivateRecords](#21420)
 - [PrivateReports](#18621)
-- [ProcessingBordeaux](#26360)
-- [PropertyChecker.com](#26454)
+- [ProcessingBordeaux](#28542)
 - [PropertyIQ](#18582)
 - [PropertyRadar](#20837)
 - [PropertyReach](#20843)
@@ -714,7 +715,6 @@ Total Data Brokers: 956
 - [Public Information Services](#21179)
 - [Public Libraries](#21034)
 - [Public Record Reports](#21053)
-- [PublicDataUSA](#21218)
 - [PublicRecordCenter.com](#21110)
 - [PublicRecords.com](#21217)
 - [PublicRecords.info](#26708)
@@ -728,17 +728,13 @@ Total Data Brokers: 956
 - [PulsePoint](#20834)
 - [PwC](#20835)
 - [Quad](#20831)
-- [Qualcomm](#20500)
 - [Qualfon](#20830)
-- [Quick People Trace](#21214)
 - [Quick Public Records](#20485)
+- [RB2B](#30676)
 - [ROC Advertising](#20511)
-- [Radaris](#21240)
 - [Radaris Germany](#26271)
-- [Rain Street](#21209)
 - [Reach Marketing](#20829)
 - [Real Performance Marketing](#20925)
-- [RealPeopleSearch](#22222)
 - [RealSatisfied](#26287)
 - [RealSource Data](#21377)
 - [ReallyGreatRate](#20833)
@@ -751,7 +747,6 @@ Total Data Brokers: 956
 - [Redbird Direct](#20827)
 - [Redfin Corporation](#26715)
 - [Redi Data](#20828)
-- [Rehold](#21410)
 - [Remodeling.com](#20824)
 - [Reonomy](#20502)
 - [Resonate](#20825)
@@ -781,9 +776,9 @@ Total Data Brokers: 956
 - [SageStream, LLC](#26416)
 - [Salary.com, LLC](#26483)
 - [SalesBlink](#26727)
+- [SalesGear](#28329)
 - [SalesIntel](#20505)
 - [Salesforce](#21120)
-- [Salesgear.io](#26498)
 - [Saleshandy – Ikigai Infotech LLP](#26299)
 - [Scanbuy](#20504)
 - [Scraping Robot](#20821)
@@ -793,7 +788,6 @@ Total Data Brokers: 956
 - [Search Quarry](#21430)
 - [SearchMobileNumber.com](#26470)
 - [SearchPeopleFree](#21224)
-- [SearchPeopleFree.net](#22214)
 - [SearchPublicRecords.com](#21164)
 - [SearchSystems Public Records](#21428)
 - [SearchUSAPeople](#21399)
@@ -801,19 +795,18 @@ Total Data Brokers: 956
 - [Searqle](#27275)
 - [Secretinfo](#18610)
 - [SeeThroughNY](#26680)
+- [Seedtable](#28551)
 - [SeekHD](#26705)
 - [SeekOut](#20766)
 - [Semcasting](#20818)
-- [SentiLink](#20816)
 - [Shadow Inc.](#26448)
 - [Share Local Media](#21376)
 - [ShareThis](#20817)
 - [SheriffsDepartment.net](#21028)
 - [Shopify](#23109)
 - [Shortlyst](#26652)
-- [SignalHire](#26748)
+- [SignalHire](#21057)
 - [SimioCloud](#20811)
-- [SimpleContacts](#22707)
 - [SimpleContacts](#26362)
 - [Simunix Ltd](#26561)
 - [SlidePlayer](#27276)
@@ -823,19 +816,16 @@ Total Data Brokers: 956
 - [Snov.io](#21126)
 - [SocialCatfish](#21182)
 - [Solar Investments Inc.](#26451)
-- [SoundCloud Global Limited &#038; Co. KG](#26616)
+- [SoundCloud Global Limited & Co. KG](#26616)
 - [Sourceit](#20813)
 - [South Carolina Arrests](#16805)
 - [South Dakota Arrests](#16804)
 - [SouthCarolinaCourtRecords.us](#21325)
-- [SouthCarolinaPublicRecords.com](#21029)
 - [SouthDakotaCourtRecords.us](#21327)
-- [Specialists Marketing Services](#20808)
 - [Spectrum Mailing Lists](#20807)
 - [Speedeon Data](#16862)
 - [Spokeo](#17279)
 - [Sprouts.ai](#26398)
-- [SpyCloud](#20806)
 - [SpyDialer](#18604)
 - [SpyFly](#21178)
 - [StageResearch](#26391)
@@ -864,7 +854,6 @@ Total Data Brokers: 956
 - [Tapad](#20797)
 - [TeamUnify, LLC](#27278)
 - [Telefi](#20496)
-- [Telephone Directories](#21406)
 - [Telguarder AS](#26396)
 - [Tennessee Arrests](#16803)
 - [TennesseeCourtRecords.us](#21328)
@@ -881,10 +870,9 @@ Total Data Brokers: 956
 - [The FEED Foundation](#27281)
 - [The Georgia Gazette, LLC](#26653)
 - [The Knot Worldwide Inc.](#26655)
-- [The National Directory of Registered Tax Return Preparers &#038; Professionals, Ltd.](#26547)
+- [The National Directory of Registered Tax Return Preparers & Professionals, Ltd.](#26547)
 - [The Real Yellow Pages](#26607)
 - [The Verge](#26541)
-- [The Yankee Group](#24061)
 - [ThePublicIndex](#26517)
 - [Therapist.com LLC](#26341)
 - [ThisNumber.com](#26697)
@@ -902,9 +890,7 @@ Total Data Brokers: 956
 - [Trestle](#20793)
 - [True Blue Analytics](#20790)
 - [TruePeopleSearch](#17297)
-- [TruePeopleSearch.net](#22223)
 - [Trulia, LLC](#26716)
-- [Trustoria](#19490)
 - [TruthFinder](#17298)
 - [TruthRecord](#18599)
 - [TruthViewer](#18620)
@@ -917,22 +903,23 @@ Total Data Brokers: 956
 - [US Phone Pro](#27283)
 - [US Search](#21242)
 - [USA People Search](#21166)
-- [USA Public Data Search](#21056)
 - [USADATA](#20491)
 - [USAPhonesBook](#26413)
-- [USATrace](#18261)
 - [USAWhitepages](#26600)
 - [USDataCorporation](#16830)
 - [USPhoneBook](#21213)
-- [USPhoneLookup](#25327)
 - [USPhoneLookup](#26265)
 - [USRECORDS](#21390)
 - [USWARRANTS](#21389)
+- [Uloop](#29482)
 - [Unearth Campaigns](#20786)
+- [Unify GTM](#30644)
 - [UnitedStatesPhonebook.com](#21413)
 - [Unity](#20492)
 - [Unmask](#17299)
+- [Untitled](#31623)
 - [UpLead](#21124)
+- [Upcell](#30684)
 - [User-Searcher](#26390)
 - [Utah Arrests](#16834)
 - [UtahCourtRecords.us](#21329)
@@ -965,16 +952,15 @@ Total Data Brokers: 956
 - [WashingtonCourtRecords.us](#21326)
 - [WeInform](#18598)
 - [Wealthminder](#27285)
-- [WebMD](#27245)
-- [WebMD Health Corp.](#26695)
-- [Webbula](#20777)
 - [WebsiteOutlook](#26269)
+- [Weekday](#30653)
 - [Wellborn Cabinet, Inc.](#26444)
 - [Wellness.com Inc.](#26587)
 - [West Virginia Arrests](#16828)
 - [WestVirginiaCourtRecords.us](#21321)
 - [Whitepages](#16513)
 - [Whoseno](#26689)
+- [WinR Data](#30683)
 - [Windfall](#20773)
 - [Wisconsin Arrests](#16800)
 - [WisconsinCourtRecords.us](#21324)
@@ -989,12 +975,12 @@ Total Data Brokers: 956
 - [X-Ray Contact](#26397)
 - [Xome](#20489)
 - [Yellow Pages Directory Inc.](#18632)
-- [Yellowbook](#27286)
+- [YellowBook](#22219)
+- [Yobi.AI](#20488)
 - [YouMail, Inc.](#26631)
 - [ZabaSearch](#21241)
 - [Zaubee](#26720)
 - [Zeta Global](#20764)
-- [ZipRecruiter, Inc.](#26576)
 - [Zlookup](#18602)
 - [ZoSearch](#27287)
 - [ZoomInfo](#17301)
@@ -1096,7 +1082,7 @@ Total Data Brokers: 956
 ## 411.com
 
 ### Description
-411.com is a people search directory. Anyone can search using a name, phone number or address to reveal a person’s current and past home addresses, age, names of relatives, and other public records. Sites like 411.com often sell personal information to third-party advertisers and companies for marketing purposes – without the consent or knowledge of the individuals.
+411.com is a people search directory. Anyone can search using a name, phone number or address to reveal a person’s current and past home addresses, age, names of relatives, and other public records. Sites like 411.com often sell personal information to third-party advertisers and companies for marketing purposes – without the consent or knowledge of the individuals. 
 
 ### Information
 - **Website**: [https://www.411.com/](https://www.411.com/)
@@ -1104,22 +1090,6 @@ Total Data Brokers: 956
 - **Opt-Out Guide**: [https://www.optery.com/411-com-how-to-opt-out-of-411-com-step-by-step-instructions/](https://www.optery.com/411-com-how-to-opt-out-of-411-com-step-by-step-instructions/)
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=scIwia0-y0k](https://www.youtube.com/watch?v=scIwia0-y0k)
 - **Email**: support@whitepages.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
-<a id='18611'></a>
-## 411.info
-
-### Description
-411.info is the first online 411 service in US and Canada. Offering a free online information service, this data broker aims to help individuals locate people, businesses, services, and addresses. Moreover, the online services they offer are free of charge, in contrast to telephone-based 411 services. The online directory services offered on their website make it easy to connect with people and services, but this also means it leaves us exposed online. Our valuable personal and business information is bought and shared online in just a few clicks without our knowledge. This often results in phishing attempts, and unwanted spam calls and emails. If you are concerned about your personal or company online security, we have created Step-by-Step instructions on How to Opt Out of 411.info-Business below.
-
-### Information
-- **Website**: [https://411.info](https://411.info)
-- **Opt-Out URL**: [https://411.info/manage/](https://411.info/manage/)
-- **Opt-Out Guide**: [https://www.optery.com/411-info-how-to-opt-out-of-411-info-step-by-step-instructions/](https://www.optery.com/411-info-how-to-opt-out-of-411-info-step-by-step-instructions/)
-- **Email**: privacy@411.info
 - **Type**: People Search Site
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
@@ -1158,7 +1128,7 @@ Total Data Brokers: 956
 
 ### Information
 - **Website**: [https://www.aceagents.ai/](https://www.aceagents.ai/)
-- **Opt-Out URL**: [https://www.aceagents.ai/privacy](https://www.aceagents.ai/privacy)
+- **Opt-Out URL**: [https://www.aceagents.ai/privacy-policy](https://www.aceagents.ai/privacy-policy)
 - **Email**: admin@aceagents.ai
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
@@ -1227,15 +1197,27 @@ Anymail Finder, operated by AMF Internet Services Limited, is a tool designed to
 
 ---
 
+<a id='28529'></a>
+## Accurate Append
+
+### Information
+- **Website**: [https://accurateappend.com/](https://accurateappend.com/)
+- **Opt-Out URL**: [https://clients.accurateappend.com/Public/OptOut/Capture](https://clients.accurateappend.com/Public/OptOut/Capture)
+- **Email**: support@accurateappend.com
+- **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
 <a id='21402'></a>
 ## Acxiom
 
 ### Description
-Acxiom is one of the biggest data brokers in the world. It holds an astronomical amount of data from multiple countries and shares this data with millions of businesses and consumers worldwide. Acxiom gathers information about people like home addresses, purchase histories, and online registrations, and uses that data to market to people.
+Acxiom is one of the biggest data brokers in the world. It holds an astronomical amount of data from multiple countries and shares this data with millions of businesses and consumers worldwide. Acxiom gathers information about people like home addresses, purchase histories, and online registrations, and uses that data to market to people. 
 
 ### Information
 - **Website**: [https://www.acxiom.com/](https://www.acxiom.com/)
-- **Opt-Out URL**: [https://isapps.acxiom.com/optout/optout.aspx](https://isapps.acxiom.com/optout/optout.aspx)
+- **Opt-Out URL**: [https://www.acxiom.com/optout/](https://www.acxiom.com/optout/)
 - **Email**: consumeradvo@acxiom.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
@@ -1292,6 +1274,21 @@ Address Scoop is a property search website that provides detailed information on
 
 ---
 
+<a id='21422'></a>
+## AddressSearch.com
+
+### Description
+AddressSearch is a public records search engine that allows you to find someone’s address, phone number, email, social media profiles, and more. According to their website, AddressSearch provides access to over 1 billion public records from thousands of sources, including government agencies, businesses, and individuals. You can use AddressSearch to find people by name, address, phone number, email, social media profile, or any other piece of information.
+
+### Information
+- **Website**: [https://www.addresssearch.com/](https://www.addresssearch.com/)
+- **Opt-Out URL**: [https://www.addresssearch.com/remove-info.php](https://www.addresssearch.com/remove-info.php)
+- **Opt-Out Guide**: [https://www.optery.com/addresssearch-how-to-opt-out-of-addresssearch-step-by-step-instructions/](https://www.optery.com/addresssearch-how-to-opt-out-of-addresssearch-step-by-step-instructions/)
+- **Type**: People Search Site
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
 <a id='21239'></a>
 ## Addresses.com
 
@@ -1340,7 +1337,7 @@ AdvancedBackgroundChecks.com is a free people search site with access to billion
 
 ### Information
 - **Website**: [https://www.advancedbackgroundchecks.com/](https://www.advancedbackgroundchecks.com/)
-- **Opt-Out URL**: [https://www.advancedbackgroundchecks.com/removal](https://www.advancedbackgroundchecks.com/removal)
+- **Opt-Out URL**: [https://www.advancedbackgroundchecks.com/opt-out](https://www.advancedbackgroundchecks.com/opt-out)
 - **Opt-Out Guide**: [https://www.optery.com/advancedbackgroundchecks-com-how-to-opt-out-of-advancedbackgroundchecks-com-step-by-step-instructions/](https://www.optery.com/advancedbackgroundchecks-com-how-to-opt-out-of-advancedbackgroundchecks-com-step-by-step-instructions/)
 - **Type**: People Search Site
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
@@ -1439,7 +1436,7 @@ Aged Solar Leads, LLC is a data broker that specializes in selling "aged" sales 
 ## Alabama Arrests
 
 ### Description
-Alabama Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Alabama using a first and last name, and the Alabama county where they live. The site accesses Alabama public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee.
+Alabama Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Alabama using a first and last name, and the Alabama county where they live. The site accesses Alabama public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee. 
 
 ### Information
 - **Website**: [https://www.alabamaarrests.org/](https://www.alabamaarrests.org/)
@@ -1526,14 +1523,14 @@ Alignable is an online networking platform designed specifically for small busin
 ## All Biz
 
 ### Description
-AllBiz.com provides access to 40 million business listings using their simple search. The listings can contain personal details like names, job titles, addresses, contact information, social media profiles, location map and photos. Detailed business descriptions may include number of employees, year founded, and revenue.
+AllBiz.com provides access to 40 million business listings using their simple search. The listings can contain personal details like names, job titles, addresses, contact information, social media profiles, location map and photos. Detailed business descriptions may include number of employees, year founded, and revenue. 
 
 ### Information
 - **Website**: [https://www.allbiz.com/](https://www.allbiz.com/)
 - **Opt-Out URL**: [https://www.allbiz.com/removal](https://www.allbiz.com/removal)
 - **Opt-Out Guide**: [https://www.optery.com/all-biz-how-to-opt-out-of-all-biz-step-by-step-instructions/](https://www.optery.com/all-biz-how-to-opt-out-of-all-biz-step-by-step-instructions/)
 - **Email**: webmaster@allbiz.com
-- **Type**: Business Search
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
@@ -1795,7 +1792,7 @@ Answerlady.com now operates as PeopleFinders, a prominent data broker that provi
 
 ### Information
 - **Website**: [https://www.anywho.com/](https://www.anywho.com/)
-- **Opt-Out URL**: [https://www.intelius.com/suppression-center/](https://www.intelius.com/suppression-center/)
+- **Opt-Out URL**: [https://www.spokeo.com/optout](https://www.spokeo.com/optout)
 - **Type**: People Search Site
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
@@ -1828,7 +1825,7 @@ Apollo.io is a B2B data broker that sources new leads and verified emails from t
 - **Opt-Out Guide**: [https://www.optery.com/apollo-io-how-to-opt-out-of-apollo-io-step-by-step-instructions/](https://www.optery.com/apollo-io-how-to-opt-out-of-apollo-io-step-by-step-instructions/)
 - **Email**: privacy@apollo.io
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -1839,21 +1836,6 @@ Apollo.io is a B2B data broker that sources new leads and verified emails from t
 - **Website**: [https://www.appily.com/](https://www.appily.com/)
 - **Email**: privacy@eab.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='18572'></a>
-## Areacode-Lookup
-
-### Description
-Areacode-Lookup is a data broker that allows a user to search for any phone number in the United States and find out the name and location of the owner of the number, personal details about the owner, name of the phone carrier and a geolocation map. Users can also search popular US cities and view lists of phone numbers from those cities. Those searching for a phone number can leave a comment about that number or the owner that becomes available for public viewing.
-
-### Information
-- **Website**: [https://www.areacode-lookup.com/](https://www.areacode-lookup.com/)
-- **Opt-Out URL**: [https://www.areacode-lookup.com/optout](https://www.areacode-lookup.com/optout)
-- **Opt-Out Guide**: [https://www.optery.com/areacode-lookup-how-to-opt-out-and-remove-yourself-from-areacode-lookup-step-by-step-instructions/](https://www.optery.com/areacode-lookup-how-to-opt-out-and-remove-yourself-from-areacode-lookup-step-by-step-instructions/)
-- **Type**: Phone Directory
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -1951,7 +1933,7 @@ AroundDeal is a global platform for sales and marketing automation. They have ac
 
 ### Information
 - **Website**: [https://arrestwarrant.org/](https://arrestwarrant.org/)
-- **Opt-Out URL**: [https://ms.arrestwarrant.org/InfoPayOpt-OutNew.pdf](https://ms.arrestwarrant.org/InfoPayOpt-OutNew.pdf)
+- **Opt-Out URL**: [https://ms.arrestwarrant.org/InfoPay%20Opt-Out%20New.pdf](https://ms.arrestwarrant.org/InfoPay%20Opt-Out%20New.pdf)
 - **Email**: support@verifyrecords.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
@@ -2096,7 +2078,7 @@ Background Checks.org is a data broker that provides comprehensive background ch
 - **Website**: [https://backgroundhawk.com/](https://backgroundhawk.com/)
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -2132,6 +2114,18 @@ BackgroundCheckers provides personal information reports on almost anyone in the
 ### Information
 - **Website**: [https://www.backgroundcheckme.org/](https://www.backgroundcheckme.org/)
 - **Type**: People Search Site
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='30673'></a>
+## BatchData
+
+### Information
+- **Website**: [https://batchdata.io/](https://batchdata.io/)
+- **Opt-Out URL**: [https://batchdata.io/your-privacy-choices](https://batchdata.io/your-privacy-choices)
+- **Email**: privacy@batchdata.io
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
@@ -2144,8 +2138,7 @@ Bayparcels.com, operated by Bay Collective IP, LLC, provides detailed property a
 
 ### Information
 - **Website**: [https://bayparcels.com/](https://bayparcels.com/)
-- **Email**: info@baycollective.com
-- **Type**: People Search Site
+- **Type**: Profile Data Broker
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
 
 ---
@@ -2265,7 +2258,7 @@ Bizarchive is a US based business directory containing historical business recor
 - **Website**: [https://www.bizarchive.com/](https://www.bizarchive.com/)
 - **Opt-Out Guide**: [https://www.optery.com/bizarchive-how-to-opt-out-of-bizarchive-step-by-step-instructions/](https://www.optery.com/bizarchive-how-to-opt-out-of-bizarchive-step-by-step-instructions/)
 - **Email**: webmaster@bizarchive.com
-- **Type**: Business Search
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
@@ -2292,6 +2285,18 @@ Bluaziende.com is an online Italian business directory that provides a searchabl
 - **Opt-Out URL**: [https://request.blueaction.io/](https://request.blueaction.io/)
 - **Email**: privacy@blueaction.io
 - **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='20989'></a>
+## Book Your Data
+
+### Information
+- **Website**: [https://www.bookyourdata.com/](https://www.bookyourdata.com/)
+- **Opt-Out URL**: [https://optout.bookyourdata.com/](https://optout.bookyourdata.com/)
+- **Email**: data@bookyourdata.com
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -2389,20 +2394,6 @@ Business Cheshire is an online business news publication and directory that focu
 - **Email**: support@bizwatchnetwork.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='26530'></a>
-## BuyersRoad, Inc.
-
-### Description
-Experience.com, operated by BuyersRoad, Inc., is a platform designed for professionals and businesses to manage their online reputation and customer experiences. The service primarily caters to industries such as mortgage, real estate, finance, and legal services by aggregating customer reviews and feedback to create detailed professional profiles. These profiles are then used to enhance online visibility and search rankings for their clients. While not a traditional people search site, the platform collects and publicly displays professional information and customer testimonials, which can include personal details and opinions. This aggregation of professional data and client feedback could be misused for targeted marketing, harassment, or professional disparagement. Individuals should be cautious about the personal information they share when leaving reviews, and professionals can manage their profiles and exercise their data rights by contacting the company directly or using their "Do Not Sell or Share My Personal Information" form.
-
-### Information
-- **Website**: [https://www.experience.com/](https://www.experience.com/)
-- **Email**: privacy@experience.com
-- **Type**: Profile Data Broker
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
 
 ---
 
@@ -2780,7 +2771,7 @@ CheckPeople provides access to the personal information of just about anyone. Wi
 - **Opt-Out Guide**: [https://www.optery.com/checkpeople-how-to-opt-out-and-remove-yourself-from-checkpeople-step-by-step-instructions/](https://www.optery.com/checkpeople-how-to-opt-out-and-remove-yourself-from-checkpeople-step-by-step-instructions/)
 - **Email**: support@checkpeople.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -2846,7 +2837,7 @@ According to its website, City-Data.com is a unique data broker that uses graphs
 - **Opt-Out Guide**: [https://www.optery.com/city-data-com-how-to-opt-out-of-city-data-com-step-by-step-instructions/](https://www.optery.com/city-data-com-how-to-opt-out-of-city-data-com-step-by-step-instructions/)
 - **Email**: others@city-data.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -2891,7 +2882,7 @@ Cityzor.com is a data broker that operates as a public records search engine, al
 ## Classmates.com
 
 ### Description
-Classmates.com is a social networking website allowing members to find high school classmates, view personal profiles, school yearbooks, as well as post messages and photos. There is always a risk that your personal data could be exposed when you use any online service. This is especially true for services that collect sensitive information like Classmates.com.
+Classmates.com is a social networking website allowing members to find high school classmates, view personal profiles, school yearbooks, as well as post messages and photos. There is always a risk that your personal data could be exposed when you use any online service. This is especially true for services that collect sensitive information like Classmates.com. 
 
 ### Information
 - **Website**: [https://www.classmates.com/](https://www.classmates.com/)
@@ -2904,17 +2895,15 @@ Classmates.com is a social networking website allowing members to find high scho
 
 ---
 
-<a id='26333'></a>
+<a id='30642'></a>
 ## Clay
-
-### Description
-Clay.com is a data enrichment and automation platform designed for go-to-market, sales, and revenue operations teams. The service aggregates information from over 75 data providers, enabling businesses to build detailed profiles of potential leads and personalize their outreach efforts. Primarily serving B2B companies of various sizes, from startups to large enterprises, Clay helps users find, enrich, and utilize data on both companies and individuals for professional purposes. The platform's key features include data enrichment from sources like LinkedIn, AI-driven research, and workflow automation to streamline sales and marketing campaigns. While Clay provides access to extensive professional data, including contact information, this raises privacy concerns as it centralizes business and personal information, which could be misused if accessed by unauthorized individuals for spam, phishing, or other fraudulent activities. To mitigate these risks, individuals should be cautious about the information they share publicly on professional networking sites. Users of the platform can manage their data, and individuals can inquire about their data by contacting the company.
 
 ### Information
 - **Website**: [https://www.clay.com/](https://www.clay.com/)
-- **Email**: support@clay.com
+- **Opt-Out URL**: [https://app.clay.com/privacy/request](https://app.clay.com/privacy/request)
+- **Email**: privacy@clay.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -2930,7 +2919,7 @@ Clearbit.com is a B2B lead company. Clearbit extracts public consumer data from 
 - **Opt-Out Guide**: [https://www.optery.com/clearbit-how-to-opt-out-of-clearbit-step-by-step-instructions/](https://www.optery.com/clearbit-how-to-opt-out-of-clearbit-step-by-step-instructions/)
 - **Email**: privacy@clearbit.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -2941,7 +2930,7 @@ Clearbit.com is a B2B lead company. Clearbit extracts public consumer data from 
 - **Website**: [https://clearout.io/](https://clearout.io/)
 - **Email**: us@clearout.io
 - **Type**: Marketing
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -2966,6 +2955,18 @@ ClickSearch operates a people search directory that allows users to conduct pers
 - **Website**: [https://clientcommand.com/](https://clientcommand.com/)
 - **Email**: privacy@ClientCommand.com
 - **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='31579'></a>
+## Clodo
+
+### Information
+- **Website**: [https://clodo.ai/](https://clodo.ai/)
+- **Opt-Out URL**: [https://clodo.ai/opt-out](https://clodo.ai/opt-out)
+- **Email**: hello@clodo.ai
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -2999,34 +3000,6 @@ Closely is an all-in-one platform designed for B2B sales teams, marketers, and r
 
 ---
 
-<a id='25277'></a>
-## Clustermaps.NET
-
-### Information
-- **Website**: [https://clustermaps.net/](https://clustermaps.net/)
-- **Opt-Out URL**: [https://clustermaps.net/opt-out/](https://clustermaps.net/opt-out/)
-- **Email**: support@clustermaps.net
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
-<a id='21233'></a>
-## ClustrMaps
-
-### Description
-Clustrmaps is a data broker that uses an embedded script to track visitors to a site in order to generate a heatmap. It allows users to see how many people have visited their site, where they came from, and what pages they viewed. Clustrmaps also collects public records to analyze different US cities, their social demography, and their business environment. Their records include engineering and business records, building ownership, and neighborhood profiles. Clustrmaps has also been known to sell user data to third-party companies, which raises privacy concerns. Many users are not aware of Clustrmaps and the potential privacy implications of its activities. Firstly, their website is not particularly user-friendly and can be difficult to navigate. Secondly, they track your IP address, which can be used to personally identify you. Finally, they sell access to their database of website visitors, which includes information on where you live and what pages you visit. By opting out of Clustrmaps, you can take back control of your data and protect your privacy.
-
-### Information
-- **Website**: [https://clustrmaps.com/](https://clustrmaps.com/)
-- **Opt-Out URL**: [https://clustrmaps.com/bl/opt-out](https://clustrmaps.com/bl/opt-out)
-- **Opt-Out Guide**: [https://www.optery.com/clustrmaps-how-to-opt-out-of-clustrmaps-step-by-step-instructions/](https://www.optery.com/clustrmaps-how-to-opt-out-of-clustrmaps-step-by-step-instructions/)
-- **Email**: support@clustrmaps.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='20965'></a>
 ## Coalition Greenwich
 
@@ -3035,22 +3008,6 @@ Clustrmaps is a data broker that uses an embedded script to track visitors to a 
 - **Email**: privacy1@crisil.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='22234'></a>
-## CocoFinder
-
-### Description
-Cocofinder is a people search data broker. Using Cocofinder’s simple search options, anyone can access personal information of an individual like their address, phone number, photos, criminal records, names of their relatives and property they own. Cocofinder obtains accurate personal information about people from publicly sourced data they store in a database that contains billions of records.
-
-### Information
-- **Website**: [https://cocofinder.net/](https://cocofinder.net/)
-- **Opt-Out URL**: [https://cocofinder.net/remove-my-info](https://cocofinder.net/remove-my-info)
-- **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=beFYmQswsN0](https://www.youtube.com/watch?v=beFYmQswsN0)
-- **Email**: support@cocofinder.net
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -3196,7 +3153,7 @@ Completed.com was previously described as a service for employees to rate their 
 ## ConfidentialPhoneLookup
 
 ### Description
-ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbers in the United States and Canada. Entering a phone number and searching on the website will reveal the city and state where the phone number is located, name of the phone carrier, and the type of phone - land line or wireless. A detailed report that includes the full name and current address of the phone owner, the names of their relatives and previous known addresses is available for purchase on the ConfidentialPhoneLookup website.
+ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbers in the United States and Canada. Entering a phone number and searching on the website will reveal the city and state where the phone number is located, name of the phone carrier, and the type of phone - land line or wireless. A detailed report that includes the full name and current address of the phone owner, the names of their relatives and previous known addresses is available for purchase on the ConfidentialPhoneLookup website. 
 
 ### Information
 - **Website**: [https://www.confidentialphonelookup.com/](https://www.confidentialphonelookup.com/)
@@ -3226,17 +3183,6 @@ ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbe
 - **Website**: [https://www.ctarrests.org/](https://www.ctarrests.org/)
 - **Opt-Out URL**: [https://infotracer.com/optout/](https://infotracer.com/optout/)
 - **Email**: privacy@infotracer.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
-<a id='21367'></a>
-## Connecticut Resident Directory
-
-### Information
-- **Website**: [https://www.connecticutresidentdirectory.com/](https://www.connecticutresidentdirectory.com/)
-- **Opt-Out URL**: [https://www.connecticutresidentdirectory.com/opt-out](https://www.connecticutresidentdirectory.com/opt-out)
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
@@ -3291,7 +3237,7 @@ ConfidentialPhoneLookup is a reverse phone number lookup website for phone numbe
 ## ContactOut
 
 ### Description
-ContactOut is a platform that allows recruiters and salespeople to obtain the phone numbers and email addresses from 300 million professionals from 30 million companies. Users can search for prospects by business location, business revenue, job titles, business technologies used, business size, business departments and employee skill sets.
+ContactOut is a platform that allows recruiters and salespeople to obtain the phone numbers and email addresses from 300 million professionals from 30 million companies. Users can search for prospects by business location, business revenue, job titles, business technologies used, business size, business departments and employee skill sets. 
 
 ### Information
 - **Website**: [https://contactout.com/](https://contactout.com/)
@@ -3332,23 +3278,20 @@ ContactOut is a platform that allows recruiters and salespeople to obtain the ph
 
 ### Information
 - **Website**: [https://www.convex.com/](https://www.convex.com/)
-- **Email**: support@convexlabs.io
+- **Email**: dsar@convexlabs.io
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
-<a id='21443'></a>
-## CorporationWiki
-
-### Description
-CorporationWiki is a data broker that offers historical data on businesses like the names of business owners, services the company provided, and the employees. Anyone can look up information about you and your prior employment history, as well as your positions within a company. It is very easy to conduct a name search on over 40 million people and a company search on over 50 million businesses on the CorporationWiki site. Your personal information can be sold to websites like CorporationWiki, putting you at risk for identity theft. To help you identify these websites, Optery offers you scan and removal services for your exposed private information. We cover more than 200 data broker sites where you can find your information exposed. You can sign up for a free Exposure Scan and receive tools you can use to remove your information, or you can upgrade to our paid subscription and let our Opt-out Agents help you with the removals.
+<a id='20733'></a>
+## Coresignal
 
 ### Information
-- **Website**: [https://www.corporationwiki.com/](https://www.corporationwiki.com/)
-- **Opt-Out URL**: [https://www.corporationwiki.com/profiles/public](https://www.corporationwiki.com/profiles/public)
-- **Opt-Out Guide**: [https://www.optery.com/corporationwiki-how-to-opt-out-of-corporationwiki-step-by-step-instructions/](https://www.optery.com/corporationwiki-how-to-opt-out-of-corporationwiki-step-by-step-instructions/)
-- **Type**: People Search Site
+- **Website**: [https://coresignal.com/](https://coresignal.com/)
+- **Opt-Out URL**: [https://coresignal.com/privacy-rights/](https://coresignal.com/privacy-rights/)
+- **Email**: privacy@coresignal.com
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -3446,7 +3389,7 @@ Crime Informer is a website that publishes arrest records and mugshots, primaril
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Email**: feedback@criminal.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -3458,7 +3401,7 @@ Crime Informer is a website that publishes arrest records and mugshots, primaril
 - **Opt-Out URL**: [https://www.intelius.com/privacy-center](https://www.intelius.com/privacy-center)
 - **Email**: support@criminaldatacheck.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -3483,7 +3426,7 @@ CriminalPages.com operates as a people search website with a specific focus on a
 - **Opt-Out URL**: [https://www.intelius.com/privacy-center](https://www.intelius.com/privacy-center)
 - **Email**: support@mailer.intelius.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -3648,22 +3591,6 @@ Dark Reading is a widely recognized and trusted online community and news source
 
 ---
 
-<a id='18579'></a>
-## Data Axle
-
-### Description
-Data-Axle.com helps companies with marketing strategies to reach and retain the best customers. Their data is gathered from over 100 sources that have tax assessments, real estate data, voter registration information, utility connection information, billing information, online habits, vehicle registration and purchase information, and the buying and transaction information of individuals. Data Axle has the email addresses of 200 million people, the homeowner information of over 110 million people, and the household data of over 165 million people.
-
-### Information
-- **Website**: [https://www.data-axle.com/](https://www.data-axle.com/)
-- **Opt-Out URL**: [https://www.data-axle.com/do-not-sell-my-data/](https://www.data-axle.com/do-not-sell-my-data/)
-- **Opt-Out Guide**: [https://www.optery.com/data-axle-how-to-opt-out-of-data-axle-step-by-step-instructions-2/](https://www.optery.com/data-axle-how-to-opt-out-of-data-axle-step-by-step-instructions-2/)
-- **Email**: privacyteam@data-axle.com
-- **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='20732'></a>
 ## Data Delivers
 
@@ -3695,7 +3622,7 @@ TheDataTrust.com is a provider of electoral and voter information. Data Trust ha
 
 ### Information
 - **Website**: [https://thedatatrust.com/](https://thedatatrust.com/)
-- **Opt-Out URL**: [https://thedatatrust.com/do-not-sell-my-personal-information/](https://thedatatrust.com/do-not-sell-my-personal-information/)
+- **Opt-Out URL**: [https://thedatatrust.com/your-privacy-choices/](https://thedatatrust.com/your-privacy-choices/)
 - **Opt-Out Guide**: [https://www.optery.com/data-trust-how-to-opt-out-of-data-trust-step-by-step-instructions/](https://www.optery.com/data-trust-how-to-opt-out-of-data-trust-step-by-step-instructions/)
 - **Email**: info@thedatatrust.com
 - **Type**: People Search Site
@@ -3726,6 +3653,18 @@ TheDataTrust.com is a provider of electoral and voter information. Data Trust ha
 
 ---
 
+<a id='30674'></a>
+## DataMoon
+
+### Information
+- **Website**: [https://datamoon.com/](https://datamoon.com/)
+- **Opt-Out URL**: [https://datamoon.com/opt-out](https://datamoon.com/opt-out)
+- **Email**: support@datamoon.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='22184'></a>
 ## Datagma
 
@@ -3734,7 +3673,7 @@ TheDataTrust.com is a provider of electoral and voter information. Data Trust ha
 - **Opt-Out URL**: [https://form.typeform.com/to/MCuF90xu?typeform-source=datagma.com](https://form.typeform.com/to/MCuF90xu?typeform-source=datagma.com)
 - **Email**: gdpr@datagma.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -3839,6 +3778,7 @@ Dato Capital is an international business information database that provides det
 
 ### Information
 - **Website**: [http://www.decisionlinks.com](http://www.decisionlinks.com)
+- **Opt-Out URL**: [https://www.decisionlinks.com/legal-pages/your-privacy-choices](https://www.decisionlinks.com/legal-pages/your-privacy-choices)
 - **Email**: support@decisionlinks.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
@@ -3922,18 +3862,6 @@ Unknownphone.com, operated by Deepdy Ltd, functions as a global, community-drive
 
 ---
 
-<a id='20945'></a>
-## Demandbase
-
-### Information
-- **Website**: [https://www.demandbase.com/](https://www.demandbase.com/)
-- **Opt-Out URL**: [https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab](https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab)
-- **Email**: privacy@demandbase.com
-- **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='21419'></a>
 ## DentistsCalifornia.org
 
@@ -3969,18 +3897,6 @@ DexKnows is a data broker that connects consumers with local businesses, adverti
 - **Website**: [https://www.diablomedia.com](https://www.diablomedia.com)
 - **Opt-Out URL**: [https://diablomedia.com/privacy-request/](https://diablomedia.com/privacy-request/)
 - **Email**: privacy@diablomedia.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='20730'></a>
-## Dice
-
-### Information
-- **Website**: [https://www.dice.com/](https://www.dice.com/)
-- **Opt-Out URL**: [https://www.dice.com/about/ccpa#ccpa-form-anchor](https://www.dice.com/about/ccpa#ccpa-form-anchor)
-- **Email**: DPO@dice.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
@@ -4074,7 +3990,7 @@ DomainTools is a cybersecurity company that provides detailed information about 
 ---
 
 <a id='26712'></a>
-## Downing &#038; Lahey Mortuaries &#038; Crematory
+## Downing & Lahey Mortuaries & Crematory
 
 ### Description
 Downing & Lahey Mortuaries & Crematory is a family-owned funeral home that has been serving the Wichita, Kansas area for over a century. It is not a data broker in the traditional sense, but rather provides funeral, cremation, and memorial services. The company's website features obituaries of deceased individuals, which are published with the consent of the family, and this is the extent of its "people search" functionality. While the primary business is funeral services, the online publication of obituaries does place personal information into the public domain. This information can include the deceased's name, age, date of death, and details about their life and family members. Although the risk is lower compared to typical data broker sites, this information could potentially be aggregated by malicious actors for purposes like genealogical identity theft or targeting grieving family members for scams. To protect one's privacy, it is wise to be mindful of the amount of personal information shared publicly online, even in contexts like obituaries, and to understand that this information can be requested to be removed.
@@ -4109,6 +4025,18 @@ Drunkdrivers.org is a website that publishes arrest and booking information rela
 - **Email**: drunkdrivers.org@aol.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+
+---
+
+<a id='22151'></a>
+## Dun & Bradstreet
+
+### Information
+- **Website**: [https://www.dnb.com/](https://www.dnb.com/)
+- **Opt-Out URL**: [https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082](https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082)
+- **Email**: custservprivacy@dnb.com
+- **Type**: Business Search
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -4181,7 +4109,7 @@ EZlocal.com operates as an online business directory and local search marketing 
 - **Opt-Out URL**: [https://www.intelius.com/suppression-center/](https://www.intelius.com/suppression-center/)
 - **Email**: priorityoptout@intelius.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -4339,6 +4267,18 @@ Everyday Health, Inc. operates a network of digital media properties focused on 
 
 ---
 
+<a id='28534'></a>
+## Experience
+
+### Information
+- **Website**: [https://www.experience.com/](https://www.experience.com/)
+- **Opt-Out URL**: [https://app.sixfifty.com/request-easy/6385-4387/questions/5303735](https://app.sixfifty.com/request-easy/6385-4387/questions/5303735)
+- **Email**: privacy@experience.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='26345'></a>
 ## Explorium Inc.
 
@@ -4387,6 +4327,7 @@ FMAdata is a data broker that stores real estate information such as property li
 
 ### Information
 - **Website**: [https://www.fmadata.com/](https://www.fmadata.com/)
+- **Opt-Out URL**: [https://www.fmadata.com/opt-out-requests/new](https://www.fmadata.com/opt-out-requests/new)
 - **Opt-Out Guide**: [https://www.optery.com/fmadata-how-to-opt-out-of-fmadata-step-by-step-instructions/](https://www.optery.com/fmadata-how-to-opt-out-of-fmadata-step-by-step-instructions/)
 - **Email**: privacy@fmadata.com
 - **Type**: Marketing
@@ -4437,7 +4378,7 @@ FamilySearch is a nonprofit organization operated by The Church of Jesus Christ 
 ## FamilyTreeNow
 
 ### Description
-FamilyTreeNow.com is a genealogy and family tree website. The site has access to billions of historical and current public records. Records include census and population information during specific periods of time, some dating back to the 1700’s. Birth and death, military, and marriage and divorce records can be searched for and accessed for free on the FamilyTreeNow website. The public records can include personal identifying information like full names, addresses, and phone numbers in addition to genealogical information.
+FamilyTreeNow.com is a genealogy and family tree website. The site has access to billions of historical and current public records. Records include census and population information during specific periods of time, some dating back to the 1700’s. Birth and death, military, and marriage and divorce records can be searched for and accessed for free on the FamilyTreeNow website. The public records can include personal identifying information like full names, addresses, and phone numbers in addition to genealogical information. 
 
 ### Information
 - **Website**: [https://www.familytreenow.com/](https://www.familytreenow.com/)
@@ -4496,22 +4437,6 @@ In this post, we’ll cover what FastPeopleSearch is and Step-by-Step instructio
 
 ---
 
-<a id='22189'></a>
-## FastPeopleSearch.io
-
-### Description
-FastPeopleSearch.io is a people search data broker. A quick search with just a first and last name will produce all sorts of personal information about almost anyone. Users are offered access to public records containing information like phone numbers, home addresses with location maps, type of dwelling, value of dwelling, median household incomes, length of time at current address, ownership status, liens and bankruptcies, names of neighbors and relatives, criminal records, vital statistics, email addresses, social media profiles and more. The searches take a matter of seconds.
-
-### Information
-- **Website**: [https://fastpeoplesearch.io/](https://fastpeoplesearch.io/)
-- **Opt-Out URL**: [https://fastpeoplesearch.io/remove-my-info](https://fastpeoplesearch.io/remove-my-info)
-- **Opt-Out Guide**: [https://www.optery.com/fastpeoplesearch-io-how-to-opt-out-of-fastpeoplesearch-io-step-by-step-instructions/](https://www.optery.com/fastpeoplesearch-io-how-to-opt-out-of-fastpeoplesearch-io-step-by-step-instructions/)
-- **Email**: support@fastpeoplesearch.io
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='26459'></a>
 ## Fastbase Inc.
 
@@ -4552,18 +4477,15 @@ Pomanda is a comprehensive data platform focused on providing detailed informati
 
 ---
 
-<a id='26348'></a>
+<a id='28330'></a>
 ## FinalScout
-
-### Description
-FinalScout is an AI-powered tool designed for email finding and outreach, primarily targeting professionals in sales, recruiting, and marketing. It specializes in extracting verified professional email addresses from LinkedIn profiles, searches, groups, and events. The service claims to have a database of over 500 million business profiles and 200 million email addresses, offering a high email deliverability rate. By scraping LinkedIn and other public sources, FinalScout provides its users with business contact information, which can be used for lead generation and scaling outreach efforts. This practice poses privacy risks as it centralizes professional contact information, making individuals more susceptible to unsolicited marketing, phishing attempts, and spam. To mitigate these risks, individuals should be cautious about the information they share publicly on professional networking sites and can request to have their information removed from FinalScout's database.
 
 ### Information
 - **Website**: [https://finalscout.com/](https://finalscout.com/)
-- **Opt-Out URL**: [https://finalscout.com/privacy](https://finalscout.com/privacy)
-- **Email**: privacy@finalscout.com
+- **Opt-Out URL**: [https://finalscout.com/page-removal](https://finalscout.com/page-removal)
+- **Email**: support@finalscout.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -4596,6 +4518,18 @@ Find Us Local is an international online business directory where businesses can
 
 ---
 
+<a id='31578'></a>
+## FindANeighborhood
+
+### Information
+- **Website**: [https://www.findaneighborhood.com/](https://www.findaneighborhood.com/)
+- **Opt-Out URL**: [https://www.findaneighborhood.com/opt-out](https://www.findaneighborhood.com/opt-out)
+- **Email**: support@findaneighborhood.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='26628'></a>
 ## FindLaw
 
@@ -4610,23 +4544,11 @@ FindLaw is a comprehensive online resource that provides a wide range of legal i
 
 ---
 
-<a id='22231'></a>
-## FindPeopleFast.net
-
-### Information
-- **Website**: [https://findpeoplefast.net/](https://findpeoplefast.net/)
-- **Opt-Out URL**: [https://findpeoplefast.net/company/remove-my-info](https://findpeoplefast.net/company/remove-my-info)
-- **Email**: support@findpeoplefast.net
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='26632'></a>
 ## FindWhoCallsYou
 
 ### Description
-FindWhoCallsYou operates as a reverse phone lookup directory, primarily relying on a user-contributed database to identify unknown callers. The service is designed to help individuals identify and report telemarketers, non-profit organizations, and potential scam artists. Users can search for a phone number and view comments and reports left by others who have received calls from that same number. This crowdsourced approach to caller identification exposes phone numbers and any associated user-submitted information, which could potentially be used for harassment or doxxing if personal details are shared in the comments. To protect their privacy, individuals should be cautious about the information they share online and can report numbers to contribute to the community-based database.
+FindWhoCallsYou operates as a community-driven reverse phone lookup directory focused on identifying and reporting scam, telemarketing, and other unwanted calls. It relies on a user-contributed database in which individuals search a phone number and view comments and reports left by others who received calls from that number, and it aggregates those reports into risk indicators for each number.   Because the database is built from user-submitted comments and reports, entries may include personal information that commenters choose to share about a phone number or the person associated with it. Individuals should be cautious about the details they post publicly and can report numbers to contribute to the community-based database.
 
 ### Information
 - **Website**: [https://findwhocallsyou.com/](https://findwhocallsyou.com/)
@@ -4718,6 +4640,18 @@ PhoneLookup.com is a reverse phone lookup service operated by First Beat Media t
 - **Website**: [https://www.flashintel.ai/](https://www.flashintel.ai/)
 - **Email**: privacy@myflashcloud.com
 - **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='28535'></a>
+## FlashRewards
+
+### Information
+- **Website**: [https://uplevelrewards.com/](https://uplevelrewards.com/)
+- **Opt-Out URL**: [https://preferences.myprivacyrequest.com/](https://preferences.myprivacyrequest.com/)
+- **Email**: help@myprivacyrequest.com
+- **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -4912,18 +4846,6 @@ FreeBackgroundCheck.org is an online service providing background checks on just
 
 ---
 
-<a id='21112'></a>
-## FreeBackgroundChecks.com
-
-### Information
-- **Website**: [https://freebackgroundchecks.com/](https://freebackgroundchecks.com/)
-- **Opt-Out URL**: [https://freebackgroundchecks.com/optout/](https://freebackgroundchecks.com/optout/)
-- **Email**: privacy@freebackgroundchecks.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='21061'></a>
 ## FreePeopleSearch
 
@@ -4932,7 +4854,7 @@ FreeBackgroundCheck.org is an online service providing background checks on just
 - **Opt-Out URL**: [https://freepeoplesearch.com/opt-out](https://freepeoplesearch.com/opt-out)
 - **Email**: support@freepeoplesearch.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -5033,6 +4955,18 @@ FuryForums.com is an online community forum dedicated to Honda Fury motorcycle e
 ### Information
 - **Website**: [https://www.fushiamedia.com/](https://www.fushiamedia.com/)
 - **Email**: Support@fushiamedia.com
+- **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='28536'></a>
+## G2
+
+### Information
+- **Website**: [https://www.g2.com/](https://www.g2.com/)
+- **Opt-Out URL**: [https://legal.g2.com/privacy-request](https://legal.g2.com/privacy-request)
+- **Email**: privacy@g2.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
@@ -5172,6 +5106,7 @@ GetProspect is a B2B lead generation platform primarily used by sales teams, mar
 
 ### Information
 - **Website**: [http://giantpartners.com/](http://giantpartners.com/)
+- **Opt-Out URL**: [https://giantpartners.com/do-not-sell-my-personal-info-all-other-states/](https://giantpartners.com/do-not-sell-my-personal-info-all-other-states/)
 - **Email**: compliance@giantpartners.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
@@ -5251,18 +5186,6 @@ GovTribe is a market intelligence platform designed for contractors seeking to d
 
 ---
 
-<a id='21437'></a>
-## GovernmentRegistry.org
-
-### Information
-- **Website**: [https://www.governmentregistry.org/](https://www.governmentregistry.org/)
-- **Opt-Out URL**: [https://www.governmentregistry.org/opt-out](https://www.governmentregistry.org/opt-out)
-- **Email**: privacy@governmentregistry.org
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='27251'></a>
 ## Granicus, LLC
 
@@ -5283,6 +5206,7 @@ GovDelivery, a service provided by Granicus, is a digital communications platfor
 
 ### Information
 - **Website**: [https://www.grassrootsanalytics.com](https://www.grassrootsanalytics.com)
+- **Opt-Out URL**: [https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa](https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa)
 - **Email**: compliance@grassrootsanalytics.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
@@ -5308,6 +5232,18 @@ GovDelivery, a service provided by Granicus, is a digital communications platfor
 - **Email**: requests@groundtruth.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='28332'></a>
+## GrowJo
+
+### Information
+- **Website**: [https://growjo.com/](https://growjo.com/)
+- **Opt-Out URL**: [https://growjo.com/do_not](https://growjo.com/do_not)
+- **Email**: tom@growjo.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -5342,6 +5278,30 @@ GovDelivery, a service provided by Granicus, is a digital communications platfor
 - **Email**: privacy@infotracer.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='21365'></a>
+## HawaiiCourtRecords.us
+
+### Information
+- **Website**: [https://hawaiicourtrecords.us/](https://hawaiicourtrecords.us/)
+- **Opt-Out URL**: [https://hawaiicourtrecords.us/optout/](https://hawaiicourtrecords.us/optout/)
+- **Email**: privacy@courtrecords.us
+- **Type**: People Search Site
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='28537'></a>
+## Healthgrades
+
+### Information
+- **Website**: [https://www.healthgrades.com/](https://www.healthgrades.com/)
+- **Opt-Out URL**: [https://privacyportal.onetrust.com/webform/b45407c6-ee79-4a08-912e-02ce898f9a14/4a6e3feb-6c38-43c7-83bb-72190fadd991](https://privacyportal.onetrust.com/webform/b45407c6-ee79-4a08-912e-02ce898f9a14/4a6e3feb-6c38-43c7-83bb-72190fadd991)
+- **Email**: legal@rvohealth.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -5383,7 +5343,7 @@ Hearst Communications is a massive, diversified media and information conglomera
 - **Opt-Out URL**: [https://heartbeat.ai/optout](https://heartbeat.ai/optout)
 - **Email**: contact@heartbeat.ai
 - **Type**: Business Search
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -5481,21 +5441,6 @@ Operated by the Houston Association of REALTORS®, HAR.com is a comprehensive re
 - **Email**: privacy@har.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='21411'></a>
-## HudwayGlass
-
-### Description
-Homemetry gives users access to information about past and present data like business address, residential address, property owner, and company tenant data throughout the US. The website displays your personal information such as name, age, employment, and phone numbers which can lead cybercrime or identity theft. Digital privacy is crucial. That’s why Optery offers you free continuous scanning and the option to sign up for a paid plan for removal for your exposed private information. We cover more than 200 sites and other websites where you find your data exposed. You can sign up for a free Exposure Scan and tools you can use to remove your information, or you can upgrade to our paid subscription and let our Opt-out Agents help you with the removal.
-
-### Information
-- **Website**: [https://hudwayglass.com/](https://hudwayglass.com/)
-- **Opt-Out URL**: [https://hudwayglass.com/page/privacy](https://hudwayglass.com/page/privacy)
-- **Email**: removals-hudwayglass@hudwayglass.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -5698,6 +5643,17 @@ Illinois Prison Talk provides a publicly accessible database of individuals inca
 
 ---
 
+<a id='28335'></a>
+## ImportKey
+
+### Information
+- **Website**: [https://importkey.com/](https://importkey.com/)
+- **Email**: help@importkey.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='20680'></a>
 ## InMobi
 
@@ -5741,7 +5697,7 @@ Illinois Prison Talk provides a publicly accessible database of individuals inca
 - **Opt-Out URL**: [https://privacycompliance.biz/other-infofree/](https://privacycompliance.biz/other-infofree/)
 - **Email**: privacy@infofree.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -5753,7 +5709,7 @@ Illinois Prison Talk provides a publicly accessible database of individuals inca
 - **Opt-Out URL**: [https://www.infopay.com/contact](https://www.infopay.com/contact)
 - **Email**: privacy@infopay.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -5781,7 +5737,7 @@ Infobel S.A. is a Brussels-based data intelligence company that has operated sin
 
 ### Information
 - **Website**: [https://www.infobel.com/fr/world](https://www.infobel.com/fr/world)
-- **Email**: mwahba@infobel.com
+- **Opt-Out URL**: [https://dpo.infobel.com/](https://dpo.infobel.com/)
 - **Type**: People Search Site
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
 
@@ -5795,7 +5751,7 @@ Infobel S.A. is a Brussels-based data intelligence company that has operated sin
 - **Opt-Out URL**: [https://information.com/opt-out](https://information.com/opt-out)
 - **Email**: contact@information.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -5819,7 +5775,7 @@ Infobel S.A. is a Brussels-based data intelligence company that has operated sin
 - **Opt-Out URL**: [https://www.truthfinder.com/privacy-center](https://www.truthfinder.com/privacy-center)
 - **Email**: privacy@truthfinder.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -5827,7 +5783,7 @@ Infobel S.A. is a Brussels-based data intelligence company that has operated sin
 ## InstantCheckmate
 
 ### Description
-InstantCheckmate.com is a data broker offering anonymous people searches. Anyone wanting to obtain the personal information of someone needs only their first and last name, and the city or state where that person lives. A simple search on the InstantCheckmate website will reveal a person’s social media profiles, contact information, phone number, location data, names of relatives, criminal records, traffic infractions, death records and much more.
+InstantCheckmate.com is a data broker offering anonymous people searches. Anyone wanting to obtain the personal information of someone needs only their first and last name, and the city or state where that person lives. A simple search on the InstantCheckmate website will reveal a person’s social media profiles, contact information, phone number, location data, names of relatives, criminal records, traffic infractions, death records and much more. 
 
 ### Information
 - **Website**: [https://www.instantcheckmate.com/](https://www.instantcheckmate.com/)
@@ -5924,7 +5880,7 @@ Intelius is an online data broker that collects detailed personal information ab
 - **Opt-Out URL**: [https://privacyportal.onetrust.com/webform/5e27ce89-3714-4976-8df7-1d1560e32aa1/d6419967-880f-480f-9935-960045988858](https://privacyportal.onetrust.com/webform/5e27ce89-3714-4976-8df7-1d1560e32aa1/d6419967-880f-480f-9935-960045988858)
 - **Email**: jdpowerprivacy@jdpa.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -5965,6 +5921,18 @@ JobLookup is an online job board that operates in Australia, allowing job seeker
 - **Website**: [https://www.joblookup.com.au/](https://www.joblookup.com.au/)
 - **Type**: Profile Data Broker
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+
+---
+
+<a id='30641'></a>
+## Juicebox
+
+### Information
+- **Website**: [https://juicebox.ai/](https://juicebox.ai/)
+- **Opt-Out URL**: [https://juicebox.ai/privacy-center](https://juicebox.ai/privacy-center)
+- **Email**: privacy@juicebox.ai
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -6022,7 +5990,7 @@ JobLookup is an online job board that operates in Australia, allowing job seeker
 - **Opt-Out URL**: [https://kaspr.privacy.saymine.io/kaspr](https://kaspr.privacy.saymine.io/kaspr)
 - **Email**: privacy@kaspr.io
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -6109,7 +6077,7 @@ KidsLiveSafe.com is a data broker that provides anyone access to a searchable da
 - **Opt-Out Guide**: [https://www.optery.com/kids-live-safe-how-to-opt-out-of-kids-live-safe/](https://www.optery.com/kids-live-safe-how-to-opt-out-of-kids-live-safe/)
 - **Email**: support@kidslivesafe.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -6255,6 +6223,18 @@ LeadAR is an all-in-one marketing and sales automation platform designed specifi
 - **Email**: info@myleadar.com
 - **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+
+---
+
+<a id='30646'></a>
+## LeadGenius
+
+### Information
+- **Website**: [https://www.leadgenius.com/](https://www.leadgenius.com/)
+- **Opt-Out URL**: [https://www.leadgenius.com/legal/ccpa#out](https://www.leadgenius.com/legal/ccpa#out)
+- **Email**: optout@leadgenius.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -6453,6 +6433,16 @@ Leadsive is a custom B2B lead generation service that provides verified contact 
 
 ---
 
+<a id='21146'></a>
+## Local Crime News
+
+### Information
+- **Website**: [https://www.localcrimenews.com/](https://www.localcrimenews.com/)
+- **Type**: People Search Site
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
 <a id='26742'></a>
 ## Local Pages
 
@@ -6464,20 +6454,6 @@ Localpages.com is an online business directory where companies can list their in
 - **Email**: contact@localpages.com
 - **Type**: Business Search
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='21095'></a>
-## Locate-Friend
-
-### Description
-Locate-Friend is a people search data broker. Locate-Friend provides phone numbers and addresses of people with a simple search. Locate-Friend shares personal information with third-party companies, which means your personal information could be sold or used without your consent. Locate-Friend has also been known to sell personal data to marketers and other businesses, which could lead to unwanted solicitations or even identity theft. If you are concerned about your online privacy, Optery helps you scan and remove your exposed private information. We cover more than 200 sites and other websites where you can find your personal information exposed. You can sign up for a free Exposure Scan and tools you can use to remove your information, or you can upgrade to one of our paid subscriptions and let our Opt Out Agents help you with the removals.
-
-### Information
-- **Website**: [https://locate-friend.com/](https://locate-friend.com/)
-- **Email**: panchamithracreators@gmail.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -6519,17 +6495,30 @@ LocatePeople.org is a people search directory that allows users to find individu
 
 ---
 
-<a id='26554'></a>
-## Lookify
+<a id='16873'></a>
+## Lookify.io
 
 ### Description
-Lookify.io is a reverse phone number lookup service that allows users to identify the owner and gather details associated with a phone number in the United States and Canada. The platform provides information such as the owner's full name, address, carrier, and location. Lookify serves both individuals wanting to identify unknown callers and businesses seeking to verify contacts or generate leads. A notable feature is its "Threat Score," which assesses the likelihood of a number being connected to spam or fraudulent activities based on user reports and other data. By making it easy to connect a phone number to a person's name and physical address, the service poses significant privacy risks, including potential stalking, doxxing, and harassment. Malicious actors could use this readily available information to target individuals for scams or identity theft. To mitigate these risks, individuals should be cautious about sharing their phone number publicly and can request the removal of their information from Lookify's database via their opt-out process.
+Lookify.io is a reverse phone number lookup Data Broker. Comprehensive reports on individuals and businesses are created to reveal details about a phone number. Enter any US phone number and Lookify.io gathers information like the city and state of the caller, phone carrier data, the callers full name, demographics and associated addresses.
 
 ### Information
 - **Website**: [https://lookify.io/](https://lookify.io/)
-- **Email**: privacy@lookify.io
+- **Opt-Out URL**: [https://lookify.io/opt-out](https://lookify.io/opt-out)
+- **Email**: support@lookify.io
 - **Type**: Phone Directory
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='28554'></a>
+## Lookups.io
+
+### Information
+- **Website**: [https://lookups.io/](https://lookups.io/)
+- **Opt-Out URL**: [https://lookups.io/data-claim](https://lookups.io/data-claim)
+- **Email**: support@lookups.io
+- **Type**: People Search Site
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -6553,6 +6542,18 @@ Lookify.io is a reverse phone number lookup service that allows users to identif
 - **Opt-Out URL**: [https://louisianacourtrecords.us/optout/](https://louisianacourtrecords.us/optout/)
 - **Email**: privacy@courtrecords.us
 - **Type**: People Search Site
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='21135'></a>
+## Lusha
+
+### Information
+- **Website**: [https://www.lusha.com](https://www.lusha.com)
+- **Opt-Out URL**: [https://www.lusha.com/privacy-center/request-removal/](https://www.lusha.com/privacy-center/request-removal/)
+- **Email**: Privacy@Lusha.com
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
@@ -6666,17 +6667,15 @@ MansionQuest.com, a service provided by Potomac Land Company, specializes in ran
 
 ---
 
-<a id='26745'></a>
-## MapQuest, Inc.
-
-### Description
-MapQuest is a long-standing web mapping service that provides users with driving directions, maps, and the ability to find business locations. As one of the pioneering online mapping services, it allows individuals to search for addresses, points of interest, and plan routes with features like real-time traffic updates. While the service is free and ad-supported, the exposure of location data, search histories, and saved favorite places can present privacy risks. This information, if not properly managed, could potentially be used to infer personal routines and frequent locations, posing risks of stalking or doxxing. To address these concerns, MapQuest has introduced a privacy-focused app, "Private Maps," which aims to provide navigation without tracking or sharing user data. Individuals can protect their privacy by being mindful of the information they save in their accounts, clearing their search history, and using privacy-centric options when available.
+<a id='30282'></a>
+## MapQuest
 
 ### Information
-- **Website**: [https://www.mapquest.com/](https://www.mapquest.com/)
-- **Email**: legal@system1group.com
-- **Type**: Business Search
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Website**: [https://mapquest.com](https://mapquest.com)
+- **Opt-Out URL**: [https://system1.com/terms/privacy-policy/privacy-inquiries](https://system1.com/terms/privacy-policy/privacy-inquiries)
+- **Email**: help@mapquest.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -6799,6 +6798,17 @@ Massachusettspeoplerecords.org is a people search website that provides access t
 
 ---
 
+<a id='29484'></a>
+## MaxPreps
+
+### Information
+- **Website**: [https://www.maxpreps.com/](https://www.maxpreps.com/)
+- **Email**: mp-datarequests@playonsports.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='26696'></a>
 ## MediFind
 
@@ -6857,18 +6867,6 @@ MediFind is a health technology platform designed to help patients find doctors,
 
 ---
 
-<a id='21020'></a>
-## Mediaocean
-
-### Information
-- **Website**: [https://www.mediaocean.com/](https://www.mediaocean.com/)
-- **Opt-Out URL**: [https://www.mediaocean.com/your-privacy-rights](https://www.mediaocean.com/your-privacy-rights)
-- **Email**: datasecurity@mediaocean.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='19492'></a>
 ## Melissa
 
@@ -6877,7 +6875,7 @@ Melissa.com is a company specializing in business and consumer data verification
 
 ### Information
 - **Website**: [https://www.melissa.com/](https://www.melissa.com/)
-- **Opt-Out URL**: [https://apps.melissa.com/user/consumerprivacy.aspx?_ga=2.240392267.973149.1717423421-1564266701.1717423421](https://apps.melissa.com/user/consumerprivacy.aspx?_ga=2.240392267.973149.1717423421-1564266701.1717423421)
+- **Opt-Out URL**: [https://apps.melissa.com/user/consumerprivacy.aspx](https://apps.melissa.com/user/consumerprivacy.aspx)
 - **Opt-Out Guide**: [https://www.optery.com/melissa-how-to-opt-out-of-melissa-step-by-step-instructions/](https://www.optery.com/melissa-how-to-opt-out-of-melissa-step-by-step-instructions/)
 - **Email**: consumerrequest@melissa.com
 - **Type**: Marketing
@@ -6885,17 +6883,15 @@ Melissa.com is a company specializing in business and consumer data verification
 
 ---
 
-<a id='26281'></a>
+<a id='28555'></a>
 ## Men Stopping Violence
-
-### Description
-Menstoppingviolence.org is a people search website that allows users to access detailed personal information by searching for an individual's name. The site aggregates public records to provide data such as criminal records, judgments, addresses, phone numbers, social media accounts, and relatives. This service operates deceptively under the name of a former non-profit organization, Men Stopping Violence, which focused on preventing violence against women but ceased operations in mid-2024. The current website exploits the defunct organization's name and mission, creating a misleading impression that could lure in users under false pretenses. Exposing sensitive personal information on a platform with this name poses severe risks, ironically creating a tool that could be used by abusers, stalkers, and other malicious actors to locate and harass individuals, including survivors of violence. To protect one's privacy, it is advisable to limit the amount of personal information shared publicly and to actively seek removal from such databases, though some users have reported that the site's opt-out function is ineffective.
 
 ### Information
 - **Website**: [https://www.menstoppingviolence.org/](https://www.menstoppingviolence.org/)
-- **Opt-Out URL**: [https://www.menstoppingviolence.org/privacy/](https://www.menstoppingviolence.org/privacy/)
+- **Opt-Out URL**: [https://www.menstoppingviolence.org/opt-out/](https://www.menstoppingviolence.org/opt-out/)
+- **Email**: info@menstoppingviolence.org
 - **Type**: People Search Site
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -6947,7 +6943,7 @@ Michigan Residents is a website where people can search for free public informat
 - **Opt-Out URL**: [https://www.michiganresidentdatabase.com/opt-out](https://www.michiganresidentdatabase.com/opt-out)
 - **Opt-Out Guide**: [https://www.optery.com/michigan-records-how-to-opt-out/](https://www.optery.com/michigan-records-how-to-opt-out/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7278,7 +7274,7 @@ MyCentralJersey.com is a local news and information website serving Central New 
 ## MyLife
 
 ### Description
-MyLife.com is a website that offers online reputation profile management. Individuals are given a reputation score based upon the millions of public records they access. However, anyone can search for themselves or others on the MyLife website and find out detailed personal information like criminal records, liens, bankruptcies, educational background, lawsuits, employment history, photos, contact information, full names and aliases, names of relatives, age, addresses, email addresses, phone numbers, and work information.
+MyLife.com is a website that offers online reputation profile management. Individuals are given a reputation score based upon the millions of public records they access. However, anyone can search for themselves or others on the MyLife website and find out detailed personal information like criminal records, liens, bankruptcies, educational background, lawsuits, employment history, photos, contact information, full names and aliases, names of relatives, age, addresses, email addresses, phone numbers, and work information. 
 
 ### Information
 - **Website**: [https://www.mylife.com/](https://www.mylife.com/)
@@ -7331,6 +7327,18 @@ MyLife.com is a website that offers online reputation profile management. Indivi
 - **Website**: [https://njpropertyrecords.com/](https://njpropertyrecords.com/)
 - **Opt-Out URL**: [https://njpropertyrecords.com/redaction](https://njpropertyrecords.com/redaction)
 - **Email**: Support@NJPropertyRecords.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='28276'></a>
+## NPI Profile
+
+### Information
+- **Website**: [https://npiprofile.com/](https://npiprofile.com/)
+- **Opt-Out URL**: [https://npiprofile.com/opt-out](https://npiprofile.com/opt-out)
+- **Email**: contact@nprofile.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
@@ -7410,22 +7418,6 @@ Native American Netroots is a people search website that provides access to publ
 - **Website**: [https://nebraskacourtrecords.us/](https://nebraskacourtrecords.us/)
 - **Opt-Out URL**: [https://nebraskacourtrecords.us/optout/](https://nebraskacourtrecords.us/optout/)
 - **Email**: privacy@courtrecords.us
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
-<a id='21423'></a>
-## Neighbor.Report
-
-### Description
-Neighbor.Report is a website for researching future neighborhoods for those who are moving or relocating, connecting with current neighbors, and a way to communicate positive and negative behaviors among neighbors and surrounding communities. Searching with an address allow access to the individual who lives at that address, their age, phone number and other contact information, map with address location, demographics of the area as well as the names of other individuals living within the vicinity.
-
-### Information
-- **Website**: [https://neighbor.report/](https://neighbor.report/)
-- **Opt-Out URL**: [https://neighbor.report/remove](https://neighbor.report/remove)
-- **Opt-Out Guide**: [https://www.optery.com/neighbor-report-how-to-opt-out-of-neighbor-report-step-by-step-instructions/](https://www.optery.com/neighbor-report-how-to-opt-out-of-neighbor-report-step-by-step-instructions/)
-- **Email**: help@neighbor.report
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
@@ -7613,7 +7605,7 @@ XING, operated by New Work SE, is a prominent professional networking platform p
 ### Information
 - **Website**: [https://newyorkpublicrecords.org/](https://newyorkpublicrecords.org/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7648,17 +7640,6 @@ Newcon was a platform designed to host and promote educational and professional 
 - **Website**: [https://www.nextroll.com/](https://www.nextroll.com/)
 - **Opt-Out URL**: [https://app.adroll.com/optout](https://app.adroll.com/optout)
 - **Email**: dpo@nextroll.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='20536'></a>
-## Nexxen
-
-### Information
-- **Website**: [https://www.nexxen.com/](https://www.nexxen.com/)
-- **Email**: privacyrights@nexxen.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
@@ -7723,7 +7704,7 @@ Noon AI operates as an autonomous, AI-powered talent sourcing platform designed 
 - **Website**: [http://northcarolinaresidentdatabase.com/](http://northcarolinaresidentdatabase.com/)
 - **Opt-Out URL**: [https://northcarolinaresidentdatabase.com/opt-out](https://northcarolinaresidentdatabase.com/opt-out)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7785,7 +7766,7 @@ North Data is a comprehensive search engine that aggregates and presents publicl
 - **Website**: [http://northcarolinapublicrecords.org](http://northcarolinapublicrecords.org)
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7809,17 +7790,6 @@ North Data is a comprehensive search engine that aggregates and presents publicl
 - **Opt-Out URL**: [http://www.notariescalifornia.com/about](http://www.notariescalifornia.com/about)
 - **Email**: contact@licensedata.org
 - **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='20534'></a>
-## Novalist
-
-### Information
-- **Website**: [https://www.novalist.com/](https://www.novalist.com/)
-- **Email**: info@novalist.com
-- **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -7859,7 +7829,7 @@ NumberGuru is owned by BeenVerified, a large data broker site. NumberGuru operat
 
 ### Information
 - **Website**: [https://www.numberguru.com/](https://www.numberguru.com/)
-- **Opt-Out URL**: [https://www.numberguru.com/svc/optout/search/optouts/search_person_result](https://www.numberguru.com/svc/optout/search/optouts/search_person_result)
+- **Opt-Out URL**: [https://www.numberguru.com/svc/optout/search/optouts](https://www.numberguru.com/svc/optout/search/optouts)
 - **Opt-Out Guide**: [https://www.optery.com/numberguru-how-to-opt-out-of-numberguru-step-by-step-instructions/](https://www.optery.com/numberguru-how-to-opt-out-of-numberguru-step-by-step-instructions/)
 - **Email**: support@numberguru.com
 - **Type**: People Search Site
@@ -7874,27 +7844,21 @@ NumberGuru is owned by BeenVerified, a large data broker site. NumberGuru operat
 Numbercom operates as an online platform that virtualizes your mobile phone number, allowing you to use it for various communication services directly from a web browser. The service provides free messaging, chat, and file sharing, with plans to introduce voice and video capabilities, essentially moving mobile communication to an internet-based system while retaining the phone number as the user's identity. By linking your real phone number to this online service, you are entrusting it with your contact point and a key part of your personal identity. This creates potential privacy risks; if the platform is breached or the data is misused, your personal phone number could be exposed and linked to your online activities, increasing the danger of phishing, spam, and social engineering attacks. To mitigate these risks, individuals should be cautious about the personal information they share through the platform. It is also wise to limit the personal data shared publicly online and to remove your information from any services you no longer use.
 
 ### Information
-- **Website**: [https://number.com](https://number.com)
-- **Email**: privacy@TheNumber.com
+- **Website**: [https://www.numbercom.com/](https://www.numbercom.com/)
 - **Type**: Phone Directory
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
 
 ---
 
-<a id='17295'></a>
-## Nuwber
-
-### Description
-Nuwber is a people search site that provides easy access to your personal information through publicly available records. A simple search using a name, address or phone number on Nuwber will provide email addresses, phone numbers, bankruptcy information, liens, professional licenses, full names and aliases, date of birth, address and property history, financial information, as well as judgements and criminal records.
+<a id='31628'></a>
+## Nymeria
 
 ### Information
-- **Website**: [https://nuwber.com/](https://nuwber.com/)
-- **Opt-Out URL**: [https://nuwber.com/removal/link](https://nuwber.com/removal/link)
-- **Opt-Out Guide**: [https://www.optery.com/nuwber-how-to-opt-out-and-remove-yourself-from-nuwber-step-by-step-instructions/](https://www.optery.com/nuwber-how-to-opt-out-and-remove-yourself-from-nuwber-step-by-step-instructions/)
-- **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=q3pKr9EOTEQ](https://www.youtube.com/watch?v=q3pKr9EOTEQ)
-- **Email**: support@nuwber.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Website**: [https://www.nymeria.io/](https://www.nymeria.io/)
+- **Opt-Out URL**: [https://www.nymeria.io/do-not-sell](https://www.nymeria.io/do-not-sell)
+- **Email**: privacy@nymeria.io
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7910,7 +7874,7 @@ Nuwber is a people search site that provides easy access to your personal inform
 ---
 
 <a id='26471'></a>
-## OM's Small &#038; Medium Businesses Directory
+## OM’s Small & Medium Businesses Directory
 
 ### Description
 OM's Small & Medium Businesses Directory is an online platform that provides detailed listings of small and medium-sized businesses across various sectors. The directory allows users to find companies by industry, providing access to information such as business addresses, contact person names, phone numbers, and websites. Its primary function is to connect businesses with potential suppliers, service providers, and customers, covering a wide range of industries from manufacturing and construction to professional services and healthcare. While the focus is on business information, the inclusion of contact names and details for individuals within these companies presents privacy considerations. This data could be exploited by marketers for unsolicited outreach or by malicious actors for targeted phishing schemes and social engineering attacks. Individuals can protect themselves by being cautious about the business information they share publicly and by monitoring their online presence.
@@ -7920,21 +7884,6 @@ OM's Small & Medium Businesses Directory is an online platform that provides det
 - **Email**: info@softsysinfo.com
 - **Type**: Business Search
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='21103'></a>
-## OfficialUSA
-
-### Description
-The OfficialUSA is a data broker that collects and sells information about consumers. This information can include personal details like name, addresses, email, phone number, purchase history, credit score, and other financial information. This company has been the subject of several complaints from consumers who say that they did not give OfficialUSA permission to collect and sell their information. If you are concerned about online privacy, Optery can help you scan and remove your exposed private information from over 200 data broker sites like OfficialUSA. You can sign up for a free Exposure Scan or upgrade to one of our paid subscriptions and let our expert Privacy Agents help you with your removals.
-
-### Information
-- **Website**: [http://www.officialusa.com](http://www.officialusa.com)
-- **Opt-Out URL**: [https://www.officialusa.com/opt-out/](https://www.officialusa.com/opt-out/)
-- **Email**: support@officialusa.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -7974,7 +7923,7 @@ OhioResidents is a website that provides access to the public records of individ
 - **Opt-Out URL**: [https://www.ohioresidentdatabase.com/opt-out](https://www.ohioresidentdatabase.com/opt-out)
 - **Opt-Out Guide**: [https://www.optery.com/ohioresidents-how-to-opt-out-of-ohio-residents-step-by-step-instructions/](https://www.optery.com/ohioresidents-how-to-opt-out-of-ohio-residents-step-by-step-instructions/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -8032,6 +7981,7 @@ Old-Friends.co is an alumni-focused website designed to help people reconnect wi
 
 ### Description
 OldPhoneBook.com functions as a digital people search directory and reverse phone lookup service, allowing users to find individuals across the United States. The site provides access to historical and current personal information which may include full names, phone numbers, and addresses. This service makes it easy to reconnect with people from the past or identify unknown callers. However, the public availability of such personal data raises significant privacy concerns.
+
 The exposure of this information can lead to various risks, including unwanted contact, doxxing, stalking, and harassment. Furthermore, malicious actors could potentially use this data for identity theft or fraudulent activities. The ease with which personal details can be accessed on platforms like this highlights the importance of digital privacy. To safeguard their information, individuals should be cautious about the personal data they share online and can request to have their listings removed from such databases through an opt-out process.
 
 ### Information
@@ -8143,17 +8093,26 @@ OpenDataUSA is a free people search engine that provides public data about indiv
 
 ---
 
-<a id='26706'></a>
-## OpenGov
-
-### Description
-OpenGov provides a cloud-based software platform for state and local governments to enhance their operational efficiency and transparency. Through portals like opengovwa.com, the company makes a wide range of public records and government data for Washington state accessible to the public. This includes information on government budgets, spending, contracts, and the salaries of public employees. While the goal is to promote accountability, the detailed financial and personal information exposed can create privacy risks. For instance, public employee data, including names and salaries, could be exploited by malicious actors for identity theft, targeted phishing scams, or harassment. Individuals whose information is available on such platforms should be vigilant about their online presence and limit the amount of personal data they share elsewhere to minimize their exposure.
+<a id='29480'></a>
+## OpenGovWA
 
 ### Information
 - **Website**: [https://opengovwa.com/](https://opengovwa.com/)
-- **Email**: reporting@opengov.com
-- **Type**: Business Search
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Opt-Out URL**: [https://opengovwa.com/contact](https://opengovwa.com/contact)
+- **Email**: opengovca.com@gmail.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
+<a id='30682'></a>
+## OpenNPI
+
+### Information
+- **Website**: [https://opennpi.com/](https://opennpi.com/)
+- **Opt-Out URL**: [https://opennpi.com/contact](https://opennpi.com/contact)
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -8177,7 +8136,7 @@ OpenPeopleSearch is a data broker providing the full names, birthdates, home add
 ## OpenPublicRecords
 
 ### Description
-Open-Public-Records.com is a search engine that displays people’s social media accounts, photos, phone numbers, addresses, email addresses and court records just by initiating a simple search on their first and last name.
+Open-Public-Records.com is a search engine that displays people’s social media accounts, photos, phone numbers, addresses, email addresses and court records just by initiating a simple search on their first and last name. 
 
 ### Information
 - **Website**: [https://www.open-public-records.com/](https://www.open-public-records.com/)
@@ -8195,7 +8154,7 @@ Open-Public-Records.com is a search engine that displays people’s social media
 - **Opt-Out URL**: [https://optimalfusion.com/do-not-sell-my-personal-information/](https://optimalfusion.com/do-not-sell-my-personal-information/)
 - **Email**: dataprotectionofficer@optimalfusion.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -8244,7 +8203,7 @@ Orbitly is a data enrichment service designed to help businesses enhance their c
 ### Information
 - **Website**: [https://oregonpublicrecords.org/](https://oregonpublicrecords.org/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -8374,6 +8333,18 @@ PLCom.net, which was formerly known as Pub360.com, operates as a people search d
 
 ---
 
+<a id='28502'></a>
+## PROPERTYCHECKER
+
+### Information
+- **Website**: [https://propertychecker.com/](https://propertychecker.com/)
+- **Opt-Out URL**: [https://propertychecker.com/optout](https://propertychecker.com/optout)
+- **Email**: privacy@propertychecker.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='21379'></a>
 ## PacificEast
 
@@ -8459,6 +8430,18 @@ Parcellookup.com is a domain used by various county assessor offices throughout 
 
 ---
 
+<a id='29485'></a>
+## PatronView
+
+### Information
+- **Website**: [https://patronview.com/](https://patronview.com/)
+- **Opt-Out URL**: [https://patronview.com/removal](https://patronview.com/removal)
+- **Email**: nick@patronview.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='27267'></a>
 ## PeepLookup
 
@@ -8477,6 +8460,7 @@ PeepLookup is a free online people search engine that allows users to find infor
 
 ### Description
 PeepsLocator is a people search website that allows users to find individuals across the United States by searching their name, phone number, or address. The site aggregates public records and other data sources to provide reports containing personal information. These reports may include details such as full names, current and past addresses, phone numbers, relatives, and other personal data.
+
 The availability of sensitive personal information on PeepsLocator exposes individuals to significant privacy and security risks, including identity theft, stalking, and financial fraud. Malicious actors can exploit this data for doxxing, harassment, or creating synthetic identities. To protect yourself from such data brokers and potential identity theft, it is crucial to be mindful of the information you share online and to actively seek the removal of your data from these databases by utilizing their opt-out procedures.
 
 ### Information
@@ -8534,7 +8518,6 @@ People-Search.org is a website that collects personal information by scanning bi
 ### Information
 - **Website**: [https://www.people-search.org/](https://www.people-search.org/)
 - **Opt-Out Guide**: [https://www.optery.com/people-search-org-how-to-opt-out-of-people-search-org-step-by-step-instructions/](https://www.optery.com/people-search-org-how-to-opt-out-of-people-search-org-step-by-step-instructions/)
-- **Email**: support@peoplesearch.org
 - **Type**: People Search Site
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
@@ -8565,7 +8548,7 @@ PeopleByName is a provider of reverse phone number lookup services in the US and
 - **Opt-Out URL**: [http://www.peoplebyname.com/remove.php](http://www.peoplebyname.com/remove.php)
 - **Email**: support@peoplebyname.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -8592,7 +8575,7 @@ PeopleConnect, Inc. is a major player in the data broker industry, operating a l
 - **Opt-Out URL**: [https://www.peopledatalabs.com/do-not-sell-or-share](https://www.peopledatalabs.com/do-not-sell-or-share)
 - **Email**: optout-request-optery@privacy-auto.pdlnotices.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -8616,7 +8599,7 @@ PeopleFastFind is a people search engine that provides the public with access to
 - **Website**: [https://www.peoplefind.com/](https://www.peoplefind.com/)
 - **Opt-Out URL**: [https://www.intelius.com/privacy-center](https://www.intelius.com/privacy-center)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -8628,7 +8611,7 @@ PeopleFastFind is a people search engine that provides the public with access to
 - **Opt-Out URL**: [https://suppression.peopleconnect.us/login](https://suppression.peopleconnect.us/login)
 - **Email**: support@mailer.intelius.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -8666,7 +8649,7 @@ PeopleFinders is a website with a people search engine able to access over 120 b
 ## PeopleLooker
 
 ### Description
-PeopleLooker is a data broker site that has access to millions of public records. Searches using names, email addresses, physical addresses, and phone numbers can be done to obtain names of relatives, photos, education, death records, traffic tickets, job information, contact information, social media profiles and usernames, criminal records and other personal information.
+PeopleLooker is a data broker site that has access to millions of public records. Searches using names, email addresses, physical addresses, and phone numbers can be done to obtain names of relatives, photos, education, death records, traffic tickets, job information, contact information, social media profiles and usernames, criminal records and other personal information. 
 
 ### Information
 - **Website**: [https://www.peoplelooker.com/](https://www.peoplelooker.com/)
@@ -8695,7 +8678,7 @@ PeopleLooker is a data broker site that has access to millions of public records
 ## PeopleSearch123
 
 ### Description
-PeopleSearch123 is a data broker that provides detailed personal information about individuals. PeopleSearch123 collects personal data from sources like public records, social media accounts and online directories. Over 20 million searches were performed on their site in one year. Entering the first and last name and the state someone lives in will initiate a search on the PeopleSearch123 site. Search results will display a report containing the following: phone number with carrier information, past phone numbers, email address, current address with location on a map, criminal record report. A life events chart indicating date of birth, schools attended, dates of home purchases, date of marriage, date of divorce, date of death. Financial records, career records, information about household members, income information, social media accounts, social media photos, names of relatives and their contact information, names of neighbors and their addresses, and more.
+PeopleSearch123 is a data broker that provides detailed personal information about individuals. PeopleSearch123 collects personal data from sources like public records, social media accounts and online directories. Over 20 million searches were performed on their site in one year. Entering the first and last name and the state someone lives in will initiate a search on the PeopleSearch123 site. Search results will display a report containing the following: phone number with carrier information, past phone numbers, email address, current address with location on a map, criminal record report. A life events chart indicating date of birth, schools attended, dates of home purchases, date of marriage, date of divorce, date of death. Financial records, career records, information about household members, income information, social media accounts, social media photos, names of relatives and their contact information, names of neighbors and their addresses, and more. 
 
 ### Information
 - **Website**: [https://www.peoplesearch123.com/](https://www.peoplesearch123.com/)
@@ -8841,19 +8824,7 @@ Persopo is a people search engine that aggregates public data to provide informa
 - **Opt-Out Guide**: [https://www.optery.com/persopo-how-to-opt-out-of-persopo-step-by-step-instructions/](https://www.optery.com/persopo-how-to-opt-out-of-persopo-step-by-step-instructions/)
 - **Email**: privacy@persopo.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
-<a id='21438'></a>
-## PhoneBooks.com
-
-### Information
-- **Website**: [https://www.phonebooks.com/](https://www.phonebooks.com/)
-- **Opt-Out URL**: [https://www.phonebooks.com/opt-out](https://www.phonebooks.com/opt-out)
-- **Email**: support@phonebooks.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -8955,7 +8926,7 @@ PhoneOwner.com operates as a comprehensive online phone directory for the United
 Point Digital Finance, Inc. is a financial technology company that provides homeowners with alternatives to traditional home equity loans, such as Home Equity Investments (HEIs) and Home Equity Lines of Credit (HELOCs). The company gathers extensive personal and financial information directly from applicants, including names, addresses, phone numbers, and home valuation estimates, to prequalify them for its products. To assess risk and finalize these financial agreements, Point also collects data from other sources like credit bureaus and public records, creating detailed profiles of individuals' financial situations and creditworthiness. While not a conventional people search site, the aggregation of highly sensitive financial and personal data presents considerable privacy risks. This information, which can include Social Security numbers, account balances, payment history, and credit scores, is a prime target for identity thieves and fraudsters. Should a data breach occur, this detailed financial information could be exploited to open fraudulent accounts, commit financial theft, or facilitate targeted phishing scams. To mitigate these risks, individuals should be cautious about the information they share online and can review Point's privacy policy to understand how their data is used and shared.
 
 ### Information
-- **Website**: [https://pointcom.com/](https://pointcom.com/)
+- **Website**: [https://point.com/](https://point.com/)
 - **Email**: policies@point.com
 - **Type**: Profile Data Broker
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
@@ -8967,6 +8938,7 @@ Point Digital Finance, Inc. is a financial technology company that provides home
 
 ### Description
 Pole to Pole B.V. is a Dutch company that operates in the wholesale trade of home furniture. They collect personal information directly from customers when they make a purchase, sign up for a newsletter, or register at trade fairs to fulfill orders and for their own marketing communications. The company sells furniture and home decor across Europe through its website and also engages in B2B sales.
+
 Having personal data held by any company poses privacy risks, as a data breach could expose sensitive information that might be used for identity theft or fraud. To protect yourself from data brokers and identity theft, it is important to be aware of what information is being collected about you and limit the amount of personal information you share online. Additionally, you should consider opting out of this company's marketing database if you do not wish to receive communications.
 
 ### Information
@@ -9028,7 +9000,9 @@ Poshmark is a large social commerce marketplace where users in the U.S. and Cana
 ## Postie
 
 ### Description
-Postie.com is a direct mail marketing website. The service it offers uses data gathered from third-party companies to make direct-mail marketing easier. Data used from third parties includes mailing addresses, sex/gender, marital status, military history, household attributes, spending habits and interests, and other demographic-based information.
+Postie.com is a direct mail marketing website. The service it offers uses data gathered from
+third-party companies to make direct-mail marketing easier. Data used from third parties
+includes mailing addresses, sex/gender, marital status, military history, household attributes, spending habits and interests, and other demographic-based information.
 
 ### Information
 - **Website**: [https://postie.com/](https://postie.com/)
@@ -9106,19 +9080,6 @@ PrivateEye.com is a website specializing in locating people and their personal i
 
 ---
 
-<a id='21154'></a>
-## PrivateNumberChecker.com
-
-### Information
-- **Website**: [https://www.privatenumberchecker.com/](https://www.privatenumberchecker.com/)
-- **Opt-Out URL**: [https://www.privatenumberchecker.com/removal-request/](https://www.privatenumberchecker.com/removal-request/)
-- **Opt-Out Guide**: [https://www.optery.com/privatenumberchecker-how-to-opt-out-of-privatenumberchecker-step-by-step-instructions/](https://www.optery.com/privatenumberchecker-how-to-opt-out-of-privatenumberchecker-step-by-step-instructions/)
-- **Email**: support@privatenumberchecker.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='21420'></a>
 ## PrivateRecords
 
@@ -9146,31 +9107,14 @@ Private Records is a provider of public records information. Founded in 2020, it
 
 ---
 
-<a id='26360'></a>
+<a id='28542'></a>
 ## ProcessingBordeaux
-
-### Description
-ProcessingBordeaux.org is a reverse phone number lookup service that allows users to identify the source of unsolicited calls from the United States and Canada. The website provides a search function where individuals can enter a phone number to discover who is behind the call. This service covers a vast number of phone prefixes across North America. While this can be a useful tool for identifying unknown callers, it also poses significant privacy risks. The availability of such a service could potentially be misused for activities like doxxing or harassment by revealing personal information associated with a phone number. To protect personal information, it is advisable to limit the sharing of your phone number online and to utilize services that allow you to opt-out of such databases.
 
 ### Information
 - **Website**: [https://www.processingbordeaux.org/](https://www.processingbordeaux.org/)
-- **Type**: Phone Directory
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='26454'></a>
-## PropertyChecker.com
-
-### Description
-PropertyChecker.com provides detailed property information by aggregating public records from across the United States. Their extensive database covers over 155 million properties, offering insights into owner details, purchase history, loan records, deeds, property values, and tax records. The primary customers for this service include homeowners, potential buyers, investors, and real estate professionals who require comprehensive data for their decision-making processes. The platform consolidates information from thousands of counties, making a wide range of property and personal data easily accessible in one place. The availability of such detailed property and owner information, including names, addresses, and financial details like mortgages and tax assessments, poses significant privacy risks. This information could be exploited for purposes of identity theft, targeted fraud, stalking, and doxxing. Malicious actors could use this data to craft convincing phishing scams, harass property owners, or even plan physical intrusions. To mitigate these risks, individuals should be cautious about the information they share publicly and can request to have their data removed from the site's database.
-
-### Information
-- **Website**: [https://propertychecker.com/](https://propertychecker.com/)
-- **Opt-Out URL**: [https://propertychecker.com/optout](https://propertychecker.com/optout)
-- **Email**: privacy@propertychecker.com
+- **Email**: Info@processingbordeaux.org
 - **Type**: People Search Site
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9205,7 +9149,7 @@ PropertyChecker.com provides detailed property information by aggregating public
 - **Opt-Out URL**: [https://www.propertyreach.com/privacy-rights](https://www.propertyreach.com/privacy-rights)
 - **Email**: compliance@propertyreach.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -9251,7 +9195,7 @@ PropertyShark is a real estate data platform that provides in-depth property inf
 ## Public Data Check
 
 ### Description
-Public Data Check is a people search site that provides up to date personal information about individuals like you. Using 500 million phone records, 160 million property records, and 350 million public records, very detailed profiles containing information like weapons permits, social media status, voter registration, vehicle licenses, foreclosures and evictions, financial history, criminal records, relationship status, names of associates, relatives and neighbors, phone number, address, and email address. Public Data Check makes it very simple for users to locate your personal information -personal information that could be used for identity theft.
+Public Data Check is a people search site that provides up to date personal information about individuals like you. Using 500 million phone records, 160 million property records, and 350 million public records, very detailed profiles containing information like weapons permits, social media status, voter registration, vehicle licenses, foreclosures and evictions, financial history, criminal records, relationship status, names of associates, relatives and neighbors, phone number, address, and email address. Public Data Check makes it very simple for users to locate your personal information -personal information that could be used for identity theft. 
 
 ### Information
 - **Website**: [https://www.publicdatacheck.com/](https://www.publicdatacheck.com/)
@@ -9260,7 +9204,7 @@ Public Data Check is a people search site that provides up to date personal info
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=x9Eu_qsk1_k](https://www.youtube.com/watch?v=x9Eu_qsk1_k)
 - **Email**: support@publicdatacheck.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9268,7 +9212,7 @@ Public Data Check is a people search site that provides up to date personal info
 ## Public Information Services
 
 ### Description
-Public Information Services is a website that accesses millions of public records databases and consumer records with a simple search using a person’s first and last name. The site provides detailed reports containing up to date information that can include an individual’s personal address and residential history, mobile phone numbers, email addresses, criminal records, financial history, licenses and permits, career information, and more.
+Public Information Services is a website that accesses millions of public records databases and consumer records with a simple search using a person’s first and last name. The site provides detailed reports containing up to date information that can include an individual’s personal address and residential history, mobile phone numbers, email addresses, criminal records, financial history, licenses and permits, career information, and more. 
 
 ### Information
 - **Website**: [https://www.publicinfoservices.com/](https://www.publicinfoservices.com/)
@@ -9277,7 +9221,7 @@ Public Information Services is a website that accesses millions of public record
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=mqghFpN2gF8](https://www.youtube.com/watch?v=mqghFpN2gF8)
 - **Email**: support@publicinfoservices.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9289,7 +9233,7 @@ Public Information Services is a website that accesses millions of public record
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Email**: netadmin@publiclibraries.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9301,22 +9245,7 @@ Public Information Services is a website that accesses millions of public record
 - **Opt-Out URL**: [https://www.publicrecordreports.com/help-center/privacy-requests](https://www.publicrecordreports.com/help-center/privacy-requests)
 - **Email**: support@publicrecordreports.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
-<a id='21218'></a>
-## PublicDataUSA
-
-### Description
-PublicDataUSA is a data broker that exposes your personal data by accessing millions of public data records like the small business administration, the federal elections commission, online government data received through the Freedom of Information Act, and even third party data brokers. You can search for people and find out their campaign contributions, personal information like home address and relatives, religion, ethnicity, vehicle sales records, school classmates, property records, and much more. To help you keep your identity secure, Optery created Step-by-Step instructions on How to Opt Out of PublicDataUSA. You can sign up for a free Exposure Scan and receive tools you can use to remove your information, or you can upgrade to one of Optery’s paid subscriptions and let our Opt out Agents help you with the removals.
-
-### Information
-- **Website**: [https://publicdatausa.com/](https://publicdatausa.com/)
-- **Opt-Out URL**: [https://publicdatausa.com/optout](https://publicdatausa.com/optout)
-- **Email**: support@usa-official.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9327,7 +9256,7 @@ PublicDataUSA is a data broker that exposes your personal data by accessing mill
 - **Website**: [https://www.publicrecordcenter.com/](https://www.publicrecordcenter.com/)
 - **Opt-Out URL**: [https://www.publicrecordcenter.com/remove.html](https://www.publicrecordcenter.com/remove.html)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9339,7 +9268,7 @@ PublicDataUSA is a data broker that exposes your personal data by accessing mill
 - **Opt-Out URL**: [https://suppression.peopleconnect.us/login](https://suppression.peopleconnect.us/login)
 - **Email**: support@mailer.intelius.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9375,7 +9304,7 @@ PublicRecords.info is a people search website that aggregates and provides acces
 ### Information
 - **Website**: [http://publicrecordscenter.org/](http://publicrecordscenter.org/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9400,7 +9329,7 @@ PublicRecordsNow is an online search service that enables individuals to locate 
 ### Information
 - **Website**: [https://www.publicrecordsreviews.com/](https://www.publicrecordsreviews.com/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9440,7 +9369,7 @@ PublicSearcher is a people search site that shows personal details like full nam
 ### Information
 - **Website**: [http://publicsrecords.com/](http://publicsrecords.com/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9478,17 +9407,6 @@ PublicSearcher is a people search site that shows personal details like full nam
 
 ---
 
-<a id='20500'></a>
-## Qualcomm
-
-### Information
-- **Website**: [https://www.qualcomm.com/](https://www.qualcomm.com/)
-- **Email**: privacy@qualcomm.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='20830'></a>
 ## Qualfon
 
@@ -9497,18 +9415,7 @@ PublicSearcher is a people search site that shows personal details like full nam
 - **Opt-Out URL**: [https://ccpa.qualfon.com/deletionrequest](https://ccpa.qualfon.com/deletionrequest)
 - **Email**: consumerprivacy@qualfon.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
-<a id='21214'></a>
-## Quick People Trace
-
-### Information
-- **Website**: [https://www.quickpeopletrace.com/](https://www.quickpeopletrace.com/)
-- **Email**: clients@quickpeopletrace.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9524,7 +9431,19 @@ QuickPublicRecords.com provides fast access to billions of public records. They 
 - **Opt-Out Guide**: [https://www.optery.com/quick-public-records-how-to-opt-out-of-quick-public-records-step-by-step-instructions/](https://www.optery.com/quick-public-records-how-to-opt-out-of-quick-public-records-step-by-step-instructions/)
 - **Email**: support@quickpublicrecords.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='30676'></a>
+## RB2B
+
+### Information
+- **Website**: [https://www.rb2b.com/](https://www.rb2b.com/)
+- **Opt-Out URL**: [https://www.rb2b.com/your-privacy-choices](https://www.rb2b.com/your-privacy-choices)
+- **Email**: support@rb2b.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -9539,22 +9458,6 @@ QuickPublicRecords.com provides fast access to billions of public records. They 
 
 ---
 
-<a id='21240'></a>
-## Radaris
-
-### Description
-Radaris is a data broker site that provides detailed profiles of almost everyone in the United States by accessing public records and social media profiles. Anyone can search the Radaris site for free by entering a name, email address, phone number, or company name into search fields and access information; accounts on social media, names of relatives, work experience and resumes, age, full names, current addresses, photos and videos, criminal records, and even death certificates. If you are concerned about your personal information being on display on websites like Radaris, take action and Opt Out. Follow the steps in Optery’s Opt Out guide provided below and remove your private data from Radaris.
-
-### Information
-- **Website**: [https://radaris.com/](https://radaris.com/)
-- **Opt-Out URL**: [https://radaris.com/control-privacy](https://radaris.com/control-privacy)
-- **Opt-Out Guide**: [https://www.optery.com/radaris-how-to-opt-out-and-remove-yourself-from-radaris-step-by-step-instructions/](https://www.optery.com/radaris-how-to-opt-out-and-remove-yourself-from-radaris-step-by-step-instructions/)
-- **Email**: customer-service@radaris.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
 <a id='26271'></a>
 ## Radaris Germany
 
@@ -9566,22 +9469,6 @@ Radaris operates as a comprehensive people search engine, gathering vast amounts
 - **Email**: customer-service@radaris.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='21209'></a>
-## Rain Street
-
-### Description
-Rain-Street.org collects criminal records, court records, police records, and civil records. The search engine on the Rain-Street.org website allows access to information about court proceedings and criminal histories with simple name searches. Records can contain detailed descriptions of criminal charges, arrests and convictions.
-
-### Information
-- **Website**: [https://rain-street.org/](https://rain-street.org/)
-- **Opt-Out URL**: [https://rain-street.org/page/contact](https://rain-street.org/page/contact)
-- **Opt-Out Guide**: [https://www.optery.com/rain-street-org-how-to-opt-out-of-rain-street-org-step-by-step-instructions/](https://www.optery.com/rain-street-org-how-to-opt-out-of-rain-street-org-step-by-step-instructions/)
-- **Email**: support@arrestfacts.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -9604,22 +9491,6 @@ Rain-Street.org collects criminal records, court records, police records, and ci
 - **Email**: ConsumerInquiries@RPMleader.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='22222'></a>
-## RealPeopleSearch
-
-### Description
-RealPeopleSearch is a people search website that allows anyone to search for an individual by name, address, phone number, and email address. Additional detailed information like names of relatives, traffic tickets, age and date of birth, criminal records, marriage records, divorce records, and arrest records can also be accessed. You might want to consider opting out of RealPeopleSearch. The RealPeopleSearch site collects and stores personal information about you without your consent. This information can be obtained without your knowledge or permission by just about anyone.
-
-### Information
-- **Website**: [https://realpeoplesearch.com/](https://realpeoplesearch.com/)
-- **Opt-Out URL**: [https://realpeoplesearch.com/about/remove-my-info](https://realpeoplesearch.com/about/remove-my-info)
-- **Opt-Out Guide**: [https://www.optery.com/realpeoplesearch-how-to-opt-out-of-realpeoplesearch-step-by-step-instructions/](https://www.optery.com/realpeoplesearch-how-to-opt-out-of-realpeoplesearch-step-by-step-instructions/)
-- **Email**: support@realpeoplesearch.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9683,7 +9554,7 @@ RealtyVerify is a real estate data platform that provides detailed information o
 ## Realtyhop.com
 
 ### Description
-RealtyHop is a data broker that allows you to search for homes, condos, apartments for sale, foreclosed homes, and homes for rent. It aggregates listings from multiple listing services and then filters them based on user preferences. The service is free to users, who can set up an account and search for properties by city, price, and other criteria. However, there are some downsides to using RealtyHop. The company makes money by selling data about its users to real estate agents. Whenever a user saves a property on RealtyHop, the site notifies agents who have access to that property so they can contact the user directly.
+RealtyHop is a data broker that allows you to search for homes, condos, apartments for sale, foreclosed homes, and homes for rent. It aggregates listings from multiple listing services and then filters them based on user preferences. The service is free to users, who can set up an account and search for properties by city, price, and other criteria. However, there are some downsides to using RealtyHop. The company makes money by selling data about its users to real estate agents. Whenever a user saves a property on RealtyHop, the site notifies agents who have access to that property so they can contact the user directly. 
 
 ### Information
 - **Website**: [https://www.realtyhop.com/](https://www.realtyhop.com/)
@@ -9719,7 +9590,7 @@ RecordsFinder is a powerful search engine that scans millions of public records.
 - **Website**: [https://recordspage.org/](https://recordspage.org/)
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9731,7 +9602,7 @@ RecordsFinder is a powerful search engine that scans millions of public records.
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Email**: help@truthfinder.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -9779,19 +9650,6 @@ Redfin is a technology-powered real estate brokerage that provides a comprehensi
 - **Website**: [https://www.redidata.com/](https://www.redidata.com/)
 - **Email**: privacy@redidata.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='21410'></a>
-## Rehold
-
-### Information
-- **Website**: [https://rehold.com/](https://rehold.com/)
-- **Opt-Out URL**: [https://rehold.com/control/privacy](https://rehold.com/control/privacy)
-- **Opt-Out Guide**: [https://www.optery.com/rehold-how-to-opt-out-of-rehold-step-by-step-instructions/](https://www.optery.com/rehold-how-to-opt-out-of-rehold-step-by-step-instructions/)
-- **Email**: removals-rehold@rehold.com
-- **Type**: People Search Site
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -9977,7 +9835,9 @@ Reverselookups.org is a reverse phone lookup service that allows users to identi
 ## Revonect
 
 ### Description
-Revonect.com is a business and professional search website. Users may search for people via country, by name, or by the type of industry. Data displayed on each person’s profile includes full names, email addresses, job titles, current employer(s), coworkers, peers, and location of businesses.
+Revonect.com is a business and professional search website. Users may search for people via
+country, by name, or by the type of industry. Data displayed on each person’s profile includes full
+names, email addresses, job titles, current employer(s), coworkers, peers, and location of businesses.
 
 ### Information
 - **Website**: [https://revonect.com/](https://revonect.com/)
@@ -10173,6 +10033,17 @@ SalesBlink is an AI-powered sales outreach platform designed to automate and per
 
 ---
 
+<a id='28329'></a>
+## SalesGear
+
+### Information
+- **Website**: [https://www.salesgear.io/](https://www.salesgear.io/)
+- **Email**: support@salesgear.io
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
 <a id='20505'></a>
 ## SalesIntel
 
@@ -10181,7 +10052,7 @@ SalesBlink is an AI-powered sales outreach platform designed to automate and per
 - **Opt-Out URL**: [https://salesintel.io/data-gathering-privacy/](https://salesintel.io/data-gathering-privacy/)
 - **Email**: data@salesIntel.io
 - **Type**: Marketing
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -10190,25 +10061,10 @@ SalesBlink is an AI-powered sales outreach platform designed to automate and per
 
 ### Information
 - **Website**: [https://www.salesforce.com/](https://www.salesforce.com/)
-- **Opt-Out URL**: [https://datasubjectrequest.salesforce.com/privacy?_ga=2.96101916.1229624149.1740510100-1624370485.1739201108](https://datasubjectrequest.salesforce.com/privacy?_ga=2.96101916.1229624149.1740510100-1624370485.1739201108)
+- **Opt-Out URL**: [https://www.salesforce.com/company/legal/privacy/data-subject-request/](https://www.salesforce.com/company/legal/privacy/data-subject-request/)
 - **Email**: privacy@salesforce.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
-<a id='26498'></a>
-## Salesgear.io
-
-### Description
-Salesgear.io is a sales engagement platform that provides B2B companies with tools for outbound lead generation. The service offers a searchable database of over 200 million business contacts, allowing sales teams to find verified email addresses and phone numbers for their prospects. Its primary customers are sales and marketing professionals who use the platform to automate multi-channel outreach campaigns across email, phone, SMS, and LinkedIn. The platform's exposure of direct contact information, such as work emails and phone numbers, creates privacy risks for the individuals in its database. This data could be misused for targeted phishing scams, excessive spam, and unwanted communications outside of a professional context. To mitigate these risks, professionals should be mindful of the information they share on business networking sites and can request to have their data removed from the Salesgear.io database.
-
-### Information
-- **Website**: [https://www.salesgear.io/](https://www.salesgear.io/)
-- **Opt-Out URL**: [https://support.salesgear.io/en/articles/5646120-how-do-you-opt-out-a-contact](https://support.salesgear.io/en/articles/5646120-how-do-you-opt-out-a-contact)
-- **Email**: support@salesgear.io
-- **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -10287,7 +10143,7 @@ SealedRecords is a people search site that shows personal details like full nam
 - **Opt-Out URL**: [https://login.seamless.ai/personalDataRequest](https://login.seamless.ai/personalDataRequest)
 - **Email**: privacy@seamlessleads.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -10337,27 +10193,11 @@ Anyone can search for public information about a person for free on SearchPeople
 
 ---
 
-<a id='22214'></a>
-## SearchPeopleFree.net
-
-### Description
-Anyone can easily locate lost friends, family members, find phone numbers, home address, social media profiles or run a background check on just about anyone on the SearchPeopleFree.net website. The site is a people finder data broker and allows you to find just about anyone with simple information like a name or phone number. Having your personal information displayed for anyone to see can be very unnerving. If you are concerned about your personal information being exposed on SearchPeopleFree.net, consider opting out, and get your personal information removed. Step-by-step opt out instructions are provided below.
-
-### Information
-- **Website**: [https://searchpeoplefree.net/](https://searchpeoplefree.net/)
-- **Opt-Out URL**: [https://searchpeoplefree.net/resource/remove-my-info](https://searchpeoplefree.net/resource/remove-my-info)
-- **Opt-Out Guide**: [https://www.optery.com/searchpeoplefree-net-how-to-opt-out-of-searchpeoplefree-net-step-by-step-instructions/](https://www.optery.com/searchpeoplefree-net-how-to-opt-out-of-searchpeoplefree-net-step-by-step-instructions/)
-- **Email**: support@searchpeoplefree.net
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='21164'></a>
 ## SearchPublicRecords.com
 
 ### Description
-Search Public Records is a people search site that displays personal information from 160 million property records, 500 million phone records and 350 million public records. Anonymous name, property address and phone number searches can expose arrest records, warrants, financial liens, bankruptcies, social media profiles and posts, current and previous residential and business addresses, names of relatives, names of neighbors, and the registered location of phone numbers.
+Search Public Records is a people search site that displays personal information from 160 million property records, 500 million phone records and 350 million public records. Anonymous name, property address and phone number searches can expose arrest records, warrants, financial liens, bankruptcies, social media profiles and posts, current and previous residential and business addresses, names of relatives, names of neighbors, and the registered location of phone numbers. 
 
 ### Information
 - **Website**: [https://www.searchpublicrecords.com/](https://www.searchpublicrecords.com/)
@@ -10366,7 +10206,7 @@ Search Public Records is a people search site that displays personal information
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=WyTrpQvLQdE](https://www.youtube.com/watch?v=WyTrpQvLQdE)
 - **Email**: support@searchpublicrecords.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -10453,6 +10293,17 @@ SeeThroughNY, a project of the Empire Center for Public Policy, provides a publi
 
 ---
 
+<a id='28551'></a>
+## Seedtable
+
+### Information
+- **Website**: [https://seedtable.com/](https://seedtable.com/)
+- **Email**: hello@seedtable.com
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='26705'></a>
 ## SeekHD
 
@@ -10486,17 +10337,6 @@ SeekHD operates as a people search site, providing reverse lookup services for n
 ### Information
 - **Website**: [https://www.semcasting.com/](https://www.semcasting.com/)
 - **Email**: privacychoice@semcasting.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='20816'></a>
-## SentiLink
-
-### Information
-- **Website**: [https://www.sentilink.com/](https://www.sentilink.com/)
-- **Email**: privacy@sentilink.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
@@ -10552,7 +10392,7 @@ Share Local Media is a company that provides marketing services through a direct
 - **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
 - **Email**: rivacy@truthfinder.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -10564,7 +10404,7 @@ Share Local Media is a company that provides marketing services through a direct
 - **Opt-Out URL**: [https://privacy.shopify.com/en/dsr_submission/subject_types?selected=erasure](https://privacy.shopify.com/en/dsr_submission/subject_types?selected=erasure)
 - **Email**: support@shopify.com
 - **Type**: Marketing
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -10583,18 +10423,15 @@ Shortlyst is an AI-powered talent acquisition platform primarily serving recruit
 
 ---
 
-<a id='26748'></a>
+<a id='21057'></a>
 ## SignalHire
-
-### Description
-SignalHire operates as a global platform for contact discovery and outreach, primarily serving recruiters, sales teams, and marketers. Their database contains real-time verified business and personal emails, phone numbers, and social media profiles for over 850 million people and 30 million companies. The service is often used to enrich lead or candidate profiles by instantly revealing contact details through a browser extension while browsing sites like LinkedIn, Twitter, and Facebook. This extensive collection and exposure of personal contact information, including phone numbers and private emails, create significant privacy risks. Malicious actors could leverage this data for sophisticated phishing scams, identity theft, or targeted harassment and doxxing. To mitigate these risks, individuals should be cautious about the information they share on professional networking sites and can request to opt out of data broker databases like SignalHire.
 
 ### Information
 - **Website**: [https://www.signalhire.com/](https://www.signalhire.com/)
-- **Opt-Out URL**: [https://www.signalhire.com/do-not-sell/](https://www.signalhire.com/do-not-sell/)
+- **Opt-Out URL**: [https://www.signalhire.com/opt-out](https://www.signalhire.com/opt-out)
 - **Email**: support@signalhire.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -10606,18 +10443,6 @@ SignalHire operates as a global platform for contact discovery and outreach, pri
 - **Email**: Privacy@simiocloud.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='22707'></a>
-## SimpleContacts
-
-### Information
-- **Website**: [https://www.simplecontacts.com/](https://www.simplecontacts.com/)
-- **Opt-Out URL**: [https://www.simplecontacts.com/opt-out](https://www.simplecontacts.com/opt-out)
-- **Email**: support@simplecontacts.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -10698,7 +10523,7 @@ SmartBackgroundChecks.com is a people search website. Users of the site can sear
 - **Opt-Out Guide**: [https://www.optery.com/intelius-how-to-opt-out-and-remove-yourself-from-intelius-step-by-step-instructions/](https://www.optery.com/intelius-how-to-opt-out-and-remove-yourself-from-intelius-step-by-step-instructions/)
 - **Email**: support@mailer.intelius.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -10750,7 +10575,7 @@ SolarReviews.com, owned by Solar Investments Inc., operates as a consumer resour
 ---
 
 <a id='26616'></a>
-## SoundCloud Global Limited &#038; Co. KG
+## SoundCloud Global Limited & Co. KG
 
 ### Description
 SoundCloud is a major online audio distribution and music-sharing platform that allows a global community of users to upload, stream, promote, and share audio content. With over 300 million tracks from 30 million artists in 193 countries, it serves as a social platform for both emerging artists and listeners to connect and interact. Users create profiles and can upload a variety of audio, which exposes personal information such as listening habits, user-generated content, email addresses, and IP addresses. This collection of personal data and user activity can create privacy risks, as this information could potentially be aggregated to build detailed user profiles for targeted advertising or other purposes. To protect their privacy, individuals should be mindful of the information they share publicly on their profiles, utilize account privacy settings to control who can see their activity, and regularly review SoundCloud's privacy policy to stay informed about how their data is being used.
@@ -10810,17 +10635,6 @@ SoundCloud is a major online audio distribution and music-sharing platform that 
 
 ---
 
-<a id='21029'></a>
-## SouthCarolinaPublicRecords.com
-
-### Information
-- **Website**: [http://southcarolinapublicrecords.com](http://southcarolinapublicrecords.com)
-- **Opt-Out URL**: [https://www.truthfinder.com/opt-out/v2/submit/](https://www.truthfinder.com/opt-out/v2/submit/)
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
 <a id='21327'></a>
 ## SouthDakotaCourtRecords.us
 
@@ -10830,17 +10644,6 @@ SoundCloud is a major online audio distribution and music-sharing platform that 
 - **Email**: privacy@courtrecords.us
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
-<a id='20808'></a>
-## Specialists Marketing Services
-
-### Information
-- **Website**: [https://sms-inc.com/](https://sms-inc.com/)
-- **Email**: dataprivacyteam@sms-inc.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -10902,17 +10705,6 @@ Sprouts.ai is an AI-driven platform designed for B2B marketing and sales, provid
 
 ---
 
-<a id='20806'></a>
-## SpyCloud
-
-### Information
-- **Website**: [https://www.spycloud.com](https://www.spycloud.com)
-- **Email**: legal@spycloud.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='18604'></a>
 ## SpyDialer
 
@@ -10921,10 +10713,11 @@ SpyDialer is a free lookup service. Anyone can find out information about a phon
 
 ### Information
 - **Website**: [https://spydialer.com/](https://spydialer.com/)
-- **Opt-Out URL**: [https://spydialer.com/Consumers/](https://spydialer.com/Consumers/)
+- **Opt-Out URL**: [https://www.spydialer.com/optout](https://www.spydialer.com/optout)
 - **Opt-Out Guide**: [https://www.optery.com/spydialer-how-to-opt-out-of-spydialer-step-by-step-instructions/](https://www.optery.com/spydialer-how-to-opt-out-of-spydialer-step-by-step-instructions/)
+- **Email**: support@spydialer.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -10940,7 +10733,7 @@ Spyfly is a data broker that offers public record background checks for people i
 - **Opt-Out Guide**: [https://www.optery.com/spyfly-how-to-opt-out-of-spyfly-step-by-step-instructions/](https://www.optery.com/spyfly-how-to-opt-out-of-spyfly-step-by-step-instructions/)
 - **Email**: deletemyinfo@spyfly.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -11013,7 +10806,7 @@ StateRecords.org is a website that allows people to view public records of indiv
 - **Website**: [http://staterecords.org/](http://staterecords.org/)
 - **Opt-Out URL**: [https://staterecords.org/optout](https://staterecords.org/optout)
 - **Opt-Out Guide**: [https://www.optery.com/staterecords-org-how-to-opt-out-of-staterecords-org/](https://www.optery.com/staterecords-org-how-to-opt-out-of-staterecords-org/)
-- **Email**: support@staterecords.org
+- **Email**: privacy@staterecords.org
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
@@ -11270,22 +11063,6 @@ TeamUnify, which now operates as SportsEngine Motion, is a leading technology pr
 
 ---
 
-<a id='21406'></a>
-## Telephone Directories
-
-### Description
-Telephone Directories is a people search engine. Users can anonymously search over 500 million public records for the phone numbers, location history, birthday, names of family members, email addresses and home addresses of individuals on the Telephone Directories website.
-
-### Information
-- **Website**: [https://www.telephonedirectories.us/](https://www.telephonedirectories.us/)
-- **Opt-Out URL**: [https://www.telephonedirectories.us/Edit_Records](https://www.telephonedirectories.us/Edit_Records)
-- **Opt-Out Guide**: [https://www.optery.com/telephone-directories-how-to-opt-out-of-telephone-directories-step-by-step-instructions/](https://www.optery.com/telephone-directories-how-to-opt-out-of-telephone-directories-step-by-step-instructions/)
-- **Email**: support@telephonedirectories.us
-- **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
 <a id='26396'></a>
 ## Telguarder AS
 
@@ -11304,7 +11081,7 @@ Telguarder is a global, community-supported service and mobile application desig
 ## Tennessee Arrests
 
 ### Description
-Tennessee Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Tennessee using a first and last name, and the Tennessee county where they live. The site accesses Tennessee public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee.
+Tennessee Arrests is a criminal records and warrant search website.  Anyone can search for criminal and personal information about residents of Tennessee using a first and last name, and the Tennessee county where they live. The site accesses Tennessee public records for general information on individuals - with or without a criminal record. Search results include the age, current and previous locations of the person, and names of possible relatives. A detailed criminal record report may include charges filed, arrest history, location of offender and release dates, and the arrest records and charges filed even if there was not a conviction, for a fee. 
 
 ### Information
 - **Website**: [https://www.tennesseearrests.org/](https://www.tennesseearrests.org/)
@@ -11378,7 +11155,7 @@ Tennessee Arrests is a criminal records and warrant search website.  Anyone ca
 
 ### Information
 - **Website**: [https://texaswarrantroundup.org/](https://texaswarrantroundup.org/)
-- **Opt-Out URL**: [https://texaswarrantroundup.org/InfoPayOpt-OutNew.pdf](https://texaswarrantroundup.org/InfoPayOpt-OutNew.pdf)
+- **Opt-Out URL**: [https://texaswarrantroundup.org/InfoPay%20Opt-Out%20New.pdf](https://texaswarrantroundup.org/InfoPay%20Opt-Out%20New.pdf)
 - **Email**: support@VerifyRecords.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
@@ -11500,7 +11277,7 @@ The Knot is a prominent digital wedding planning platform that connects engaged 
 ---
 
 <a id='26547'></a>
-## The National Directory of Registered Tax Return Preparers &#038; Professionals, Ltd.
+## The National Directory of Registered Tax Return Preparers & Professionals, Ltd.
 
 ### Description
 PTINdirectory.com is an online, searchable database of over 700,000 federally registered tax preparers in the United States. The directory, which is independently owned and not affiliated with the IRS, was made possible through the Freedom of Information Act, which required the IRS to make tax preparer information publicly available. Its primary customers are individuals and businesses seeking to find and verify tax professionals based on credentials, location, and services offered. The site exposes professional contact information, including names and business addresses, which can make these financial professionals targets for sophisticated phishing schemes, fraud, and unwanted marketing solicitations. Tax preparers can control how much information is visible and have the right to modify or delete their listings. Individuals in this profession should be cautious about unsolicited contact and regularly review their profiles on such public directories to manage their digital footprint.
@@ -11536,18 +11313,6 @@ The Verge is a prominent technology news website operated by Vox Media, and it i
 - **Website**: [https://www.theverge.com/](https://www.theverge.com/)
 - **Email**: contact@support.shop.theverge.com
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='24061'></a>
-## The Yankee Group
-
-### Information
-- **Website**: [https://www.yankeegroup.com/](https://www.yankeegroup.com/)
-- **Opt-Out URL**: [https://www.yankeegroup.com/optout](https://www.yankeegroup.com/optout)
-- **Email**: support@yankeegroup.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -11652,7 +11417,7 @@ Tomba.io is a comprehensive B2B email finder and verification tool designed for 
 ### Information
 - **Website**: [https://www.top4backgroundchecks.com/](https://www.top4backgroundchecks.com/)
 - **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -11781,18 +11546,6 @@ TruePeopleSearch.com is a data broker that displays the personal information of 
 
 ---
 
-<a id='22223'></a>
-## TruePeopleSearch.net
-
-### Information
-- **Website**: [https://truepeoplesearch.net/](https://truepeoplesearch.net/)
-- **Opt-Out URL**: [https://truepeoplesearch.net/remove-my-info](https://truepeoplesearch.net/remove-my-info)
-- **Email**: support@truepeoplesearch.net
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='26716'></a>
 ## Trulia, LLC
 
@@ -11808,26 +11561,11 @@ Trulia is an online real estate marketplace that provides comprehensive informat
 
 ---
 
-<a id='19490'></a>
-## Trustoria
-
-### Description
-Trustoria.com is a background check website focusing on industry professionals. The site uses a search system which filters by name, location, and job title. People’s names, education, job titles, work history, industry specializations, general locations, and even current jobs and positions are displayed.
-
-### Information
-- **Website**: [https://trustoria.com/](https://trustoria.com/)
-- **Opt-Out URL**: [https://trustoria.com/control/privacy](https://trustoria.com/control/privacy)
-- **Email**: removals@trustoria.com
-- **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
 <a id='17298'></a>
 ## TruthFinder
 
 ### Description
-TruthFinder.com is a people search site. Social media profiles, personal photos, police records, background checks, civil judgments, education and employment records, financial assets and liabilities, names of neighbors and relatives, property records, birth and death records and more can be accessed from millions of public records. A simple name or phone number search on the TruthFinder website displays personal information.
+TruthFinder.com is a people search site. Social media profiles, personal photos, police records, background checks, civil judgments, education and employment records, financial assets and liabilities, names of neighbors and relatives, property records, birth and death records and more can be accessed from millions of public records. A simple name or phone number search on the TruthFinder website displays personal information. 
 
 ### Information
 - **Website**: [https://www.truthfinder.com/](https://www.truthfinder.com/)
@@ -11988,18 +11726,6 @@ USA People Search is a people search data broker that provides information about
 
 ---
 
-<a id='21056'></a>
-## USA Public Data Search
-
-### Information
-- **Website**: [https://usa-official.com/](https://usa-official.com/)
-- **Opt-Out URL**: [https://usa-official.com/optout](https://usa-official.com/optout)
-- **Email**: support@usa-official.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
-
----
-
 <a id='20491'></a>
 ## USADATA
 
@@ -12021,22 +11747,6 @@ No description available.
 - **Website**: [https://www.usaphonesbook.com/](https://www.usaphonesbook.com/)
 - **Type**: People Search Site
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='18261'></a>
-## USATrace
-
-### Description
-USA Trace is a people search data broker. Access to billions of verified public records allows anyone to initiate background check searches, marriage and divorce searches and searches by social security number on the USATrace website. Full names, age, current and past addresses and phone numbers. email address and names of spouses and relatives are some of the types of personal information provided.
-
-### Information
-- **Website**: [https://usatrace.com/](https://usatrace.com/)
-- **Opt-Out URL**: [https://www.usatrace.com/contact-us/](https://www.usatrace.com/contact-us/)
-- **Opt-Out Guide**: [https://www.optery.com/usatrace-how-to-opt-out-of-usatrace-step-by-step-instructions/](https://www.optery.com/usatrace-how-to-opt-out-of-usatrace-step-by-step-instructions/)
-- **Email**: research@usatrace.com
-- **Type**: People Search Site
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
 
@@ -12074,19 +11784,9 @@ Marketing Data Broker USDataCorporation is a direct marketing agency. They build
 ### Information
 - **Website**: [http://usphonebook.com](http://usphonebook.com)
 - **Opt-Out URL**: [https://www.usphonebook.com/removal](https://www.usphonebook.com/removal)
+- **Email**: support@usphonebook.com
 - **Type**: People Search Site
 - **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
-<a id='25327'></a>
-## USPhoneLookup
-
-### Information
-- **Website**: [https://usphonelookup.com/](https://usphonelookup.com/)
-- **Email**: support@usphonelookup.com
-- **Type**: Phone Directory
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -12125,6 +11825,18 @@ USPhoneLookup.com is a free reverse phone number lookup service that allows user
 
 ---
 
+<a id='29482'></a>
+## Uloop
+
+### Information
+- **Website**: [https://www.uloop.com/](https://www.uloop.com/)
+- **Opt-Out URL**: [https://www.uloop.com/contact.php](https://www.uloop.com/contact.php)
+- **Email**: contactemail@uloop.com
+- **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
 <a id='20786'></a>
 ## Unearth Campaigns
 
@@ -12132,6 +11844,18 @@ USPhoneLookup.com is a free reverse phone number lookup service that allows user
 - **Website**: [https://www.unearthcampaigns.com](https://www.unearthcampaigns.com)
 - **Email**: Privacy@UnearthCampaigns.com
 - **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='30644'></a>
+## Unify GTM
+
+### Information
+- **Website**: [https://www.unifygtm.com/](https://www.unifygtm.com/)
+- **Opt-Out URL**: [https://www.unifygtm.com/do-not-sell-my-info](https://www.unifygtm.com/do-not-sell-my-info)
+- **Email**: privacy@unifygtm.com
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
@@ -12166,7 +11890,7 @@ UnitedStatesPhonebook.com is a telephone directory that collects and sells perso
 ## Unmask
 
 ### Description
-UnMask is a people search website that offers its users a wide range of information about individuals. Not only do they provide basic information like contact records and educational history, but their data also includes criminal and court records, property ownership records, and professional license records. They source this information from public government records and other open sources. This information can be useful in a background search, but if you’re the one whose data is exposed online, it can lead to serious safety risks. For millions of people, this personal and even confidential information is accessible online without much effort on the part of strangers.
+UnMask is a people search website that offers its users a wide range of information about individuals. Not only do they provide basic information like contact records and educational history, but their data also includes criminal and court records, property ownership records, and professional license records. They source this information from public government records and other open sources. This information can be useful in a background search, but if you’re the one whose data is exposed online, it can lead to serious safety risks. For millions of people, this personal and even confidential information is accessible online without much effort on the part of strangers. 
 
 ### Information
 - **Website**: [https://unmask.com/](https://unmask.com/)
@@ -12175,6 +11899,18 @@ UnMask is a people search website that offers its users a wide range of informat
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=6nzj1B8a1k0](https://www.youtube.com/watch?v=6nzj1B8a1k0)
 - **Email**: contact@unmask.com
 - **Type**: People Search Site
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+
+---
+
+<a id='31623'></a>
+## Untitled
+
+### Information
+- **Website**: [https://getuntitled.ai/](https://getuntitled.ai/)
+- **Opt-Out URL**: [https://getuntitled.ai/do-not-sell-or-share-my-info/](https://getuntitled.ai/do-not-sell-or-share-my-info/)
+- **Email**: support@getuntitled.ai
+- **Type**: B2B Lead Generation
 - **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
@@ -12185,9 +11921,21 @@ UnMask is a people search website that offers its users a wide range of informat
 ### Information
 - **Website**: [https://www.uplead.com/](https://www.uplead.com/)
 - **Opt-Out URL**: [https://www.uplead.com/opt-out-request/](https://www.uplead.com/opt-out-request/)
-- **Email**: privacy@uplead.com
+- **Email**: support@uplead.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
+<a id='30684'></a>
+## Upcell
+
+### Information
+- **Website**: [https://www.upcell.io/](https://www.upcell.io/)
+- **Opt-Out URL**: [https://www.upcell.io/data-claim](https://www.upcell.io/data-claim)
+- **Email**: privacy@upcell.io
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -12274,7 +12022,7 @@ Validnumber.com is a free reverse phone lookup service that allows users to iden
 - **Opt-Out URL**: [https://privacyportal.onetrust.com/webform/3d676ed2-16b1-4c48-97f8-a911923a3adf/a0df0a98-d990-40ff-9bdb-35b5f9e06620](https://privacyportal.onetrust.com/webform/3d676ed2-16b1-4c48-97f8-a911923a3adf/a0df0a98-d990-40ff-9bdb-35b5f9e06620)
 - **Email**: privacy@veeva.com
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -12588,47 +12336,6 @@ Wealthminder was a software company that operated as a directory and service to 
 
 ---
 
-<a id='27245'></a>
-## WebMD
-
-### Description
-WebMD's doctor directory is a comprehensive online database of healthcare providers, primarily serving patients in the United States who are searching for physicians, dentists, and other medical professionals. The platform allows users to search for doctors by specialty, condition, location, and accepted insurance plans, providing detailed profiles that include professional statements, educational background, board certifications, and patient reviews. While intended as a helpful resource for patients, the public availability of this professional information, including practice locations and contact details, can pose privacy risks for healthcare providers. This information could potentially be misused by individuals for harassment, unsolicited marketing, or other unwanted contact. To mitigate these risks, medical professionals should be mindful of the information they choose to display publicly and can claim and manage their profiles on the platform. Individuals also have the option to request the removal of their information from the directory.
-
-### Information
-- **Website**: [https://doctor.webmd.com](https://doctor.webmd.com)
-- **Email**: userprivacy@webmd.net
-- **Type**: Business Search
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='26695'></a>
-## WebMD Health Corp.
-
-### Description
-WebMD is a leading online source for health and medical news and information, offering a wide range of services for both consumers and healthcare professionals. Users can research symptoms, learn about medical conditions, and find information on drugs and treatments. While providing valuable health resources, WebMD collects personal and sensitive information about its users' health interests and online activities. This data, which can include conditions you search for and content you view, is used for targeted advertising and may be combined with information from external sources and shared with third-party advertising partners and data brokers. The collection and sharing of such sensitive health-related data create significant privacy risks, as it can be used to build detailed profiles about individuals' health concerns, potentially leading to discrimination or unwanted marketing. To protect their privacy, individuals should be cautious about the information they share and can request access, correction, or deletion of their personal information by contacting WebMD.
-
-### Information
-- **Website**: [https://www.webmd.com/](https://www.webmd.com/)
-- **Opt-Out URL**: [https://www.webmd.com/about-webmd-policies/about-ccpa-do-not-sell](https://www.webmd.com/about-webmd-policies/about-ccpa-do-not-sell)
-- **Email**: privacy@webmd.com
-- **Type**: Profile Data Broker
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
-
----
-
-<a id='20777'></a>
-## Webbula
-
-### Information
-- **Website**: [https://www.webbula.com](https://www.webbula.com)
-- **Opt-Out URL**: [https://webbula.com/opt-out-request-d/#OptOut](https://webbula.com/opt-out-request-d/#OptOut)
-- **Email**: privacy@webbula.com
-- **Type**: Marketing
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
-
----
-
 <a id='26269'></a>
 ## WebsiteOutlook
 
@@ -12639,6 +12346,18 @@ WebsiteOutlook is a free online tool used to evaluate websites by providing a ra
 - **Website**: [https://websiteoutlook.com/](https://websiteoutlook.com/)
 - **Type**: Business Search
 - **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+
+---
+
+<a id='30653'></a>
+## Weekday
+
+### Information
+- **Website**: [https://www.weekday.works/](https://www.weekday.works/)
+- **Opt-Out URL**: [https://www.weekday.works/delete-data](https://www.weekday.works/delete-data)
+- **Email**: privacy@weekday.works
+- **Type**: B2B Lead Generation
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -12724,6 +12443,18 @@ Whoseno.com is a reverse phone lookup service that allows users to identify the 
 
 ---
 
+<a id='30683'></a>
+## WinR Data
+
+### Information
+- **Website**: [https://www.winrdata.com/](https://www.winrdata.com/)
+- **Opt-Out URL**: [https://privacyportal-au.onetrust.com/webform/ad3cafad-4bf2-4d22-951f-57cc1fd05690/d1a19402-f516-4c1f-8ce0-9f58e9cecbd9](https://privacyportal-au.onetrust.com/webform/ad3cafad-4bf2-4d22-951f-57cc1fd05690/d1a19402-f516-4c1f-8ce0-9f58e9cecbd9)
+- **Email**: privacy@winrdata.com
+- **Type**: Marketing
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+
+---
+
 <a id='20773'></a>
 ## Windfall
 
@@ -12779,7 +12510,7 @@ Windfall is a data broker that helps businesses use personal data by providing w
 ## Wiza
 
 ### Description
-Wiza is a business-to-business lead generation platform that works in conjunction with LinkedIn. It builds lists of work and personal email addresses and phone numbers to increase outbound sales and generate higher profits.
+Wiza is a business-to-business lead generation platform that works in conjunction with LinkedIn. It builds lists of work and personal email addresses and phone numbers to increase outbound sales and generate higher profits. 
 
 ### Information
 - **Website**: [https://wiza.co/](https://wiza.co/)
@@ -12788,7 +12519,7 @@ Wiza is a business-to-business lead generation platform that works in conjunctio
 - **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=PbOaeKRap1s](https://www.youtube.com/watch?v=PbOaeKRap1s)
 - **Email**: hello@wiza.co
 - **Type**: B2B Lead Generation
-- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -12841,7 +12572,7 @@ Wiza is a business-to-business lead generation platform that works in conjunctio
 ## Wyty
 
 ### Description
-Wyty is a data broker with search features such as Name Lookup, Address Lookup, and Phone Lookup. According to their website, it was developed with the intention of bringing people together. While that may sound noble, in reality people search sites like Wyty create the opportunity for abuse and fraud. Founded in 2004, Wyty branded itself as a leading people search solution and promotes finding and reconnecting individuals. Though its website emphasizes providing accurate results, it is possible to find outdated and false information. Through Wyty you can discover a person’s name, address history, landline or mobile phone number, email, social media accounts, and more. Wyty compiles reports from billions of public records.
+Wyty is a data broker with search features such as Name Lookup, Address Lookup, and Phone Lookup. According to their website, it was developed with the intention of bringing people together. While that may sound noble, in reality people search sites like Wyty create the opportunity for abuse and fraud. Founded in 2004, Wyty branded itself as a leading people search solution and promotes finding and reconnecting individuals. Though its website emphasizes providing accurate results, it is possible to find outdated and false information. Through Wyty you can discover a person’s name, address history, landline or mobile phone number, email, social media accounts, and more. Wyty compiles reports from billions of public records. 
 
 ### Information
 - **Website**: [https://www.wyty.com/](https://www.wyty.com/)
@@ -12906,17 +12637,32 @@ Yellow Pages Directory Inc. is an online version of the same Yellow Pages that u
 
 ---
 
-<a id='27286'></a>
-## Yellowbook
+<a id='22219'></a>
+## YellowBook
 
 ### Description
-Yellowbook.com operates as a multifaceted data broker, providing both business directory services and comprehensive individual profiles. Owned by the digital marketing company Hibu, its people search functionality is powered by the major data aggregator BeenVerified, offering details on an individual's background, professional history, and property information. The platform is primarily utilized by businesses for marketing and lead generation, allowing them to analyze consumer demographics and target specific individuals. The exposure of such detailed personal information presents significant privacy risks, including potential misuse by malicious actors for identity theft, stalking, or fraud. Because Yellowbook's consumer data is sourced from other data brokers, individuals seeking to protect themselves must not only limit the personal information they share online but also send opt-out requests to both Hibu and BeenVerified to have their information removed.
+YellowBook is a search directory for people and businesses. More and more people value their privacy in today’s technology-advanced world where personal information can be used for both good and bad. In order to prevent their private information from being bought and sold to anyone online, individuals are exercising their right opt out of data brokers like YellowBook.
 
 ### Information
-- **Website**: [https://yellowbook.com](https://yellowbook.com)
-- **Email**: privacy.officerUS@hibu.com
+- **Website**: [https://www.yellowbook.com/](https://www.yellowbook.com/)
+- **Opt-Out URL**: [https://www.beenverified.com/app/optout/search](https://www.beenverified.com/app/optout/search)
+- **Opt-Out Guide**: [https://www.optery.com/yellowbook-how-to-opt-out-of-yellowbook-step-by-step-instructions/](https://www.optery.com/yellowbook-how-to-opt-out-of-yellowbook-step-by-step-instructions/)
+- **Opt-Out Video Guide**: [https://www.youtube.com/watch?v=pL4guNDhGjU](https://www.youtube.com/watch?v=pL4guNDhGjU)
+- **Email**: privacy.officer@hibu.com
 - **Type**: People Search Site
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+
+---
+
+<a id='20488'></a>
+## Yobi.AI
+
+### Information
+- **Website**: [https://www.yobi.ai/](https://www.yobi.ai/)
+- **Opt-Out URL**: [https://www.yobi.ai/opt-out](https://www.yobi.ai/opt-out)
+- **Email**: info@yobi.ai
+- **Type**: Marketing
+- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
 
 ---
 
@@ -12971,21 +12717,6 @@ Zaubee operates as a global online business directory, providing information on 
 - **Email**: privacy@zetaglobal.com
 - **Type**: Marketing
 - **Optery Support Tier**: [Core](https://www.optery.com/pricing)
-
----
-
-<a id='26576'></a>
-## ZipRecruiter, Inc.
-
-### Description
-ZipRecruiter is an online employment marketplace that connects job seekers with employers. The platform utilizes AI-driven technology to match candidates with relevant job openings, distributing job postings to over 100 other job boards. For job seekers, the service is free and allows them to create a profile, upload their resume, and apply for positions, often with a "1-click apply" feature. Employers pay subscription fees to post jobs, access a database of resumes, and utilize tools for managing applicants. The personal information exposed on the platform includes names, contact details, employment history, and any other data individuals choose to include in their resumes. This can create privacy risks, as personal data is shared with prospective employers and recruiters, and in the past, has been exposed in a data breach. To protect their information, individuals should be cautious about the amount of sensitive data they include in their resumes and can manage their profile's visibility or delete their account.
-
-### Information
-- **Website**: [https://www.ziprecruiter.com/](https://www.ziprecruiter.com/)
-- **Opt-Out URL**: [https://www.ziprecruiter.com/ccpa-opt-out](https://www.ziprecruiter.com/ccpa-opt-out)
-- **Email**: dsars@ziprecruiter.com
-- **Type**: Profile Data Broker
-- **Optery Support Tier**: [Custom Removals](https://www.optery.com/pricing)
 
 ---
 
@@ -13128,7 +12859,7 @@ Citysearch is an online city guide that offers detailed listings and user-genera
 - **Opt-Out URL**: [https://fifty.io/opt-out](https://fifty.io/opt-out)
 - **Email**: privacy@fifty.io
 - **Type**: Marketing
-- **Optery Support Tier**: [Extended](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
 
 ---
 
@@ -13397,6 +13128,6 @@ ppp-loan.info operates as a public database that provides searchable access to i
 - **Opt-Out URL**: [https://ufind.name/opt-out](https://ufind.name/opt-out)
 - **Email**: support@ufind.name
 - **Type**: People Search Site
-- **Optery Support Tier**: [Core](https://www.optery.com/pricing)
+- **Optery Support Tier**: [Ultimate](https://www.optery.com/pricing)
 
 ---
